@@ -68,7 +68,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.collage{max-width:460px;margin:8px auto 22px;width:100%}}
 
 /* highlights strip */
-.hl{margin-top:26px}
+.hl{margin-top:8px}
 .hl-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .hl-head b{font-family:'Syne',sans-serif;font-size:17px}
 .hl-head span{font-size:12.5px;color:var(--muted)}
@@ -165,8 +165,13 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 @media(max-width:900px){.deal{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.deal{grid-template-columns:1fr}}
 
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.win{border-left:3px solid var(--orange);padding:4px 0 4px 16px}
+.win b{display:block;font-family:'Syne',sans-serif;font-size:18px;line-height:1.25}
+.win span{display:block;color:var(--tan);font-size:14.5px;margin-top:4px}
+@media(max-width:700px){.wins{grid-template-columns:1fr}}
 /* reviews */
-.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
 .rev{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:14px}
 .rev .stars{color:var(--orange);letter-spacing:2px;font-size:15px}
 .rev blockquote{font-family:'Syne',sans-serif;font-weight:700;font-size:19px;line-height:1.3}
@@ -260,15 +265,8 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 </header>
 
 <div class="ribbon">
-  <div class="stats">
-    <div class="stat"><div class="n o" id="s-views">1,547,200</div><div class="l">Views on our clips</div></div>
-    <div class="stat"><div class="n" id="s-recent">740,600</div><div class="l">Views, last 30 days</div></div>
-    <div class="stat"><div class="n" id="s-clips">2,996</div><div class="l">Clips &amp; posts published</div></div>
-    <div class="stat"><div class="n">24/7</div><div class="l">Machines running</div></div>
-  </div>
-  <div class="stats-note"><span class="dot"></span>Live numbers, refreshed every day.</div>
   <div class="hl none" id="hl">
-    <div class="hl-head"><b>Our highlights</b><span>Swipe &rarr;</span></div>
+    <div class="hl-head"><b>Out in the wild</b><span>Swipe &rarr;</span></div>
     <div class="hl-row" id="hlRow"></div>
   </div>
 </div>
@@ -389,6 +387,10 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   <div class="wrap">
     <div class="kicker">Reviews</div>
     <h2 class="h2">Don't take our word for it.</h2>
+    <div class="wins">
+      <div class="win"><b>492 episodes, searchable to the second.</b><span>His podcast host told him it couldn't be done. It's live on his site.</span></div>
+      <div class="win"><b>Reels every week, on his own channel.</b><span>Landing at or above his usual numbers.</span></div>
+    </div>
     <div class="reviews">
       <div class="rev">
         <div class="stars" aria-label="5 stars">★★★★★</div>
@@ -488,7 +490,6 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   // live numbers from the main site
   var fmt=function(n){return n.toLocaleString('en-US')};
   fetch('https://findyourmonkey.com/clips.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
-    [['s-views',d.total_views],['s-recent',d.views_30d],['s-clips',d.total_clips]].forEach(function(p){if(p[1])document.getElementById(p[0]).textContent=fmt(p[1])});
     var k=function(v){return v>=1e6?(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':v>=1000?Math.round(v/1000)+'K':String(v)};
     var row=document.getElementById('hlRow'),n=0;
     (d.top||[]).slice(0,12).forEach(function(c){
