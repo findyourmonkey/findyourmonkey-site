@@ -314,12 +314,14 @@ footer{border-top:1px solid var(--border);margin-top:60px}
     </div>
     <div class="showcase" aria-label="Real work by the crew">
       <div class="show-phone" id="showPhone">
-        <img class="on" src="media/clients/scott-reel-marc.jpg" alt="Reels from every episode" data-cap="Reels from every episode">
-        <img src="media/clients/scott-reel-cash.jpg" alt="Cut where the laugh lands" data-cap="Cut where the laugh lands" loading="lazy">
-        <img src="media/clients/tony-grynn-1.jpg" alt="Characters and voice promos" data-cap="Characters and voice promos" loading="lazy">
-        <img src="media/clients/scott-reel-milt.jpg" alt="Captions and your logo, every time" data-cap="Captions and your logo, every time" loading="lazy">
+        <img class="on" src="media/clients/scott-reel-marc.jpg" alt="Reels for a comedy podcast" data-cap="Reels for a comedy podcast">
+        <img src="media/formats/kt_moment.jpg" alt="Crowd moments from a live show" data-cap="Crowd moments from a live show" loading="lazy">
+        <img src="media/formats/tim_toon.jpg" alt="Cartoons made from podcast audio" data-cap="Cartoons made from podcast audio" loading="lazy">
+        <img src="media/clients/tony-grynn-1.jpg" alt="Character promos for a wrestler" data-cap="Character promos for a wrestler" loading="lazy">
+        <img src="media/formats/aj_toon.jpg" alt="One-liners, animated" data-cap="One-liners, animated" loading="lazy">
+        <img src="media/formats/pat_monkey.jpg" alt="A puppet that says your words" data-cap="A puppet that says your words" loading="lazy">
       </div>
-      <div class="show-cap" id="showCap"><span>Real work:</span> Reels from every episode</div>
+      <div class="show-cap" id="showCap"><span>Real work:</span> Reels for a comedy podcast</div>
       <div class="show-dots" id="showDots"></div>
     </div>
   </div>
@@ -594,14 +596,14 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   var ja=document.getElementById('joinAlly');if(ja)ja.addEventListener('click',function(){var t=document.querySelector('#leadForm textarea');if(t&&!t.value)t.value='I run my own AI setup and want to build with you.'});
   // live numbers from the main site
   var fmt=function(n){return n.toLocaleString('en-US')};
-    var fixed=[['https://scottscomedystuff.com','media/clients/scott-site.jpg','Website'],['https://chini.findyourmonkey.com/share','media/clients/tony-inventory-1.jpg','Inventory app'],['https://findyourmonkey.itch.io/super-chini-family','media/clients/tony-game-2.jpg','Video game'],['https://scottscomedystuff.com/course/','media/clients/scott-course.jpg','Online course'],['https://scottscomedystuff.com/free','media/clients/scott-free.jpg','Email signup']];
+    var fixed=[['https://scottscomedystuff.com','media/clients/scott-site.jpg','Website'],['https://findyourmonkey.itch.io/super-chini-family','media/clients/tony-game-2.jpg','Video game'],['https://melt.findyourmonkey.com','media/work/melt.jpg','Price tool'],['https://searchtony.com','media/work/searchtony.jpg','Archive search'],['https://relay.findyourmonkey.com/learn/sample/join','media/work/course.jpg','Online course']];
     var row0=document.getElementById('hlRow');
     fixed.forEach(function(f){var a=document.createElement('a');a.target='_blank';a.rel='noopener';a.href=f[0];a.innerHTML='<img loading="lazy" alt="'+f[2]+'" src="'+f[1]+'" style="object-position:top"><span class="v lbl">'+f[2]+'</span>';row0.appendChild(a)});
     document.getElementById('hl').classList.remove('none');
   fetch('clips.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
     var k=function(v){return v>=1e6?(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':v>=1000?Math.round(v/1000)+'K':String(v)};
     var row=document.getElementById('hlRow'),n=0;
-    (d.top||[]).slice(0,8).forEach(function(c){
+    (d.top||[]).slice(0,6).forEach(function(c){
       var a=document.createElement('a');a.target='_blank';a.rel='noopener';
       var v='<span class="v"><b>'+k(c.views||0)+'</b> views</span>';
       if(c.platform==='ig'){if(!c.thumb||!c.url)return;a.href=c.url;a.innerHTML='<img loading="lazy" alt="Clip" src="'+c.thumb+'" onerror="this.parentNode.remove()">'+v}
