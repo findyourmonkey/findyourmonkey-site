@@ -6,10 +6,10 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="brand/icon-192.png">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
-<title>Find Your Monkey — your show, turned into clips, search and courses</title>
-<meta name="description" content="Done-for-you AI studio for podcasters and creators. We turn every episode into clips people watch, a searchable archive, and a course people pay for. Free sample clip first.">
-<meta property="og:title" content="Find Your Monkey — your show, working for you">
-<meta property="og:description" content="Clips people watch, an archive people can search, a course people pay for. Built by our machines, checked before you see it. Get a free clip from your own show.">
+<title>Find Your Monkey — your whole show, handled. $200 a month.</title>
+<meta name="description" content="One package for podcasters and creators: reels from every episode, your whole archive searchable, your own website, an email list and a course. Built, hosted and kept running for $200 a month. No setup fee, no contract.">
+<meta property="og:title" content="Find Your Monkey — your whole show, handled. $200 a month.">
+<meta property="og:description" content="Reels from every episode, every word you ever said searchable, your own website, an email list and a course. One package, $200 a month, cancel any time.">
 <meta property="og:image" content="https://findyourmonkey.com/brand/og-card.png">
 <meta property="og:url" content="https://findyourmonkey.com">
 <meta property="og:type" content="website">
@@ -20,13 +20,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Find Your Monkey","url":"https://findyourmonkey.com","logo":"https://findyourmonkey.com/brand/mark.png","email":"findyourmonkey@gmail.com","slogan":"We are no longer burdened by the impossible.","description":"Done-for-you AI studio for podcasters and creators: short-form clips, searchable show archives, and paid online courses."}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Find Your Monkey","url":"https://findyourmonkey.com","logo":"https://findyourmonkey.com/brand/mark.png","email":"findyourmonkey@gmail.com","slogan":"We are no longer burdened by the impossible.","description":"The Monkey Package: reels from every episode, a searchable archive, a website, an email list and a course for podcasters and creators, built and run for $200 a month.","makesOffer":{"@type":"Offer","name":"The Monkey Package","price":"200","priceCurrency":"USD","url":"https://buy.stripe.com/cNibJ034adR57NG02y0480q"}}
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  /* FYM light / mass-appeal palette (live since 5 Aug). Same token names as the
-     dark brand file so nothing else has to change. */
   --bg:#faf6ef;--surface:#ffffff;--surface2:#f4efe6;--border:#e6ddd0;
   --ink:#241d19;--tan:#6b5a4a;--muted:#766652;--dim:#d8cebe;
   --orange:#e8834f;--orange2:#f2a35e;--orange-ink:#a8531f;
@@ -38,24 +36,24 @@ body{overflow-x:clip;background:var(--bg);color:var(--ink);font-family:'Inter',s
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-.mono{font-family:'JetBrains Mono',monospace}
 h1,h2,h3{font-family:'Syne',sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
 .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint);display:inline-flex;align-items:center;gap:9px}
 .eyebrow:before{content:"";width:20px;height:2px;border-radius:2px;background:currentColor}
 .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:12px}
-.h2{font-size:clamp(28px,4.2vw,44px);font-weight:800;max-width:760px}
-.lead{color:var(--tan);font-size:17px;max-width:620px;margin-top:14px}
+.h2{font-size:clamp(28px,4.2vw,44px);font-weight:800;max-width:780px}
+.h2 em{font-style:normal;color:var(--orange-ink)}
+.lead{color:var(--tan);font-size:17px;max-width:640px;margin-top:14px}
 section{scroll-margin-top:80px}
 .sec{padding:92px 0}
 .sec.alt{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 
-/* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;padding:15px 28px;border-radius:99px;border:none;cursor:pointer;transition:transform .12s,background .15s,border-color .15s;font-family:inherit;line-height:1.2}
 .btn-primary{background:var(--orange);color:#1a1210;box-shadow:0 6px 18px -8px rgba(232,131,79,.7)}
 .btn-primary:hover{background:var(--orange2);transform:translateY(-1px)}
 .btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--dim)}
 .btn-ghost:hover{border-color:var(--tan)}
 .btn-sm{padding:10px 18px;font-size:14px}
+.btn-big{padding:18px 34px;font-size:17px}
 
 /* nav */
 nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
@@ -80,9 +78,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(250,246,239,.
 .hero{padding:136px 0 64px;position:relative}
 .hero:before{content:"";position:absolute;top:40px;right:-160px;width:560px;height:560px;background:radial-gradient(circle,rgba(232,131,79,.14),transparent 64%);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(40px,6.4vw,70px);font-weight:800;margin:20px 0 22px}
-.hero h1 em{font-style:normal;color:var(--orange-ink)}
-.hero p.sub{font-size:19px;color:var(--tan);max-width:560px}
+.hero h1{font-size:clamp(40px,6.2vw,68px);font-weight:800;margin:20px 0 22px}
+.hero h1 em{font-style:normal;color:var(--orange-ink);white-space:nowrap}
+.hero p.sub{font-size:19px;color:var(--tan);max-width:570px}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .assure{margin-top:16px;font-size:13.5px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
 .assure span:before{content:"✓ ";color:var(--mint);font-weight:700}
@@ -111,43 +109,45 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(250,246,239,.
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
 @media(prefers-reduced-motion:reduce){.dot{animation:none}html{scroll-behavior:auto}}
 @media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:none}.stat:nth-child(-n+2){border-bottom:1px solid var(--border)}}
-
-/* trust */
 .trust{display:flex;align-items:center;gap:14px 30px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:14px}
 .trust b{font-family:'Syne',sans-serif;color:var(--ink);font-size:15px}
 .trust .who{display:flex;flex-direction:column;line-height:1.25}
 .trust .who small{font-size:12.5px;color:var(--muted)}
 
-/* services */
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s,box-shadow .15s}
-.card:hover{transform:translateY(-3px);border-color:var(--orange);box-shadow:0 18px 36px -24px rgba(36,29,25,.4)}
-.card .art{aspect-ratio:16/10;background:var(--surface2);overflow:hidden;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:10px}
-.card .art img{width:100%;height:100%;object-fit:cover;border-radius:10px}
-.card .art.one{display:block;padding:0}
-.card .art.one img{border-radius:0}
-.card .body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
-.card .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint)}
-.card h3{font-size:23px;font-weight:800}
-.card p{color:var(--tan);font-size:15px}
-.card ul{list-style:none;margin:4px 0 6px;display:flex;flex-direction:column;gap:7px}
-.card li{font-size:14.5px;padding-left:22px;position:relative;color:var(--ink)}
-.card li:before{content:"";position:absolute;left:2px;top:8px;width:10px;height:6px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}
-.card .price{margin-top:auto;padding-top:14px;border-top:1px dashed var(--border);display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.card .price b{font-family:'JetBrains Mono',monospace;font-size:20px;color:var(--orange-ink)}
-.card .price small{color:var(--muted);font-size:13px}
-.card .go{font-weight:700;font-size:14px;color:var(--orange-ink);text-decoration:none}
-.card .go:hover{text-decoration:underline}
-@media(max-width:940px){.svc{grid-template-columns:1fr;max-width:560px}}
+/* what's in the box */
+.box{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.item{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:24px 22px 22px;display:flex;flex-direction:column;gap:8px;transition:transform .15s,border-color .15s,box-shadow .15s}
+.item:hover{transform:translateY(-3px);border-color:var(--orange);box-shadow:0 18px 36px -24px rgba(36,29,25,.4)}
+.item .ic{width:46px;height:46px;border-radius:14px;background:var(--surface2);display:grid;place-items:center;font-size:23px;margin-bottom:6px}
+.item h3{font-size:20px;font-weight:800}
+.item p{color:var(--tan);font-size:15px;flex:1}
+.item .go{font-weight:700;font-size:14px;color:var(--orange-ink);text-decoration:none;margin-top:6px}
+.item .go:hover{text-decoration:underline}
+.item .inc{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);font-weight:700;margin-top:6px}
+@media(max-width:940px){.box{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.box{grid-template-columns:1fr}}
+.replaces{margin-top:22px;background:var(--surface2);border:1px solid var(--border);border-radius:16px;padding:18px 24px;font-size:15px;color:var(--tan)}
+.replaces b{color:var(--ink)}
 
-.more{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
-.mini{background:var(--surface2);border:1px solid var(--border);border-radius:16px;padding:20px 20px 22px}
-.mini .ic{font-size:22px}
-.mini h4{font-family:'Syne',sans-serif;font-size:16.5px;font-weight:700;margin:8px 0 6px}
-.mini p{font-size:14px;color:var(--tan);line-height:1.55}
-.mini small{display:block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--orange-ink);font-weight:700}
-@media(max-width:940px){.more{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.more{grid-template-columns:1fr}}
+/* offer card */
+.offer{margin-top:44px;display:grid;grid-template-columns:1fr 1.1fr;border-radius:28px;overflow:hidden;border:1px solid var(--border);box-shadow:0 30px 60px -36px rgba(36,29,25,.55)}
+.offer .l{background:var(--night);color:var(--cream);padding:44px 40px;position:relative;overflow:hidden}
+.offer .l:before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;background:radial-gradient(circle,rgba(232,131,79,.3),transparent 65%)}
+.offer .tagp{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:#f2a35e;font-weight:700;position:relative}
+.offer .amt{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(60px,9vw,88px);line-height:1;margin:16px 0 6px;position:relative}
+.offer .amt small{font-family:'Inter',sans-serif;font-size:18px;font-weight:500;color:#c9a988}
+.offer .l p{color:#d9cbbb;font-size:15.5px;max-width:400px;position:relative}
+.offer .l .btn{margin-top:26px;position:relative}
+.offer .l .fine2{margin-top:14px;font-size:13px;color:#a8957f;position:relative}
+.offer .l .fine2 a{color:#f2c14e}
+.offer .r{background:var(--surface);padding:36px 36px}
+.offer .r h3{font-size:12px;font-family:'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+.offer ul{list-style:none}
+.offer li{padding:10px 0 10px 28px;border-bottom:1px solid var(--surface2);font-size:15px;position:relative}
+.offer li:last-child{border-bottom:0}
+.offer li:before{content:"";position:absolute;left:4px;top:17px;width:11px;height:6px;border-left:2.4px solid var(--mint);border-bottom:2.4px solid var(--mint);transform:rotate(-45deg)}
+.offer li span{color:var(--muted);font-size:13.5px}
+@media(max-width:860px){.offer{grid-template-columns:1fr}.offer .l,.offer .r{padding:32px 24px}}
 
 /* work */
 .fmt-strip{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:40px}
@@ -168,7 +168,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(250,246,239,.
 .row-head h3{font-size:22px;font-weight:700}
 .row-head a{font-weight:700;font-size:14px;color:var(--orange-ink);text-decoration:none}
 .row-head a:hover{text-decoration:underline}
-.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
 
 /* reviews */
 .reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
@@ -186,7 +185,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(250,246,239,.
 .rev .who a:hover{text-decoration:underline}
 @media(max-width:940px){.reviews{grid-template-columns:1fr;max-width:600px}}
 
-/* quality */
+/* checks */
 .checks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
 .check{border-top:3px solid var(--orange);background:var(--surface);border-radius:0 0 16px 16px;padding:22px 20px 24px;border-left:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border)}
 .check h4{font-family:'Syne',sans-serif;font-size:17px;font-weight:700;margin-bottom:8px}
@@ -195,41 +194,27 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(250,246,239,.
 @media(max-width:520px){.checks{grid-template-columns:1fr}}
 
 /* how */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;counter-reset:s}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
 .step{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:30px 24px 26px}
 .step .k{width:42px;height:42px;border-radius:50%;background:var(--orange);color:#1a1210;font-family:'Syne',sans-serif;font-weight:800;font-size:18px;display:grid;place-items:center;margin-bottom:16px}
 .step h3{font-size:20px;font-weight:700;margin-bottom:8px}
 .step p{color:var(--tan);font-size:15px}
 @media(max-width:860px){.steps{grid-template-columns:1fr;max-width:560px}}
 
-/* pricing */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;align-items:stretch}
-.plan{background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:28px 24px;display:flex;flex-direction:column;gap:14px;position:relative}
-.plan.hot{border:2px solid var(--orange);background:var(--surface);box-shadow:0 22px 44px -28px rgba(168,83,31,.55)}
-.plan .flag{position:absolute;top:-13px;left:24px;background:var(--orange);color:#1a1210;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
-.plan h3{font-size:21px;font-weight:800}
-.plan .amt{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:38px;color:var(--ink);line-height:1}
-.plan .amt small{font-size:14px;color:var(--muted);font-weight:500}
-.plan .note{font-size:13.5px;color:var(--muted)}
-.plan ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:6px}
-.plan li{font-size:14.5px;padding-left:22px;position:relative}
-.plan li:before{content:"";position:absolute;left:2px;top:8px;width:10px;height:6px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}
-.plan .btn{margin-top:auto}
-.tiers{width:100%;border-collapse:collapse;font-size:14px;margin:2px 0 4px}
-.tiers td{padding:6px 0;border-bottom:1px dashed var(--border)}
-.tiers td:last-child{text-align:right;font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--orange-ink)}
-.extras{margin-top:18px;background:var(--surface2);border:1px solid var(--border);border-radius:16px;padding:20px 24px;display:flex;gap:10px 26px;flex-wrap:wrap;font-size:14.5px;color:var(--tan);align-items:center}
-.extras b{font-family:'JetBrains Mono',monospace;color:var(--orange-ink)}
-.extras .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);width:100%}
-.guar{display:flex;gap:12px 28px;flex-wrap:wrap;margin-top:22px;font-size:14.5px;color:var(--ink)}
-.guar span:before{content:"✓ ";color:var(--mint);font-weight:800}
-@media(max-width:940px){.plans{grid-template-columns:1fr;max-width:560px}}
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 18px;margin-top:40px}
+.rule{display:flex;gap:16px;background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+.rule .n{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:15px;color:var(--orange-ink);flex:none;width:26px}
+.rule h4{font-family:'Syne',sans-serif;font-size:17px;font-weight:700;margin-bottom:4px}
+.rule p{font-size:14.5px;color:var(--tan)}
+.rules-foot{margin-top:20px;font-size:14.5px;color:var(--tan)}
+.rules-foot a{color:var(--orange-ink);font-weight:700}
+@media(max-width:860px){.rules{grid-template-columns:1fr;max-width:620px}}
 
 /* try */
 .try{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
 .try a{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--border);border-radius:16px;background:var(--surface);text-decoration:none;transition:transform .12s,border-color .15s}
 .try a:hover{transform:translateY(-2px);border-color:var(--orange)}
-.try a.off{pointer-events:none;cursor:default;opacity:.7}.try a.off:hover{transform:none;border-color:var(--border)}
 .try .k{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
 .try .n{font-family:'Syne',sans-serif;font-size:18px;font-weight:700}
 .try .p{font-size:13.5px;color:var(--tan);line-height:1.55;flex:1}
@@ -250,16 +235,20 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(250,246,239,.
 /* start */
 .start{background:var(--night);color:var(--cream);border-radius:28px;padding:56px 48px;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;position:relative;overflow:hidden}
 .start:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;background:radial-gradient(circle,rgba(232,131,79,.28),transparent 65%)}
+.start>div{position:relative}
 .start h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--cream)}
 .start h2 em{font-style:normal;color:var(--orange)}
 .start p{color:#c9a988;margin-top:14px;font-size:16.5px}
 .start .list{margin-top:22px;display:flex;flex-direction:column;gap:10px;color:var(--cream);font-size:15px}
 .start .list span:before{content:"✓ ";color:#5fd9b4;font-weight:800}
+.start .buy{margin-top:26px}
+.start .or{margin-top:26px;padding-top:22px;border-top:1px solid #3a302a;font-size:15px;color:#c9a988}
 form{position:relative;display:flex;flex-direction:column;gap:12px}
+form h3{font-size:22px;color:var(--cream);font-weight:800}
 form label{font-size:13px;font-weight:600;color:#c9a988;display:flex;flex-direction:column;gap:6px}
 form input,form select,form textarea{font:inherit;font-size:15.5px;color:var(--cream);background:#1f1a17;border:1px solid #3a302a;border-radius:12px;padding:13px 14px;outline:none;width:100%}
 form input:focus,form select:focus,form textarea:focus{border-color:var(--orange)}
-form textarea{min-height:92px;resize:vertical}
+form textarea{min-height:88px;resize:vertical}
 form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 form .btn{margin-top:6px}
@@ -309,12 +298,12 @@ footer{border-top:1px solid var(--border);margin-top:60px}
     <a class="logo" id="navLogo" href="#top" aria-label="Find Your Monkey home"><img src="brand/mark-160.png" alt="" width="38" height="38"><span class="wm">findyour<span>monkey</span></span></a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
     <div class="nav-links" id="navLinks">
-      <a href="#services">What we do</a>
-      <a href="#work">Our work</a>
+      <a href="#package">What you get</a>
+      <a href="#work">The reels</a>
       <a href="#reviews">Reviews</a>
-      <a href="#pricing">Pricing</a>
+      <a href="#rules">The rules</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-primary btn-sm" href="#start">Get a free clip</a>
+      <a class="btn btn-primary btn-sm" href="#price">$200 / month</a>
     </div>
   </div>
 </nav>
@@ -322,18 +311,18 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow">Done-for-you AI studio for shows &amp; creators</div>
-      <h1>Your show, working for you <em>while you sleep</em>.</h1>
-      <p class="sub">We turn every episode into clips people actually watch, an archive people can search, and a course people pay for. Our machines do the grind, check their own work, and hand you the finished thing.</p>
+      <div class="eyebrow">One package. One price.</div>
+      <h1>Your whole show, handled. <em>$200 a month.</em></h1>
+      <p class="sub">Reels from every episode. Every word you ever said, searchable. Your own website, an email list and a course. We build all of it, host all of it, and keep it running every week, so you can just make the show.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#start">Get a free clip from your show &rarr;</a>
-        <a class="btn btn-ghost" href="#pricing">See pricing</a>
+        <a class="btn btn-primary" href="https://buy.stripe.com/cNibJ034adR57NG02y0480q">Start for $200 / month &rarr;</a>
+        <a class="btn btn-ghost" href="#start">Get a free reel first</a>
       </div>
-      <div class="assure"><span>Free sample first</span><span>No contract</span><span>No card to start</span></div>
+      <div class="assure"><span>No setup fee</span><span>No contract</span><span>Cancel any month</span></div>
     </div>
     <div class="phones" aria-hidden="true">
-      <div class="phone p1"><img src="media/formats/pencil.jpg" alt=""></div>
-      <div class="phone p2"><img src="media/formats/ocean.jpg" alt=""></div>
+      <div class="phone p1"><img src="media/formats/audiobook.jpg" alt=""></div>
+      <div class="phone p2"><img src="media/formats/classic_toon.jpg" alt=""></div>
       <div class="phone p3"><img src="media/formats/tim_toon.jpg" alt=""></div>
       <div class="badge-views"><b id="topclip">890K</b><span>views on our<br>best single clip</span></div>
     </div>
@@ -355,91 +344,123 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   </div>
 </div>
 
-<section class="sec" id="services">
+<section class="sec" id="package">
   <div class="wrap">
-    <div class="kicker">What we do</div>
-    <h2 class="h2">Three ways your back catalogue starts paying you back.</h2>
-    <p class="lead">You already did the hard part: you made the show. We turn what's sitting there into things that grow it and earn from it, without you lifting a finger after the first conversation.</p>
+    <div class="kicker">What you get</div>
+    <h2 class="h2">Everything a show needs to grow. <em>All of it included.</em></h2>
+    <p class="lead">This isn't a menu. It's one package, and every piece of it is already built and working. Tap the links to play with the real thing.</p>
 
-    <div class="svc">
-      <div class="card">
-        <div class="art"><img src="media/formats/star.jpg" alt="A star-card clip" loading="lazy"><img src="media/formats/corners.jpg" alt="A boxed-hosts clip" loading="lazy"><img src="media/formats/kt_moment.jpg" alt="A crowd-moment clip" loading="lazy"></div>
-        <div class="body">
-          <div class="tag">Clips</div>
-          <h3>Clips that bring new listeners</h3>
-          <p>Every episode cut into vertical clips for Shorts, Reels and TikTok, in a look that fits your show.</p>
-          <ul>
-            <li>The best moments found for you, never cut mid-sentence</li>
-            <li>Captions, titles, descriptions and hashtags written from what was said</li>
-            <li>No video? We build the visuals from your own words</li>
-          </ul>
-          <div class="price"><span><b>$200</b> <small>/ month for 8 clips</small></span><a class="go" href="formats.html">See every format &rarr;</a></div>
-        </div>
+    <div class="box">
+      <div class="item">
+        <div class="ic">🎬</div>
+        <h3>Reels from every episode</h3>
+        <p>New episode drops, reels follow. Every guest gets one. Cut where the laugh lands or the point finishes, never mid-sentence, with captions, titles and hashtags written from what was said.</p>
+        <a class="go" href="formats.html">See every look &rarr;</a>
       </div>
-
-      <div class="card">
-        <div class="art one"><img src="media/archive-search.jpg" alt="Search Tony: type a phrase, land on the second it was said" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top"></div>
-        <div class="body">
-          <div class="tag">Searchable archive</div>
-          <h3>Every word you ever said, searchable</h3>
-          <p>A search box on your own site. Type anything, land on the exact second it was said, across every episode.</p>
-          <ul>
-            <li>Every episode transcribed word by word</li>
-            <li>New episodes indexed automatically as they drop</li>
-            <li>Guest cuts, supercuts and year-in-review episodes, on tap</li>
-          </ul>
-          <div class="price"><span><b>$299</b> <small>to build + $19/mo</small></span><a class="go" href="archive.html">Price my archive &rarr;</a></div>
-        </div>
+      <div class="item">
+        <div class="ic">🔎</div>
+        <h3>Your whole archive, searchable</h3>
+        <p>Every episode you've ever made, transcribed word by word. Type a phrase and land on the second it was said, or describe the moment in plain words and it finds it. New episodes are added on their own.</p>
+        <a class="go" href="https://searchtony.com" target="_blank" rel="noopener">Search one now &rarr;</a>
       </div>
-
-      <div class="card">
-        <div class="art"><img src="media/courses/sales.jpg" alt="A course sales page" loading="lazy" style="object-position:top"><img src="media/courses/course.jpg" alt="A course lesson list" loading="lazy" style="object-position:top"><img src="media/courses/lesson.jpg" alt="A course lesson" loading="lazy" style="object-position:top"></div>
-        <div class="body">
-          <div class="tag">Paid course</div>
-          <h3>A course people pay for</h3>
-          <p>Your book, episodes or coaching turned into a finished online course on your own site, paid straight into your Stripe.</p>
-          <ul>
-            <li>Sales page, lessons, workbooks and checkout, built for you</li>
-            <li>Students sign in with a code, no passwords</li>
-            <li>You approve every page before it goes live</li>
-          </ul>
-          <div class="price"><span><b>$0</b> <small>up front &middot; we share sales</small></span><a class="go" href="courses.html">See the demo course &rarr;</a></div>
-        </div>
+      <div class="item">
+        <div class="ic">🌐</div>
+        <h3>Your own website</h3>
+        <p>On your own web address, built around your logo and colors. Your shows, your reels, your archive search and everything else in one place. Want a change? Text us a screenshot.</p>
+        <a class="go" href="https://scottscomedystuff.com" target="_blank" rel="noopener">See a real one &rarr;</a>
+      </div>
+      <div class="item">
+        <div class="ic">✉️</div>
+        <h3>An email list that fills itself</h3>
+        <p>A free-gift signup page: your book, a guide or a bonus episode, handed over on the spot. You get a dashboard of everyone who signed up, with notes and a one-tap export.</p>
+        <a class="go" href="https://scottscomedystuff.com/free" target="_blank" rel="noopener">See a real one &rarr;</a>
+      </div>
+      <div class="item">
+        <div class="ic">🎓</div>
+        <h3>A course on your site</h3>
+        <p>Your book, episodes or coaching turned into a finished online course. Free to build your list, or paid, with every payment going straight into your own Stripe. Your sales are yours.</p>
+        <a class="go" href="https://relay.findyourmonkey.com/learn/sample/join" target="_blank" rel="noopener">Take the demo course &rarr;</a>
+      </div>
+      <div class="item">
+        <div class="ic">🎙️</div>
+        <h3>Promos &amp; theme music</h3>
+        <p>Show trailers and episode promos voiced from your script, and original theme music written for you that no one can ever claim on your videos.</p>
+        <div class="inc">Included, when you need it</div>
+      </div>
+      <div class="item">
+        <div class="ic">🏷️</div>
+        <h3>Your store, tuned up</h3>
+        <p>Selling merch, books or collectibles on Etsy or eBay? We go through every listing and fix the things that cost you sales: weak titles, single photos, stale items.</p>
+        <div class="inc">Included if you sell</div>
+      </div>
+      <div class="item">
+        <div class="ic">📊</div>
+        <h3>Honest numbers</h3>
+        <p>Which reels people actually watched, and how many real people visited your site. Bots and fake traffic filtered out, so you know what's working and what isn't.</p>
+        <div class="inc">Every month</div>
+      </div>
+      <div class="item">
+        <div class="ic">📱</div>
+        <h3>A direct line</h3>
+        <p>Your own review board with a reply box under every reel, plus a real person's cell number. No ticket system, no account manager. Changes are one screenshot away.</p>
+        <div class="inc">Always</div>
       </div>
     </div>
+    <div class="replaces"><b>One bill instead of five.</b> A clipping service, a search engine for your back catalogue, a website builder, an email signup tool and a course platform, all built, hosted and run for you.</div>
+  </div>
+</section>
 
-    <div class="row-head"><h3>Also from the studio</h3></div>
-    <div class="more">
-      <div class="mini"><div class="ic">🎙️</div><h4>Promos &amp; theme music</h4><p>Hype promos voiced from your script, storyboards animated into promo videos, and original theme music with no copyright claims, ever.</p><small>from $60</small></div>
-      <div class="mini"><div class="ic">🎸</div><h4>Music &amp; voice</h4><p>Old band tapes brought back to life, your own AI singing voice for demos, harmonies, stems, and your song played another way.</p><small>ask us</small></div>
-      <div class="mini"><div class="ic">⚙️</div><h4>Custom automation</h4><p>Apps, portals, dashboards and agents that do the repetitive part of your work on a schedule. Hosted, watched and fixed by us.</p><small>from $400</small></div>
-      <div class="mini"><div class="ic">🏷️</div><h4>Reseller tools</h4><p>Lot valuation from real sold prices, eBay store audits, phone-to-listing capture and melt calculators for people who buy to resell.</p><small>try them free below</small></div>
+<section class="sec alt" id="price">
+  <div class="wrap">
+    <div class="kicker">The price</div>
+    <h2 class="h2">One price. <em>Everything above.</em></h2>
+    <div class="offer">
+      <div class="l">
+        <div class="tagp">THE MONKEY PACKAGE</div>
+        <div class="amt">$200<small> / month</small></div>
+        <p>No setup fee. No contract. Month to month, cancel whenever you want. You own everything we make for you.</p>
+        <a class="btn btn-primary btn-big" href="https://buy.stripe.com/cNibJ034adR57NG02y0480q">Start now &rarr;</a>
+        <div class="fine2">Not ready? <a href="#start">Get a free reel from your show first.</a></div>
+      </div>
+      <div class="r">
+        <h3>Every month, included</h3>
+        <ul>
+          <li>Reels from every new episode <span>&middot; at least two a week</span></li>
+          <li>Your whole back catalogue, searchable <span>&middot; kept current</span></li>
+          <li>Your own website, hosted and updated</li>
+          <li>Free-gift signup page and leads dashboard</li>
+          <li>A free or paid course on your site</li>
+          <li>Promos, trailers and theme music when you need them</li>
+          <li>Etsy or eBay store tune-up</li>
+          <li>Honest monthly numbers, bots filtered out</li>
+          <li>Your review board and a direct line to Chris</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="sec alt" id="work">
+<section class="sec" id="work">
   <div class="wrap">
-    <div class="kicker">Our work</div>
+    <div class="kicker">The reels</div>
     <h2 class="h2">Pick a look. We cut every episode in it.</h2>
-    <p class="lead">Cinematic story cards, boxed hosts, crowd moments, line art drawn to the sentence, and a cartoon monkey who says whatever your host says. Tap any one to watch it.</p>
+    <p class="lead">Pictures drawn to your story, boxed hosts, split screens, crowd moments, full sets, cartoons, and a puppet monkey who says whatever your host says. Tap any one to watch it.</p>
     <div class="fmt-strip">
-      <a href="formats.html"><img src="media/formats/ocean.jpg" alt="Story card clip" loading="lazy"><span>Story card</span></a>
-      <a href="formats.html"><img src="media/formats/star.jpg" alt="Star guest clip" loading="lazy"><span>Star guest</span></a>
+      <a href="formats.html"><img src="media/formats/audiobook.jpg" alt="Story pictures clip" loading="lazy"><span>Story pictures</span></a>
       <a href="formats.html"><img src="media/formats/corners.jpg" alt="Boxed hosts clip" loading="lazy"><span>Boxed hosts</span></a>
-      <a href="formats.html"><img src="media/formats/pencil.jpg" alt="Line art clip" loading="lazy"><span>Line art</span></a>
+      <a href="formats.html"><img src="media/formats/split.jpg" alt="Split screen clip" loading="lazy"><span>Split screen</span></a>
       <a href="formats.html"><img src="media/formats/kt_moment.jpg" alt="Crowd moment clip" loading="lazy"><span>Crowd moment</span></a>
-      <a href="formats.html"><img src="media/formats/tim_toon.jpg" alt="Cartoon clip" loading="lazy"><span>Cartoon</span></a>
-      <a href="formats.html"><img src="media/formats/pat_monkey.jpg" alt="Monkey puppet clip" loading="lazy"><span>Monkey puppet</span></a>
+      <a href="formats.html"><img src="media/formats/kt_set.jpg" alt="Full set clip" loading="lazy"><span>Full set</span></a>
+      <a href="formats.html"><img src="media/formats/classic_toon.jpg" alt="Cartoon clip" loading="lazy"><span>Cartoon</span></a>
+      <a href="formats.html"><img src="media/formats/tim_toon.jpg" alt="Monkey puppet clip" loading="lazy"><span>Monkey puppet</span></a>
       <a href="formats.html"><img src="media/formats/aj_toon.jpg" alt="One-liner cartoon clip" loading="lazy"><span>One-liner</span></a>
     </div>
     <div class="row-head"><h3>Our clips that took off</h3><a href="formats.html">See every format &rarr;</a></div>
     <div class="wall" id="wall"></div>
-    <div class="cta-row"><a class="btn btn-primary" href="#start">Get a free clip from your show &rarr;</a></div>
   </div>
 </section>
 
-<section class="sec" id="reviews">
+<section class="sec alt" id="reviews">
   <div class="wrap">
     <div class="kicker">Reviews</div>
     <h2 class="h2">Don't take our word for it. Take theirs.</h2>
@@ -447,7 +468,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
       <div class="rev">
         <div class="stars" aria-label="5 stars">★★★★★</div>
         <blockquote>&ldquo;Finding the right audience is tough; but my Monkey made it happen!&rdquo;</blockquote>
-        <p class="full">&ldquo;A terrific creative partner, helping me with everything from website development to podcast marketing and promotional reels. Great ideas, great support, and a pleasure to work with!&rdquo; Behind the quote: promo reels from every show, his own site, a free-book signup, a free audio course, and a search box over his whole archive.</p>
+        <p class="full">&ldquo;A terrific creative partner, helping me with everything from website development to podcast marketing and promotional reels. Great ideas, great support, and a pleasure to work with!&rdquo; This is the package, running: reels from every show, his own site, a free-book signup, a free course, and a search box over his whole archive.</p>
         <div class="who">R. Scott Edwards<span>Creator/Podcast Producer, <a href="https://www.youtube.com/channel/UCgpRc7T8MSxixDAlkzCXtrg" target="_blank" rel="noopener">Tag Team Talent Podcast</a></span></div>
         <div class="thumbs">
           <a href="https://relay.findyourmonkey.com/scratch-k9x2/scott-reels-7c1e/marc.mp4" target="_blank" rel="noopener"><img src="media/clients/scott-reel-marc.jpg" alt="A Tag Team Talent promo reel" loading="lazy"><span class="cap">Reel</span></a>
@@ -470,151 +491,108 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   </div>
 </section>
 
-<section class="sec alt" id="why">
+<section class="sec" id="why">
   <div class="wrap">
     <div class="kicker">Why ours are different</div>
     <h2 class="h2">The machine checks its own work, so you don't have to.</h2>
-    <p class="lead">Anything can chop a video into pieces. These are the things that make a clip unpostable, and every one is checked on every clip before you ever see it.</p>
+    <p class="lead">Anything can chop a video into pieces. These are the things that make a reel unpostable, and every one is checked on every reel before you ever see it.</p>
     <div class="checks">
-      <div class="check"><h4>Starts where the thought starts</h4><p>Clips never open or close mid-sentence, and the title quotes words actually spoken in that clip.</p></div>
+      <div class="check"><h4>Starts where the thought starts</h4><p>Reels never open or close mid-sentence, and the title quotes words actually spoken in that reel.</p></div>
       <div class="check"><h4>Your sponsor never gets clipped</h4><p>Ad reads are found and cut out before anything is made, so a promo code never ends up in a Short.</p></div>
-      <div class="check"><h4>Captions match the audio</h4><p>Every finished clip is transcribed again and compared to its own captions. Anything that drifted is rejected.</p></div>
-      <div class="check"><h4>Somebody is always on screen</h4><p>The crop follows a real person and is re-checked at every camera cut, not once per clip.</p></div>
+      <div class="check"><h4>Captions match the audio</h4><p>Every finished reel is transcribed again and compared to its own captions. Anything that drifted is rejected.</p></div>
+      <div class="check"><h4>Somebody is always on screen</h4><p>The crop follows a real person and is re-checked at every camera cut, not once per reel.</p></div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="how">
+<section class="sec alt" id="how">
   <div class="wrap">
     <div class="kicker">How it works</div>
     <h2 class="h2">Three steps. Then it just runs.</h2>
     <div class="steps">
-      <div class="step"><div class="k">1</div><h3>Send us your show</h3><p>A link is enough. We cut a clip from a real episode and send it to you, free, so you can judge the work before you spend a cent.</p></div>
-      <div class="step"><div class="k">2</div><h3>Pick what you want</h3><p>Clips, an archive, a course, or all three. Tell us the look you like. You approve the first batch before anything posts.</p></div>
-      <div class="step"><div class="k">3</div><h3>It runs while you don't</h3><p>New episode drops, the work follows. We host it, watch it and fix it. You get the results and your time back.</p></div>
+      <div class="step"><div class="k">1</div><h3>Sign up</h3><p>$200 a month, no setup fee. Or send us your show first and we'll cut you a free reel so you can judge the work before you spend a cent.</p></div>
+      <div class="step"><div class="k">2</div><h3>Send us your show</h3><p>A link is enough. Your archive and your first reels come first. Then you pick the next build: the website, the signup page or the course. We do them one at a time, in your order.</p></div>
+      <div class="step"><div class="k">3</div><h3>It runs while you don't</h3><p>New episode drops, reels land on your board, the archive grows, your site stays current. We host it, watch it and fix it. You make the show.</p></div>
     </div>
   </div>
 </section>
 
-<section class="sec alt" id="pricing">
+<section class="sec" id="rules">
   <div class="wrap">
-    <div class="kicker">Pricing</div>
-    <h2 class="h2">Simple prices. Cheap on purpose.</h2>
-    <p class="lead">No account managers, no studio, no office: one person and a rack of machines. You pay per clip, not per hour, so we never have a reason to take longer.</p>
-    <div class="plans">
-      <div class="plan hot">
-        <span class="flag">Most popular</span>
-        <h3>Clips</h3>
-        <div class="amt">$200<small> / month</small></div>
-        <div class="note">plus $100 one-time setup</div>
-        <table class="tiers">
-          <tr><td>8 clips a month</td><td>$200</td></tr>
-          <tr><td>20 clips a month</td><td>$400</td></tr>
-          <tr><td>40 clips a month</td><td>$700</td></tr>
-          <tr><td>Every clip past 40</td><td>$13</td></tr>
-        </table>
-        <ul><li>Any format, matched to your show</li><li>Captions, titles and hashtags included</li><li>Cancel any month</li></ul>
-        <a class="btn btn-primary" href="#start">Start with a free clip</a>
-      </div>
-      <div class="plan">
-        <h3>Searchable archive</h3>
-        <div class="amt">$299<small> to build</small></div>
-        <div class="note">then from $19 / month, priced on your episode count</div>
-        <table class="tiers">
-          <tr><td>Up to 250 episodes</td><td>$299 + $19/mo</td></tr>
-          <tr><td>251 to 750</td><td>$499 + $29/mo</td></tr>
-          <tr><td>751 to 1,500</td><td>$699 + $49/mo</td></tr>
-          <tr><td>1,501 and up</td><td>from $799 + $69/mo</td></tr>
-        </table>
-        <ul><li>Live within a day for most shows</li><li>Setup refunded if we can't build it</li></ul>
-        <a class="btn btn-ghost" href="archive.html">Price my archive</a>
-      </div>
-      <div class="plan">
-        <h3>Paid course</h3>
-        <div class="amt">$0<small> up front</small></div>
-        <div class="note">nothing monthly &middot; we take a small share of each sale</div>
-        <ul><li>Sales page with a free preview lesson</li><li>Checkout on your own Stripe</li><li>Lessons, workbooks and weekly unlocks</li><li>Hosting, video and sign-in handled</li><li>If it doesn't sell, you owe us nothing</li></ul>
-        <a class="btn btn-ghost" href="courses.html">See how it works</a>
-      </div>
+    <div class="kicker">The rules</div>
+    <h2 class="h2">The fine print, in plain English.</h2>
+    <p class="lead">No surprises on either side. This is exactly how the package works.</p>
+    <div class="rules">
+      <div class="rule"><div class="n">01</div><div><h4>$200 a month, that's it</h4><p>No setup fee, no contract. Cancel any time and billing stops at the end of the month you've paid for. No part-month refunds.</p></div></div>
+      <div class="rule"><div class="n">02</div><div><h4>One show, one package</h4><p>The package covers one show or one brand. Running two shows? That's two packages.</p></div></div>
+      <div class="rule"><div class="n">03</div><div><h4>At least two reels a week</h4><p>Cut from your new episodes. We often send more. Reels don't roll over: a week with no new episode is a week with no new reels.</p></div></div>
+      <div class="rule"><div class="n">04</div><div><h4>Big builds, one at a time</h4><p>Your archive, website, signup page and course are each built in turn, in the order you choose, then kept running.</p></div></div>
+      <div class="rule"><div class="n">05</div><div><h4>Small changes, unlimited</h4><p>Send a screenshot or a sentence: a word, a color, a cut point, a photo swap. A brand-new build gets its turn in the line.</p></div></div>
+      <div class="rule"><div class="n">06</div><div><h4>You see it before anyone else</h4><p>Reels land on your review board first. Nothing goes on your site or your channels until you say so.</p></div></div>
+      <div class="rule"><div class="n">07</div><div><h4>You own everything</h4><p>Your reels, transcripts, site, signup list and course are yours. Leave any time and we hand over the files and your list.</p></div></div>
+      <div class="rule"><div class="n">08</div><div><h4>We never buy views</h4><p>No fake followers, no bought traffic, no promised numbers. What we report is real people only.</p></div></div>
+      <div class="rule"><div class="n">09</div><div><h4>Your material, your rights</h4><p>Send us things you own or have permission to use. Your guests' releases are on you.</p></div></div>
+      <div class="rule"><div class="n">10</div><div><h4>Not in the box</h4><p>Ad spend, your web address's yearly fee, printing or shipping, and big custom apps. Ask and we'll tell you straight what those would cost.</p></div></div>
     </div>
-    <div class="extras">
-      <div class="k">Add-ons</div>
-      <span>Transcripts &amp; show notes <b>$15</b>/ep</span>
-      <span>Guest pack, 4 clips <b>$35</b></span>
-      <span>Ad break markers <b>$20</b>/ep</span>
-      <span>Promo audio from your script <b>$75</b></span>
-      <span>Original theme music <b>$60</b></span>
-      <span>We post them for you <b>$350</b>/mo</span>
-    </div>
-    <div class="guar"><span>Free sample before you pay anything</span><span>No contracts</span><span>You own everything we make for you</span><span><a href="price.html" style="color:var(--orange-ink);font-weight:700">Price your exact show &rarr;</a></span></div>
+    <p class="rules-foot">The full legal version lives in our <a href="terms.html">terms</a>. Signing up means you accept them.</p>
   </div>
 </section>
 
-<section class="sec" id="try">
+<section class="sec alt" id="try">
   <div class="wrap">
     <div class="kicker">Try it yourself</div>
     <h2 class="h2">Play with the real thing, right now.</h2>
-    <p class="lead">These are live on the internet. No signup, no demo call, no waiting on us.</p>
+    <p class="lead">These are live. No signup, no demo call, no waiting on us.</p>
     <div class="try">
       <a href="https://searchtony.com" target="_blank" rel="noopener"><span class="k">Archive search</span><span class="n">Search Tony</span><span class="p">Type any phrase and jump to the second it was said, across a thousand hours of a comedy show.</span><span class="g">Search it &rarr;</span></a>
-      <a href="https://relay.findyourmonkey.com/askedge/" target="_blank" rel="noopener"><span class="k">Archive search</span><span class="n">Ask the Edge</span><span class="p">Ask a question in your own words and hear the moment a podcast host actually answered it.</span><span class="g">Ask it &rarr;</span></a>
-      <a href="https://relay.findyourmonkey.com/learn/sample/join" target="_blank" rel="noopener"><span class="k">Paid course</span><span class="n">Demo course</span><span class="p">A real course built on our platform. Enroll with any email, no card, nothing charged.</span><span class="g">Enroll free &rarr;</span></a>
-      <a class="off" aria-disabled="true"><span class="k">Reseller tool &middot; retired</span><span class="n">Picker AI</span><span class="p">Point it at a box lot and see what the pile is worth, item by item, from live sold prices.</span><span class="g">Retired</span></a>
-      <a class="off" aria-disabled="true"><span class="k">Reseller tool</span><span class="n">eBay Store Audit</span><span class="p">Hand it a store and get back the specific things costing you sales.</span></a>
-      <a href="https://melt.findyourmonkey.com" target="_blank" rel="noopener"><span class="k">Calculator</span><span class="n">Melt Check</span><span class="p">Live scrap value for gold and silver at today's spot price.</span><span class="g">Check a price &rarr;</span></a>
-      <a href="https://findyourmonkey.itch.io/super-chini-family" target="_blank" rel="noopener"><span class="k">Yes, games too</span><span class="n">Super Chini Family</span><span class="p">An 8-bit boardwalk platformer built for a pro wrestler. Plays in your browser, and on a real Roku.</span><span class="g">Play it &rarr;</span></a>
-      <a href="https://relay.findyourmonkey.com/monkeygame/" target="_blank" rel="noopener"><span class="k">Our own game</span><span class="n">Monkey Run</span><span class="p">Our stop-motion puppet monkey, running and jumping through a side-scroller.</span><span class="g">Play it &rarr;</span></a>
+      <a href="https://scottscomedystuff.com" target="_blank" rel="noopener"><span class="k">Website</span><span class="n">A real show's site</span><span class="p">Shows, reels, a search box over the whole archive, a free book and a free course, all in one place.</span><span class="g">Visit it &rarr;</span></a>
+      <a href="https://relay.findyourmonkey.com/learn/sample/join" target="_blank" rel="noopener"><span class="k">Course</span><span class="n">Demo course</span><span class="p">A real course built on our platform. Enroll with any email, no card, nothing charged.</span><span class="g">Enroll free &rarr;</span></a>
+      <a href="formats.html"><span class="k">Reels</span><span class="n">Every look</span><span class="p">One of every reel style we cut, from story cards to a cartoon monkey, on one page.</span><span class="g">Watch them &rarr;</span></a>
     </div>
   </div>
 </section>
 
-<section class="sec alt" id="faq">
+<section class="sec" id="faq">
   <div class="wrap">
     <div class="kicker">Questions</div>
     <h2 class="h2">The short answers.</h2>
     <div class="faq">
-      <details><summary>Is the free clip really free?</summary><div class="a">Yes. Send us a link to your show and we'll cut a clip from a real episode and send it to you. No card, no call, no obligation. If you like it, we talk about the rest.</div></details>
-      <details><summary>What do I need to send you?</summary><div class="a">Just a link: your podcast, YouTube channel or RSS feed. We take it from there. For a course, send whatever you already have: videos, a book, episodes or notes.</div></details>
-      <details><summary>Do I have to sign a contract?</summary><div class="a">No. Clips are month to month and you can stop any month. The archive's monthly fee can be cancelled whenever. Courses cost nothing unless they sell. <a href="terms.html">Full terms</a>.</div></details>
-      <details><summary>Will it sound like my show?</summary><div class="a">That's the point. Clips start and end where your thoughts do, titles quote what was actually said, and you pick the look. You approve the first batch before anything goes out.</div></details>
+      <details><summary>Is it really everything for $200 a month?</summary><div class="a">Yes. Reels, the searchable archive, your website, the signup page, a course, promos and the rest. The only extras are things nobody can include, like ad spend or your web address's yearly fee. <a href="#rules">See the rules</a>.</div></details>
+      <details><summary>Can I try it before I pay?</summary><div class="a">Yes. Send us your show and we'll cut a free reel from a real episode. No card, no call, no obligation. <a href="#start">Get one here</a>.</div></details>
+      <details><summary>Do I have to sign a contract?</summary><div class="a">No. It's month to month. Cancel whenever and billing stops at the end of the month you've paid for. <a href="terms.html">Full terms</a>.</div></details>
+      <details><summary>What do I need to send you?</summary><div class="a">A link to your show: podcast, YouTube channel or RSS feed. We take it from there. For the course or signup page, whatever you already have: a book, videos, notes.</div></details>
+      <details><summary>How fast does it start?</summary><div class="a">Your first reels and your archive come first, usually within the first week. The website, signup page and course follow one at a time, in the order you pick.</div></details>
+      <details><summary>I already have a website. Do I need a new one?</summary><div class="a">No. We can build you one, or put the pieces on the site you have: the archive search drops onto any page with two lines of code.</div></details>
+      <details><summary>Do you post the reels for me?</summary><div class="a">They land on your review board, ready to post. Most shows post their own so the reels go out from their own accounts. Tell us if you need a hand.</div></details>
       <details><summary>Is a person involved, or is it all AI?</summary><div class="a">Both. Our machines do the finding, cutting, captioning and checking, around the clock. A real person, Chris, runs the studio, answers your messages and makes the calls a machine shouldn't.</div></details>
-      <details><summary>Who owns what you make?</summary><div class="a">You do. The clips, the transcripts, the course and its students and money are all yours. Course payments go straight into your own Stripe account.</div></details>
-      <details><summary>Do you post the clips for me?</summary><div class="a">We can. Most shows post their own, but we'll schedule and post them for you, and flag comments worth answering, for $350 a month.</div></details>
-      <details><summary>I don't have a podcast. Can you still help?</summary><div class="a">Probably. If something in your work is repetitive, a machine can usually do it. We've built inventory apps, pricing tools, games, promos and music. <a href="#start">Tell us what eats your time</a>.</div></details>
+      <details><summary>Who owns what you make?</summary><div class="a">You do: the reels, transcripts, site, signup list and course, and every dollar your course earns. Leave any time and we hand it all over.</div></details>
     </div>
   </div>
 </section>
 
-<section class="sec" id="start">
+<section class="sec" id="start" style="padding-top:0">
   <div class="wrap">
     <div class="start">
       <div>
-        <h2>Get a free clip from <em>your</em> show.</h2>
-        <p>Send us your show and we'll cut a real clip from it and email it to you, free. Then you decide.</p>
-        <div class="list"><span>No card, no call, no obligation</span><span>A real clip from a real episode</span><span>Reply comes from Chris, a real person</span></div>
+        <h2>Your whole show, handled. <em>$200 a month.</em></h2>
+        <p>Sign up and send us your show. Your first reels and your searchable archive come first.</p>
+        <div class="list"><span>No setup fee</span><span>No contract, cancel any month</span><span>You own everything we make</span></div>
+        <a class="btn btn-primary btn-big buy" href="https://buy.stripe.com/cNibJ034adR57NG02y0480q">Start for $200 / month &rarr;</a>
+        <div class="or">Not sure yet? Send us your show and we'll cut you a free reel first. Then you decide.</div>
       </div>
       <div>
         <form id="leadForm" novalidate>
+          <h3>Get a free reel from your show</h3>
           <div class="two">
             <label>Your name<input name="name" autocomplete="name" placeholder="First name is fine"></label>
             <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
           </div>
           <label>Link to your show<input name="show" placeholder="Podcast, YouTube channel or RSS link"></label>
-          <label>What are you after?
-            <select name="want">
-              <option value="free clip">A free sample clip</option>
-              <option value="clips">Clips every month</option>
-              <option value="archive">A searchable archive</option>
-              <option value="course">A paid course</option>
-              <option value="promo or music">Promos or music</option>
-              <option value="custom">Something custom</option>
-            </select>
-          </label>
-          <label>Anything else? <span style="font-weight:400">(optional)</span><textarea name="note" placeholder="Your favourite episode, the look you like, or what eats your time"></textarea></label>
+          <label>Anything else? <span style="font-weight:400">(optional)</span><textarea name="note" placeholder="Your favourite episode, the look you like, or a question"></textarea></label>
           <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
           <button class="btn btn-primary" type="submit" id="leadBtn">Send it &rarr;</button>
           <div class="err" id="leadErr"></div>
-          <div class="fine">We'll only use your email to reply to you. Prefer email? <a href="mailto:findyourmonkey@gmail.com?subject=Free%20clip%20for%20my%20show">findyourmonkey@gmail.com</a></div>
+          <div class="fine">We'll only use your email to reply to you. Prefer email? <a href="mailto:findyourmonkey@gmail.com?subject=Free%20reel%20for%20my%20show">findyourmonkey@gmail.com</a></div>
         </form>
         <div class="ok" id="leadOk"><h3>Got it. You're in.</h3><p>Chris will email you back, usually within a day. Keep an eye on your inbox (and the spam folder, just in case).</p></div>
       </div>
@@ -624,7 +602,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 
 <div class="tagline">
   <h2>We are no longer burdened by the <em>impossible.</em></h2>
-  <p>Built by one person and a rack of machines that never sleep, for anyone with a grind worth killing.</p>
+  <p>Built by one person and a rack of machines that never sleep, so you can just make the show.</p>
   <a class="egg" href="brain.html" aria-label="There is something in here" title=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke-width="4" stroke-dasharray="3.1 3.18"/><circle cx="12" cy="12" r="5.6" stroke-width="1.6"/><circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/></svg></a>
 </div>
 
@@ -632,31 +610,30 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   <div class="foot">
     <div>
       <a class="logo" href="#top" style="display:inline-flex;padding:0"><img src="brand/mark-160.png" alt="" width="34" height="34"><span class="wm">findyour<span>monkey</span></span></a>
-      <div class="tag">Done-for-you AI studio. Clips, searchable archives, paid courses and custom automation.</div>
+      <div class="tag">The Monkey Package: reels, a searchable archive, a website, an email list and a course. $200 a month.</div>
     </div>
-    <div><h5>Services</h5><a href="formats.html">Clip formats</a><a href="archive.html">Searchable archive</a><a href="courses.html">Paid courses</a><a href="price.html">Price your show</a></div>
+    <div><h5>The package</h5><a href="#package">What you get</a><a href="#rules">The rules</a><a href="formats.html">Reel looks</a><a href="courses.html">Courses</a></div>
     <div><h5>Fun stuff</h5><a href="https://www.etsy.com/shop/findyourmonkeyshop" target="_blank" rel="noopener">Monkey merch</a><a href="https://findyourmonkey.itch.io" target="_blank" rel="noopener">Games</a><a href="#try">Live demos</a></div>
     <div><h5>Company</h5><a href="#start">Contact</a><a href="mailto:findyourmonkey@gmail.com">findyourmonkey@gmail.com</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></div>
   </div>
 </footer>
 
-<div class="sticky-cta" id="sticky"><a class="btn btn-primary" href="#start">Get a free clip from your show</a></div>
+<div class="sticky-cta" id="sticky"><a class="btn btn-primary" href="#price">The Monkey Package &middot; $200 / month</a></div>
 
 <script>
 (function(){
   if(location.protocol==='http:'&&location.hostname!=='localhost'){location.replace('https://'+location.host+location.pathname+location.search+location.hash);return}
 
-  // mobile menu
   var nav=document.getElementById('nav'),tg=document.getElementById('navToggle');
   tg.addEventListener('click',function(){var o=nav.classList.toggle('open');tg.setAttribute('aria-expanded',o);tg.textContent=o?'✕':'☰'});
   document.getElementById('navLinks').addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');tg.textContent='☰';tg.setAttribute('aria-expanded','false')}});
 
-  // sticky mobile CTA: show after the hero, hide at the form
-  var sticky=document.getElementById('sticky'),start=document.getElementById('start');
-  function onScroll(){var y=window.scrollY,s=start.getBoundingClientRect().top;sticky.classList.toggle('show',y>650&&s>window.innerHeight)}
+  // sticky mobile CTA: show after the hero, hide once the price card or the form is on screen
+  var sticky=document.getElementById('sticky'),start=document.getElementById('start'),price=document.getElementById('price');
+  function onScroll(){var y=window.scrollY,h=window.innerHeight,s=start.getBoundingClientRect(),p=price.getBoundingClientRect();
+    var onPrice=p.top<h&&p.bottom>0;sticky.classList.toggle('show',y>650&&s.top>h&&!onPrice)}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  // live numbers + clip wall
   var fmt=function(n){return n.toLocaleString('en-US')};
   function countUp(el,target){
     if(!el)return;
@@ -682,17 +659,14 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   }
   fetch('clips.json?t='+Date.now()).then(function(r){return r.json()}).then(render).catch(function(){});
 
-  // easter egg: tap the top logo while already at the top of the page to open the brain
   document.getElementById('navLogo').addEventListener('click',function(e){if(window.scrollY<40){e.preventDefault();location.href='brain.html'}});
-  // easter egg: type "monkey" anywhere (outside a form field) to open the brain
   var typed='';document.addEventListener('keydown',function(e){var t=e.target;if(t&&/INPUT|TEXTAREA|SELECT/.test(t.tagName))return;if(!e.key||e.key.length!==1)return;typed=(typed+e.key.toLowerCase()).slice(-6);if(typed==='monkey')location.href='brain.html'});
 
-  // lead form -> relay quote server (/api/lead), mailto fallback on any failure
   var f=document.getElementById('leadForm'),btn=document.getElementById('leadBtn'),err=document.getElementById('leadErr');
   f.addEventListener('submit',function(e){
     e.preventDefault();err.style.display='none';
-    var data={};new FormData(f).forEach(function(v,key){data[key]=v});data.page='home';
-    if(!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(data.email||'')){err.textContent='Please add an email so we can send you the clip.';err.style.display='block';return}
+    var data={};new FormData(f).forEach(function(v,key){data[key]=v});data.page='home';data.want='free reel';
+    if(!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(data.email||'')){err.textContent='Please add an email so we can send you the reel.';err.style.display='block';return}
     btn.disabled=true;btn.textContent='Sending…';
     fetch('https://relay.findyourmonkey.com/quote/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
@@ -702,8 +676,8 @@ footer{border-top:1px solid var(--border);margin-top:60px}
       })
       .catch(function(x){
         btn.disabled=false;btn.textContent='Send it →';
-        var body=encodeURIComponent('Name: '+(data.name||'')+'\nShow: '+(data.show||'')+'\nWant: '+(data.want||'')+'\n\n'+(data.note||''));
-        err.innerHTML=(x&&x.message&&x.message!=='failed'&&x.message.indexOf('fetch')<0?x.message+' ':'That didn\'t go through. ')+'<a style="color:inherit;text-decoration:underline" href="mailto:findyourmonkey@gmail.com?subject=Free%20clip%20for%20my%20show&body='+body+'">Send it by email instead</a>.';
+        var body=encodeURIComponent('Name: '+(data.name||'')+'\nShow: '+(data.show||'')+'\n\n'+(data.note||''));
+        err.innerHTML=(x&&x.message&&x.message!=='failed'&&x.message.indexOf('fetch')<0?x.message+' ':'That didn\'t go through. ')+'<a style="color:inherit;text-decoration:underline" href="mailto:findyourmonkey@gmail.com?subject=Free%20reel%20for%20my%20show&body='+body+'">Send it by email instead</a>.';
         err.style.display='block';
       });
   });
