@@ -67,6 +67,19 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 .collage span{position:absolute;left:8px;bottom:8px;background:rgba(22,19,17,.86);color:var(--cream);font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:9px}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.collage{max-width:460px;margin:8px auto 22px;width:100%}}
 
+/* highlights strip */
+.hl{margin-top:26px}
+.hl-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.hl-head b{font-family:'Syne',sans-serif;font-size:17px}
+.hl-head span{font-size:12.5px;color:var(--muted)}
+.hl-row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hl-row::-webkit-scrollbar{display:none}
+.hl-row a{flex:0 0 118px;aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;background:#1c1815;border:1px solid var(--border);scroll-snap-align:start;transition:transform .15s}
+.hl-row a:hover{transform:translateY(-3px)}
+.hl-row img{width:100%;height:100%;object-fit:cover}
+.hl-row .v{position:absolute;left:6px;bottom:6px;background:rgba(22,19,17,.86);color:var(--cream);font:700 11px 'JetBrains Mono',monospace;padding:4px 8px;border-radius:8px}
+.hl-row .v b{color:#f2c14e}
+.hl:empty,.hl.none{display:none}
 /* stats */
 .ribbon{max-width:1120px;margin:0 auto;padding:0 28px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surface);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
@@ -254,6 +267,10 @@ footer{border-top:1px solid var(--border);margin-top:60px}
     <div class="stat"><div class="n">24/7</div><div class="l">Machines running</div></div>
   </div>
   <div class="stats-note"><span class="dot"></span>Live numbers, refreshed every day.</div>
+  <div class="hl none" id="hl">
+    <div class="hl-head"><b>Our highlights</b><span>Swipe &rarr;</span></div>
+    <div class="hl-row" id="hlRow"></div>
+  </div>
 </div>
 
 <section class="sec alt" id="branches">
@@ -472,6 +489,16 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   var fmt=function(n){return n.toLocaleString('en-US')};
   fetch('https://findyourmonkey.com/clips.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
     [['s-views',d.total_views],['s-recent',d.views_30d],['s-clips',d.total_clips]].forEach(function(p){if(p[1])document.getElementById(p[0]).textContent=fmt(p[1])});
+    var k=function(v){return v>=1e6?(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':v>=1000?Math.round(v/1000)+'K':String(v)};
+    var row=document.getElementById('hlRow'),n=0;
+    (d.top||[]).slice(0,12).forEach(function(c){
+      var a=document.createElement('a');a.target='_blank';a.rel='noopener';
+      var v='<span class="v"><b>'+k(c.views||0)+'</b> views</span>';
+      if(c.platform==='ig'){if(!c.thumb||!c.url)return;a.href=c.url;a.innerHTML='<img loading="lazy" alt="Clip" src="'+c.thumb+'" onerror="this.parentNode.remove()">'+v}
+      else{if(!c.id)return;a.href='https://www.youtube.com/shorts/'+c.id;a.innerHTML='<img loading="lazy" alt="Clip" src="https://i.ytimg.com/vi/'+c.id+'/oar2.jpg" onerror="this.onerror=function(){this.parentNode.remove()};this.src=\'https://i.ytimg.com/vi/'+c.id+'/hqdefault.jpg\'">'+v}
+      row.appendChild(a);n++;
+    });
+    if(n)document.getElementById('hl').classList.remove('none');
   }).catch(function(){});
   // lead form -> same lead inbox as the live site
   var f=document.getElementById('leadForm'),btn=document.getElementById('leadBtn'),err=document.getElementById('leadErr');
