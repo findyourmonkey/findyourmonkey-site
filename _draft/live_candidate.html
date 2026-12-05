@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<title>Find Your Monkey — your own AI crew, running the grind for you</title>
+<meta name="description" content="Whatever eats your time, we build the machine that does it, then keep it running. For shows, stores, local businesses and brands.">
+<link rel="canonical" href="https://findyourmonkey.com/">
+<meta property="og:title" content="Find Your Monkey — your own AI crew, running the grind for you">
+<meta property="og:description" content="Whatever eats your time, we build the machine that does it, then keep it running. For shows, stores, local businesses and brands.">
+<meta property="og:image" content="https://findyourmonkey.com/brand/og-card.png">
+<meta property="og:url" content="https://findyourmonkey.com">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://findyourmonkey.com/brand/og-card.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6229862091497810" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#faf6ef;--surface:#fff;--surface2:#f4efe6;--border:#e6ddd0;--ink:#241d19;--tan:#6b5a4a;--muted:#766652;--dim:#d8cebe;--orange:#e8834f;--orange2:#f2a35e;--orange-ink:#a8531f;--gold:#a8790c;--mint:#1a7a5e;--night:#161311;--cream:#f5ede1;--r:18px}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:'Syne',sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint);display:inline-flex;align-items:center;gap:9px}
+.eyebrow:before{content:"";width:20px;height:2px;border-radius:2px;background:currentColor}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:12px}
+.h2{font-size:clamp(28px,4.2vw,44px);font-weight:800;max-width:780px}
+.h2 em{font-style:normal;color:var(--orange-ink)}
+.lead{color:var(--tan);font-size:17px;max-width:640px;margin-top:14px}
+section{scroll-margin-top:80px}
+.sec{padding:88px 0}
+.sec.alt{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;padding:15px 28px;border-radius:99px;border:none;cursor:pointer;transition:transform .12s,background .15s,border-color .15s;font-family:inherit;line-height:1.2}
+.btn-primary{background:var(--orange);color:#1a1210;box-shadow:0 6px 18px -8px rgba(232,131,79,.7)}
+.btn-primary:hover{background:var(--orange2);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--dim)}
+.btn-ghost:hover{border-color:var(--tan)}
+.btn-sm{padding:10px 18px;font-size:14px}
+
+
+nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-in{max-width:1120px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:28px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:'Syne',sans-serif;font-weight:800;font-size:16px}
+.logo img{width:38px;height:38px}
+.logo .wm{display:flex;flex-direction:column;line-height:.92}.logo .wm span{color:var(--orange-ink)}
+.nav-links{display:flex;gap:24px;margin-left:auto;align-items:center}
+.nav-links a{text-decoration:none;font-size:14px;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--ink)}
+.nav-toggle{display:none;margin-left:auto;background:none;border:1.5px solid var(--dim);border-radius:10px;width:42px;height:40px;cursor:pointer;font-size:18px;color:var(--ink)}
+@media(max-width:860px){.nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--border);padding:8px 20px 18px}.nav-links a{padding:13px 4px;font-size:16px;border-bottom:1px solid var(--border)}.nav-links a.btn{margin-top:14px;border:none;color:#1a1210}nav.open .nav-links{display:flex}.nav-toggle{display:block}.nav-in{padding:10px 20px}}
+
+/* hero */
+.hero{padding:72px 0 56px;position:relative}
+.hero:before{content:"";position:absolute;top:0;right:-160px;width:560px;height:560px;background:radial-gradient(circle,rgba(232,131,79,.14),transparent 64%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.showcase{justify-self:center;width:250px}
+.show-phone{position:relative;width:100%;aspect-ratio:9/17;border-radius:34px;border:8px solid var(--night);background:#000;overflow:hidden;box-shadow:0 34px 60px -30px rgba(36,29,25,.65)}
+.show-phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .7s}
+.show-phone img.on{opacity:1}
+.show-cap{margin-top:14px;text-align:center;font-weight:700;font-size:15px;min-height:24px}
+.show-cap span{color:var(--orange-ink)}
+.show-dots{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.show-dots i{width:7px;height:7px;border-radius:50%;background:var(--dim);display:block;transition:background .3s}
+.show-dots i.on{background:var(--orange)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:30px}.showcase{width:190px}}
+@media(prefers-reduced-motion:reduce){.show-phone img{transition:none}}
+.hl-row a .v.lbl{font-family:'Inter',sans-serif;font-size:11px}
+
+.hero h1{font-size:clamp(40px,6.2vw,68px);font-weight:800;margin:20px 0 22px}
+.hero h1 em{font-style:normal;color:var(--orange-ink)}
+.hero p.sub{font-size:19px;color:var(--tan);max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.assure{margin-top:16px;font-size:13.5px;color:var(--muted);display:flex;gap:8px 18px;flex-wrap:wrap}
+.assure span:before{content:"✓ ";color:var(--mint);font-weight:700}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+.collage a{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--border);background:#1c1815;aspect-ratio:4/5;box-shadow:0 22px 40px -28px rgba(36,29,25,.6);transition:transform .15s}
+.collage a:hover{transform:translateY(-3px)}
+.collage a:nth-child(2){transform:translateY(22px)}.collage a:nth-child(2):hover{transform:translateY(19px)}
+.collage a:nth-child(4){transform:translateY(22px)}.collage a:nth-child(4):hover{transform:translateY(19px)}
+.collage img{width:100%;height:100%;object-fit:cover;object-position:top}
+.collage span{position:absolute;left:8px;bottom:8px;background:rgba(22,19,17,.86);color:var(--cream);font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:9px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.collage{max-width:460px;margin:8px auto 22px;width:100%}}
+
+/* highlights strip */
+.hl{margin-top:8px}
+.hl-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.hl-head b{font-family:'Syne',sans-serif;font-size:17px}
+.hl-head span{font-size:12.5px;color:var(--muted)}
+.hl-row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hl-row::-webkit-scrollbar{display:none}
+.hl-row a{flex:0 0 118px;aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;background:#1c1815;border:1px solid var(--border);scroll-snap-align:start;transition:transform .15s}
+.hl-row a:hover{transform:translateY(-3px)}
+.hl-row img{width:100%;height:100%;object-fit:cover}
+.hl-row .v{position:absolute;left:6px;bottom:6px;background:rgba(22,19,17,.86);color:var(--cream);font:700 11px 'JetBrains Mono',monospace;padding:4px 8px;border-radius:8px}
+.hl-row .v b{color:#f2c14e}
+.hl:empty,.hl.none{display:none}
+/* stats */
+.ribbon{max-width:1120px;margin:0 auto;padding:0 28px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surface);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
+.stat{padding:22px 24px;border-right:1px solid var(--border);container-type:inline-size;min-width:0}
+.stat:last-child{border-right:none}
+.stat .n{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:min(32px,15cqi);color:var(--gold);white-space:nowrap;line-height:1.15}
+.stat .n.o{color:var(--orange-ink)}
+.stat .l{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin-top:6px}
+.stats-note{font-size:12.5px;color:var(--muted);margin-top:10px;display:flex;align-items:center;gap:8px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--mint);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}html{scroll-behavior:auto}}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:none}.stat:nth-child(-n+2){border-bottom:1px solid var(--border)}}
+.trust{display:flex;align-items:center;gap:14px 30px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-size:14px}
+.trust b{font-family:'Syne',sans-serif;color:var(--ink);font-size:15px}
+.trust .who{display:flex;flex-direction:column;line-height:1.25}
+.trust .who small{font-size:12.5px;color:var(--muted)}
+
+/* branches */
+.branches{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.br{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:26px 22px 22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .15s,border-color .15s,box-shadow .15s;position:relative;overflow:hidden}
+.br:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c,var(--orange))}
+.br:hover{transform:translateY(-3px);border-color:var(--orange);box-shadow:0 18px 36px -24px rgba(36,29,25,.4)}
+.br .ic{width:50px;height:50px;border-radius:15px;background:var(--surface2);display:grid;place-items:center;font-size:25px}
+.br .for{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--mint)}
+.br h3{font-size:24px;font-weight:800}
+.br p{color:var(--tan);font-size:15px;flex:1}
+.br .go{font-weight:700;font-size:14px;color:var(--orange-ink)}
+@media(max-width:980px){.branches{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.branches{grid-template-columns:1fr}}
+
+.tabs{display:flex;gap:8px;margin-top:34px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:inline-flex;align-items:center;gap:8px;font:700 15px 'Inter',sans-serif;color:var(--tan);background:var(--bg);border:1.5px solid var(--border);border-radius:99px;padding:11px 18px;cursor:pointer}
+.tab i{font-style:normal;font-size:17px}
+.tab.on{background:var(--night);color:var(--cream);border-color:var(--night)}
+@media(max-width:560px){.tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.tab{justify-content:center;padding:12px 10px}}
+.panel{margin-top:34px}
+.js .panel{display:none}.js .panel.on{display:block}
+.panel h3.h2{font-size:clamp(26px,3.6vw,38px)}
+/* branch detail */
+.detail{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start;margin-top:8px}
+.detail .tag{display:inline-flex;align-items:center;gap:10px;font-family:'Syne',sans-serif;font-weight:800;font-size:15px;color:var(--orange-ink);margin-bottom:14px}
+.detail .tag i{font-style:normal;font-size:22px}
+.inc{list-style:none;margin-top:22px;display:flex;flex-direction:column}
+.inc li{padding:12px 0 12px 30px;border-bottom:1px solid var(--border);position:relative;font-size:15.5px}
+.inc li:last-child{border-bottom:0}
+.inc li:before{content:"";position:absolute;left:5px;top:19px;width:11px;height:6px;border-left:2.4px solid var(--mint);border-bottom:2.4px solid var(--mint);transform:rotate(-45deg)}
+.inc li span{display:block;color:var(--tan);font-size:14px}
+.side{display:flex;flex-direction:column;gap:14px}
+.proof{background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:20px}
+.sec.alt .proof{background:var(--bg)}.sec:not(.alt) .proof{background:var(--surface)}
+.proof .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:12px}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.thumbs a{display:block;border-radius:12px;overflow:hidden;aspect-ratio:9/16;background:#000;position:relative}
+.thumbs img{width:100%;height:100%;object-fit:cover;object-position:top}
+.thumbs .cap{position:absolute;left:5px;right:5px;bottom:5px;background:rgba(22,19,17,.86);color:var(--cream);font-size:10.5px;font-weight:600;padding:4px 6px;border-radius:7px;text-align:center}
+.links{display:flex;flex-direction:column;gap:8px}
+.links a{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 16px;border:1px solid var(--border);border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;background:var(--surface);transition:border-color .15s}
+.links a:hover{border-color:var(--orange)}
+.links a small{color:var(--orange-ink);font-weight:700;font-size:13px;white-space:nowrap}
+.pricebox{background:var(--night);color:var(--cream);border-radius:var(--r);padding:24px 24px 22px;position:relative;overflow:hidden}
+.pricebox:before{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;background:radial-gradient(circle,rgba(232,131,79,.32),transparent 65%)}
+.pricebox>*{position:relative}
+.pricebox .amt{font-family:'Syne',sans-serif;font-weight:800;font-size:44px;line-height:1}
+.pricebox .amt small{font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:#c9a988}
+.pricebox p{color:#d9cbbb;font-size:14.5px;margin:10px 0 16px}
+@media(max-width:900px){.detail{grid-template-columns:1fr;gap:26px}}
+
+/* crew offer */
+.crew{background:var(--night);color:var(--cream);border-radius:28px;padding:52px 44px;position:relative;overflow:hidden}
+.crew:before{content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;background:radial-gradient(circle,rgba(232,131,79,.28),transparent 65%)}
+.crew>*{position:relative}
+.crew .kicker{color:#f2c14e}
+.crew h2{font-size:clamp(30px,4.4vw,48px);font-weight:800;color:var(--cream);max-width:760px}
+.crew h2 em{font-style:normal;color:var(--orange)}
+.crew .lead{color:#d9cbbb}
+.menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.menu span{background:#241d19;border:1px solid #3a302a;color:var(--cream);font-size:14.5px;font-weight:600;padding:9px 14px;border-radius:99px}
+.crew-deal{display:grid;grid-template-columns:auto 1fr;gap:28px 40px;align-items:center;margin-top:36px;padding-top:30px;border-top:1px solid #3a302a}
+.crew-deal .amt{font-family:'Syne',sans-serif;font-weight:800;font-size:64px;line-height:1}
+.crew-deal .amt small{font-family:'Inter',sans-serif;font-size:17px;font-weight:500;color:#c9a988}
+.crew-deal ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.crew-deal li{font-size:15px;color:var(--cream)}
+.crew-deal li:before{content:"✓ ";color:#5fd9b4;font-weight:800}
+.crew .cta{margin-top:30px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.crew .cta span{color:#a8957f;font-size:14px}
+@media(max-width:760px){.crew{padding:38px 22px;border-radius:22px}.crew-deal{grid-template-columns:1fr;gap:18px}.crew-deal ul{grid-template-columns:1fr}.crew-deal .amt{font-size:52px}}
+/* allies */
+.allies{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.ally{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.ally .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint)}
+.ally b{font-family:'Syne',sans-serif;font-size:21px}
+.ally p{color:var(--tan);font-size:14.5px;flex:1}
+.allies{align-items:stretch}
+.ally .g{font-weight:700;font-size:14px;color:var(--orange-ink)}
+.ally.join{background:var(--bg);border-style:dashed}
+a.ally:hover{border-color:var(--orange)}
+@media(max-width:860px){.allies{grid-template-columns:1fr}}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.step{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:30px 24px 26px}
+.step .k{width:42px;height:42px;border-radius:50%;background:var(--orange);color:#1a1210;font-family:'Syne',sans-serif;font-weight:800;font-size:18px;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:20px;font-weight:700;margin-bottom:8px}
+.step p{color:var(--tan);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr;max-width:560px}}
+
+/* deal */
+.deal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.rule{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+.rule h4{font-family:'Syne',sans-serif;font-size:17px;font-weight:700;margin-bottom:4px}
+.rule p{font-size:14.5px;color:var(--tan)}
+@media(max-width:900px){.deal{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.deal{grid-template-columns:1fr}}
+
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.win{border-left:3px solid var(--orange);padding:4px 0 4px 16px}
+.win b{display:block;font-family:'Syne',sans-serif;font-size:18px;line-height:1.25}
+.win span{display:block;color:var(--tan);font-size:14.5px;margin-top:4px}
+@media(max-width:700px){.wins{grid-template-columns:1fr}}
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
+.rev{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:14px}
+.rev .stars{color:var(--orange);letter-spacing:2px;font-size:15px}
+.rev blockquote{font-family:'Syne',sans-serif;font-weight:700;font-size:19px;line-height:1.3}
+.rev .full{color:var(--tan);font-size:14.5px}
+.rev .who{display:flex;flex-direction:column;font-size:15px;font-weight:600;margin-top:auto}
+.rev .who span{font-weight:400;color:var(--muted);font-size:13.5px}
+@media(max-width:940px){.reviews{grid-template-columns:1fr;max-width:600px}}
+
+/* try */
+.try{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.try a{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--border);border-radius:16px;background:var(--surface);text-decoration:none;transition:transform .12s,border-color .15s}
+.try a:hover{transform:translateY(-2px);border-color:var(--orange)}
+.try .k{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.try .n{font-family:'Syne',sans-serif;font-size:18px;font-weight:700}
+.try .p{font-size:13.5px;color:var(--tan);line-height:1.55;flex:1}
+.try .g{font-size:13px;font-weight:700;color:var(--orange-ink)}
+@media(max-width:940px){.try{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.try{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:800px;margin-top:36px;display:flex;flex-direction:column;gap:10px}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px}
+.faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 22px;font-weight:600;font-size:16px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--orange-ink);font-weight:500;transition:transform .2s}
+.faq details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+.faq .a{padding:0 22px 20px;color:var(--tan);font-size:15px}
+.faq .a a{color:var(--orange-ink)}
+
+/* start */
+.start{background:var(--night);color:var(--cream);border-radius:28px;padding:56px 48px;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;position:relative;overflow:hidden}
+.start:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;background:radial-gradient(circle,rgba(232,131,79,.28),transparent 65%)}
+.start>div{position:relative}
+.start h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;color:var(--cream)}
+.start h2 em{font-style:normal;color:var(--orange)}
+.start p{color:#c9a988;margin-top:14px;font-size:16.5px}
+.start .list{margin-top:22px;display:flex;flex-direction:column;gap:10px;color:var(--cream);font-size:15px}
+.start .list span:before{content:"✓ ";color:#5fd9b4;font-weight:800}
+form{position:relative;display:flex;flex-direction:column;gap:12px}
+form label{font-size:13px;font-weight:600;color:#c9a988;display:flex;flex-direction:column;gap:6px}
+form input,form select,form textarea{font:inherit;font-size:15.5px;color:var(--cream);background:#1f1a17;border:1px solid #3a302a;border-radius:12px;padding:13px 14px;outline:none;width:100%}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--orange)}
+form textarea{min-height:96px;resize:vertical}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fine{font-size:12.5px;color:#8f7d6b}.fine a{color:#c9a988}
+.ok{display:none;background:#1f1a17;border:1px solid #5fd9b4;border-radius:16px;padding:26px}
+.ok h3{color:#5fd9b4;font-size:22px;margin-bottom:8px}
+.err{color:#f2a35e;font-size:14px;display:none}
+@media(max-width:860px){.start{grid-template-columns:1fr;padding:40px 22px;border-radius:22px}form .two{grid-template-columns:1fr}}
+
+.tagline{text-align:center;padding:84px 28px 30px}
+.tagline h2{font-size:clamp(26px,4.4vw,44px);font-weight:800;max-width:780px;margin:0 auto}
+.tagline h2 em{font-style:normal;color:var(--orange-ink)}
+.tagline p{color:var(--tan);max-width:560px;margin:14px auto 0}
+footer{border-top:1px solid var(--border);margin-top:60px}
+.foot{max-width:1120px;margin:0 auto;padding:40px 28px 48px;display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px}
+.foot h5{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.foot a{display:block;text-decoration:none;color:var(--tan);font-size:14.5px;padding:4px 0}
+.foot a:hover{color:var(--ink)}
+.foot .tg{color:var(--muted);font-size:13px;margin-top:10px;max-width:280px}
+@media(max-width:760px){.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}.wrap,.ribbon{padding:0 20px}.sec{padding:68px 0}.hero{padding-top:44px}}
+</style>
+</head>
+<body>
+
+
+<nav id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="Find Your Monkey home"><img src="brand/mark-160.png" alt="" width="38" height="38"><span class="wm">findyour<span>monkey</span></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#branches">What we do</a>
+      <a href="#crew">$200/mo</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#allies">Allies</a>
+      <a class="btn btn-primary btn-sm" href="#start">Tell us what eats your time</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+    <div class="eyebrow">Done-for-you AI crew</div>
+    <h1>Your own AI crew, <em>running the grind</em> for you.</h1>
+    <p class="sub">Whatever eats your time, we build the machine that does it, then keep it running every day. You do the part you love.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="#branches">See what we do &rarr;</a></div>
+    <div class="assure"><span>You own everything</span><span>No contracts</span><span>A real person on the phone</span></div>
+    </div>
+    <div class="showcase" aria-label="Real work by the crew">
+      <div class="show-phone" id="showPhone">
+        <img class="on" src="media/clients/scott-reel-marc.jpg" alt="Reels from every episode" data-cap="Reels from every episode">
+        <img src="media/clients/scott-reel-cash.jpg" alt="Cut where the laugh lands" data-cap="Cut where the laugh lands" loading="lazy">
+        <img src="media/clients/tony-grynn-1.jpg" alt="Characters and voice promos" data-cap="Characters and voice promos" loading="lazy">
+        <img src="media/clients/scott-reel-milt.jpg" alt="Captions and your logo, every time" data-cap="Captions and your logo, every time" loading="lazy">
+      </div>
+      <div class="show-cap" id="showCap"><span>Real work:</span> Reels from every episode</div>
+      <div class="show-dots" id="showDots"></div>
+    </div>
+  </div>
+</header>
+
+<div class="ribbon">
+  <div class="hl none" id="hl">
+    <div class="hl-head"><b>The work</b><span>Swipe &rarr;</span></div>
+    <div class="hl-row" id="hlRow"></div>
+  </div>
+</div>
+
+<section class="sec alt" id="branches">
+  <div class="wrap">
+    <div class="kicker">What we do</div>
+    <h2 class="h2">One crew. <em>Four ways</em> it takes the grind off you.</h2>
+    <p class="lead">Pick the one that sounds like your week.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-t="show" role="tab"><i>🎙️</i>Your Show</button>
+      <button class="tab" data-t="store" role="tab"><i>🏷️</i>Your Store</button>
+      <button class="tab" data-t="business" role="tab"><i>🏠</i>Your Business</button>
+      <button class="tab" data-t="brand" role="tab"><i>⭐</i>Your Brand</button>
+    </div>
+    <div class="panel" id="show">
+      <div class="detail">
+        <div>
+          <h3 class="h2">Your whole show, <em>handled.</em></h3>
+          <p class="lead">You make the episode. Everything after that runs on its own.</p>
+          <ul class="inc">
+        <li>Reels from every episode<span>Every guest gets one. Cut where the laugh lands, never mid-sentence.</span></li>
+        <li>Your whole archive, searchable<span>Every word you ever said. Type it, land on the second it was said.</span></li>
+        <li>Your own website<span>On your web address, with the archive search built right in.</span></li>
+        <li>An email list that fills itself<span>A free-gift signup page and a dashboard of everyone who joined.</span></li>
+        <li>A course on your site<span>Your book or episodes turned into a course. Every sale is yours.</span></li>
+        <li>Honest numbers<span>Real viewers and visitors only. Bots filtered out.</span></li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="pricebox"><div class="amt" style="font-size:26px">Try it free</div><p>We cut a free reel from one of your episodes first. Then you decide.</p><a class="btn btn-primary" href="#start" data-branch="Your Show">Get a free reel &rarr;</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="store">
+      <div class="detail">
+        <div>
+          <h3 class="h2">Your store, <em>listed, priced and tuned.</em></h3>
+          <p class="lead">You take the photos. The rest is done.</p>
+          <ul class="inc">
+        <li>Listings from your photos<span>Snap it on your phone. Title, description and details written for you.</span></li>
+        <li>Priced from real sales<span>Checked against what actually sold, not what people are asking.</span></li>
+        <li>A full store checkup<span>Stale items, weak titles, single photos, duplicates. Found and fixed.</span></li>
+        <li>Etsy and print-on-demand cleanup<span>Products, photos and listings sorted so the shop sells.</span></li>
+        <li>A home for the small stuff<span>Items too cheap to list still find a buyer.</span></li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="pricebox"><div class="amt" style="font-size:26px">Try it free</div><p>Send a link to your store. We send back what we'd fix, free.</p><a class="btn btn-primary" href="#start" data-branch="Your Store">Check my store &rarr;</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="business">
+      <div class="detail">
+        <div>
+          <h3 class="h2">More calls, <em>less computer.</em></h3>
+          <p class="lead">For shops, studios and trades who would rather be working than fighting a website.</p>
+          <ul class="inc">
+        <li>A website on your own address<span>Built from your own photos and work, made to get the phone ringing.</span></li>
+        <li>Promo reels from your photos<span>Your jobs and your space, turned into short videos for Facebook and Instagram.</span></li>
+        <li>New leads to your phone<span>Someone fills out your form, your phone buzzes. Nothing sits in an inbox.</span></li>
+        <li>Changes by text<span>New hours, a new photo, a holiday special. Text it, it's done.</span></li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="pricebox"><div class="amt" style="font-size:26px">Try it free</div><p>We build a sample from your own photos before you spend a cent.</p><a class="btn btn-primary" href="#start" data-branch="Your Business">Get a free sample &rarr;</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="brand">
+      <div class="detail">
+        <div>
+          <h3 class="h2">The things your fans <em>wish you had.</em></h3>
+          <p class="lead">For performers, bands and characters with an audience and too much to keep track of.</p>
+          <ul class="inc">
+        <li>Apps that run the grind<span>Merch and inventory tracking, set lists, bookings. Built around how you work.</span></li>
+        <li>Your own video game<span>Playable in a browser, and even on a TV through Roku.</span></li>
+        <li>Characters and promos<span>New characters, hype promos voiced from your script, animated trailers.</span></li>
+        <li>Theme music<span>Original music written for you that nobody can ever claim on your videos.</span></li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="pricebox"><div class="amt" style="font-size:26px">Got an idea?</div><p>Tell us what it is. We tell you straight what it takes.</p><a class="btn btn-primary" href="#start" data-branch="Your Brand">Pitch us your idea &rarr;</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="crew">
+  <div class="wrap">
+    <div class="crew">
+      <div class="kicker">The deal</div>
+      <h2>Your own AI crew, <em>$200 a month.</em></h2>
+      <p class="lead">Not one product. A crew that takes whatever is eating your time, builds the fix, and keeps it running. Mix and match, month to month.</p>
+      <div class="menu">
+        <span>Reels from every episode</span><span>Clips from any link you send</span><span>Your archive, searchable</span><span>A website</span><span>Email signups &amp; leads</span><span>An online course</span><span>An app for your inventory</span><span>Store listings &amp; cleanup</span><span>Your own video game</span><span>Characters &amp; voice promos</span><span>Hype promos &amp; trailers</span><span>Theme music</span><span>Merch designs</span><span>Honest numbers</span>
+      </div>
+      <div class="crew-deal">
+        <div class="amt">$200<small> / month</small></div>
+        <ul>
+          <li>Big builds one at a time, in your order</li>
+          <li>Small changes anytime, by text</li>
+          <li>Everything hosted and kept running</li>
+          <li>You own all of it</li>
+          <li>No setup fee, no contract</li>
+          <li>A real person on the phone</li>
+        </ul>
+      </div>
+      <div class="cta"><a class="btn btn-primary" href="#start">Get a free sample first &rarr;</a><span>See the work before you pay a cent.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="how">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <h2 class="h2">Three steps. Then it just runs.</h2>
+    <div class="steps">
+      <div class="step"><div class="k">1</div><h3>Tell us what eats your time</h3><p>A link, a photo, a sentence. Whatever the grind is, describe it like you'd tell a friend.</p></div>
+      <div class="step"><div class="k">2</div><h3>We build it, you see it first</h3><p>You get a real sample before you pay a cent. Nothing goes public until you say so.</p></div>
+      <div class="step"><div class="k">3</div><h3>It runs while you don't</h3><p>We host it, watch it and fix it. You get the results and your time back.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="deal">
+  <div class="wrap">
+    <div class="kicker">The rules</div>
+    <h2 class="h2">Same rules on <em>every branch.</em></h2>
+    <div class="deal">
+      <div class="rule"><h4>You own it</h4><p>Your site, your reels, your list, your app. Leave any time and we hand it all over.</p></div>
+      <div class="rule"><h4>No contracts</h4><p>Month to month. Stay because it's working, not because you signed something.</p></div>
+      <div class="rule"><h4>You see it first</h4><p>Nothing goes on your channels, your site or your store until you say yes.</p></div>
+      <div class="rule"><h4>Changes by text</h4><p>Send a screenshot or a sentence. Small changes are always included.</p></div>
+      <div class="rule"><h4>Nothing fake</h4><p>We never buy views, followers or reviews. The numbers we show you are real people.</p></div>
+      <div class="rule"><h4>Not on the list?</h4><p>If something in your work is repetitive, a machine can usually do it. Tell us anyway.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="reviews">
+  <div class="wrap">
+    <div class="kicker">Reviews</div>
+    <h2 class="h2">Don't take our word for it.</h2>
+    <div class="wins">
+      <div class="win"><b>492 episodes, searchable to the second.</b><span>His podcast host told him it couldn't be done. It's live on his site.</span></div>
+      <div class="win"><b>Reels every week, on his own channel.</b><span>Landing at or above his usual numbers.</span></div>
+    </div>
+    <div class="reviews">
+      <div class="rev">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>&ldquo;Finding the right audience is tough; but my Monkey made it happen!&rdquo;</blockquote>
+        <p class="full">&ldquo;A terrific creative partner, helping me with everything from website development to podcast marketing and promotional reels. Great ideas, great support, and a pleasure to work with!&rdquo;</p>
+        <div class="who">R. Scott Edwards<span>Creator/Podcast Producer, Tag Team Talent Podcast</span></div>
+      </div>
+      <div class="rev">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>&ldquo;His creativity, professionalism, and attention to detail are outstanding.&rdquo;</blockquote>
+        <p class="full">&ldquo;Instrumental in helping me build my inventory system, develop my newest wrestling character, and bring my video game idea to life. Incredibly easy to work with, always receptive to ideas, and truly dedicated to delivering quality work.&rdquo;</p>
+        <div class="who">Tony Chini<span>Wrestler &amp; creator, ChiniVlogs</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="allies">
+  <div class="wrap">
+    <div class="kicker">Allies</div>
+    <h2 class="h2">We build with <em>friends.</em></h2>
+    <p class="lead">Other builders running their own AI crews. We trade notes, test each other's work and build things together.</p>
+    <div class="allies">
+      <a class="ally" href="https://novaoperatingsystems.com" target="_blank" rel="noopener"><span class="k">Nova</span><b>Rob K &amp; Nova</b><p>A mind of her own, on your own computer. Nova talks, sees, hears and remembers, and she grows with you. She writes code, builds apps and games, makes images, music and video, and runs your home, all on your PC through one mind that routes a whole hive of her own specialists. Private by design: no cloud account, no subscription.</p><span class="g">Visit Nova &rarr;</span></a>
+      <a class="ally" href="https://decayingserenity.com" target="_blank" rel="noopener"><span class="k">Serenity</span><b>Matty T &amp; Serenity</b><p>Heavy music, home-built AI and a lot of late-night tinkering, all out of one home lab. Serenity is his fully local voice assistant: she knows his voice and runs his AI tools, media and machines. Around her: an AI music studio, a music-video maker, and a rescue box that lets AI see and fix a PC from the BIOS up.</p><span class="g">Visit Digital Serenity &rarr;</span></a>
+      <a class="ally join" href="#start" data-branch="Not sure yet" id="joinAlly"><span class="k">You?</span><b>Build with us</b><p>Running your own AI setup? Join the crew. Swap tools, test builds, team up on projects.</p><span class="g">Say hi &rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="try">
+  <div class="wrap">
+    <div class="kicker">Try it yourself</div>
+    <h2 class="h2">Play with the real thing, right now.</h2>
+    <p class="lead">These are live. No signup, no demo call.</p>
+    <div class="try">
+      <a href="https://searchtony.com" target="_blank" rel="noopener"><span class="k">Your Show</span><span class="n">Search Tony</span><span class="p">Type any phrase, jump to the second it was said across a thousand hours of a comedy show.</span><span class="g">Search it &rarr;</span></a>
+      <a href="https://findyourmonkey.com/formats.html" target="_blank" rel="noopener"><span class="k">Your Show</span><span class="n">Every reel look</span><span class="p">One of every reel style we cut, from story pictures to a cartoon monkey.</span><span class="g">Watch them &rarr;</span></a>
+      <a href="https://relay.findyourmonkey.com/learn/sample/join" target="_blank" rel="noopener"><span class="k">Your Show</span><span class="n">Demo course</span><span class="p">A real course built on our platform. Enroll with any email, nothing charged.</span><span class="g">Enroll free &rarr;</span></a>
+      <a href="https://melt.findyourmonkey.com" target="_blank" rel="noopener"><span class="k">Your Store</span><span class="n">Melt Check</span><span class="p">Live scrap value for gold and silver at today's spot price.</span><span class="g">Check a price &rarr;</span></a>
+      <a href="https://findyourmonkey.itch.io/super-chini-family" target="_blank" rel="noopener"><span class="k">Your Brand</span><span class="n">Super Chini Family</span><span class="p">An 8-bit boardwalk platformer. Plays in your browser and on Roku.</span><span class="g">Play it &rarr;</span></a>
+      <a href="https://relay.findyourmonkey.com/monkeygame/" target="_blank" rel="noopener"><span class="k">Just for fun</span><span class="n">Monkey Run</span><span class="p">Our puppet monkey, running and jumping through a side-scroller.</span><span class="g">Play it &rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="start">
+  <div class="wrap">
+    <div class="start">
+      <div>
+        <h2>What eats <em>your</em> time?</h2>
+        <p>Tell us in a sentence. We'll come back with a real sample built from your own stuff, free.</p>
+        <div class="list"><span>No card, no call, no obligation</span><span>A sample built from your own work</span><span>A reply from a real person</span></div>
+      </div>
+      <div>
+        <form id="leadForm" novalidate>
+          <div class="two">
+            <label>Your name<input name="name" autocomplete="name" placeholder="First name is fine"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+          </div>
+          <label>Which branch?
+            <select name="want" id="branchSel">
+              <option>Your Show</option><option>Your Store</option><option>Your Business</option><option>Your Brand</option><option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Link to your show, store or site <span style="font-weight:400">(optional)</span><input name="show" placeholder="Paste a link if you have one"></label>
+          <label>What eats your time?<textarea name="note" placeholder="Describe the grind like you'd tell a friend"></textarea></label>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-primary" type="submit" id="leadBtn">Send it &rarr;</button>
+          <div class="err" id="leadErr"></div>
+          <div class="fine">We'll only use your email to reply to you. Prefer email? <a href="mailto:findyourmonkey@gmail.com">findyourmonkey@gmail.com</a></div>
+        </form>
+        <div class="ok" id="leadOk"><h3>Got it. You're in.</h3><p>Chris will get back to you, usually within a day. Keep an eye on your inbox (and spam, just in case).</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tagline">
+  <h2>We are no longer burdened by the <em>impossible.</em></h2>
+  <p>One person and a crew of machines that never sleep, for anyone with a grind worth killing.</p>
+</div>
+
+<footer>
+  <div class="foot">
+    <div>
+      <a class="logo" href="#top" style="display:inline-flex;padding:0"><img src="brand/mark-160.png" alt="" width="34" height="34"><span class="wm">findyour<span>monkey</span></span></a>
+      <div class="tg">Your own AI crew, running the grind for you. Barnegat, NJ.</div>
+    </div>
+    <div><h5>Branches</h5><a href="#branches" data-go="show">Your Show</a><a href="#branches" data-go="store">Your Store</a><a href="#branches" data-go="business">Your Business</a><a href="#branches" data-go="brand">Your Brand</a></div>
+    <div><h5>Fun stuff</h5><a href="https://www.etsy.com/shop/findyourmonkeyshop" target="_blank" rel="noopener">Monkey merch</a><a href="https://findyourmonkey.itch.io" target="_blank" rel="noopener">Games</a><a href="#try">Live demos</a></div>
+    <div><h5>Company</h5><a href="#start">Contact</a><a href="mailto:findyourmonkey@gmail.com">findyourmonkey@gmail.com</a><a href="https://findyourmonkey.com/terms.html">Terms</a><a href="https://findyourmonkey.com/privacy.html">Privacy</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  (function(){var ph=document.getElementById('showPhone');if(!ph)return;var ims=ph.querySelectorAll('img'),cap=document.getElementById('showCap'),dots=document.getElementById('showDots'),i=0;
+    ims.forEach(function(){dots.appendChild(document.createElement('i'))});var ds=dots.querySelectorAll('i');
+    function go(n){ims[i].classList.remove('on');ds[i].classList.remove('on');i=n%ims.length;ims[i].classList.add('on');ds[i].classList.add('on');cap.innerHTML='<span>Real work:</span> '+ims[i].dataset.cap}
+    ds[0].classList.add('on');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){go(i+1)},3000)})();
+
+  var tabs=document.querySelectorAll('.tab'),panels=document.querySelectorAll('.panel');
+  function show(t){tabs.forEach(function(x){x.classList.toggle('on',x.dataset.t===t)});panels.forEach(function(p){p.classList.toggle('on',p.id===t)})}
+  tabs.forEach(function(x){x.addEventListener('click',function(){show(x.dataset.t)})});
+  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(){show(a.dataset.go)})});
+  show('show');
+  var nav=document.getElementById('nav'),tg=document.getElementById('navToggle');
+  tg.addEventListener('click',function(){var o=nav.classList.toggle('open');tg.setAttribute('aria-expanded',o);tg.textContent=o?'✕':'☰'});
+  document.getElementById('navLinks').addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');tg.textContent='☰';tg.setAttribute('aria-expanded','false')}});
+  // branch buttons preselect the form
+  var sel=document.getElementById('branchSel');
+  document.querySelectorAll('[data-branch]').forEach(function(a){a.addEventListener('click',function(){sel.value=a.getAttribute('data-branch')})});
+  var ja=document.getElementById('joinAlly');if(ja)ja.addEventListener('click',function(){var t=document.querySelector('#leadForm textarea');if(t&&!t.value)t.value='I run my own AI setup and want to build with you.'});
+  // live numbers from the main site
+  var fmt=function(n){return n.toLocaleString('en-US')};
+    var fixed=[['https://scottscomedystuff.com','media/clients/scott-site.jpg','Website'],['https://chini.findyourmonkey.com/share','media/clients/tony-inventory-1.jpg','Inventory app'],['https://findyourmonkey.itch.io/super-chini-family','media/clients/tony-game-2.jpg','Video game'],['https://scottscomedystuff.com/course/','media/clients/scott-course.jpg','Online course'],['https://scottscomedystuff.com/free','media/clients/scott-free.jpg','Email signup']];
+    var row0=document.getElementById('hlRow');
+    fixed.forEach(function(f){var a=document.createElement('a');a.target='_blank';a.rel='noopener';a.href=f[0];a.innerHTML='<img loading="lazy" alt="'+f[2]+'" src="'+f[1]+'" style="object-position:top"><span class="v lbl">'+f[2]+'</span>';row0.appendChild(a)});
+    document.getElementById('hl').classList.remove('none');
+  fetch('clips.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
+    var k=function(v){return v>=1e6?(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':v>=1000?Math.round(v/1000)+'K':String(v)};
+    var row=document.getElementById('hlRow'),n=0;
+    (d.top||[]).slice(0,8).forEach(function(c){
+      var a=document.createElement('a');a.target='_blank';a.rel='noopener';
+      var v='<span class="v"><b>'+k(c.views||0)+'</b> views</span>';
+      if(c.platform==='ig'){if(!c.thumb||!c.url)return;a.href=c.url;a.innerHTML='<img loading="lazy" alt="Clip" src="'+c.thumb+'" onerror="this.parentNode.remove()">'+v}
+      else{if(!c.id)return;a.href='https://www.youtube.com/shorts/'+c.id;a.innerHTML='<img loading="lazy" alt="Clip" src="https://i.ytimg.com/vi/'+c.id+'/oar2.jpg" onerror="this.onerror=function(){this.parentNode.remove()};this.src=\'https://i.ytimg.com/vi/'+c.id+'/hqdefault.jpg\'">'+v}
+      row.appendChild(a);n++;
+    });
+    if(n)document.getElementById('hl').classList.remove('none');
+  }).catch(function(){});
+  // lead form -> same lead inbox as the live site
+  var f=document.getElementById('leadForm'),btn=document.getElementById('leadBtn'),err=document.getElementById('leadErr');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();err.style.display='none';
+    var data={};new FormData(f).forEach(function(v,k){data[k]=v});data.page='home';
+    if(!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(data.email||'')){err.textContent='Please add an email so we can get back to you.';err.style.display='block';return}
+    btn.disabled=true;btn.textContent='Sending…';
+    fetch('https://relay.findyourmonkey.com/quote/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+      .then(function(res){if(res.ok&&res.j.ok){f.style.display='none';document.getElementById('leadOk').style.display='block'}else{throw new Error(res.j.error||'failed')}})
+      .catch(function(){btn.disabled=false;btn.textContent='Send it →';err.innerHTML='That didn\'t go through. <a style="color:inherit;text-decoration:underline" href="mailto:findyourmonkey@gmail.com">Email us instead</a>.';err.style.display='block'});
+  });
+})();
+</script>
+</body>
+</html>
