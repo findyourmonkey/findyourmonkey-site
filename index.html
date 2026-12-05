@@ -58,7 +58,20 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 /* hero */
 .hero{padding:72px 0 56px;position:relative}
 .hero:before{content:"";position:absolute;top:0;right:-160px;width:560px;height:560px;background:radial-gradient(circle,rgba(232,131,79,.14),transparent 64%);pointer-events:none}
-.hero-grid{max-width:780px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.showcase{justify-self:center;width:250px}
+.show-phone{position:relative;width:100%;aspect-ratio:9/17;border-radius:34px;border:8px solid var(--night);background:#000;overflow:hidden;box-shadow:0 34px 60px -30px rgba(36,29,25,.65)}
+.show-phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .7s}
+.show-phone img.on{opacity:1}
+.show-cap{margin-top:14px;text-align:center;font-weight:700;font-size:15px;min-height:24px}
+.show-cap span{color:var(--orange-ink)}
+.show-dots{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.show-dots i{width:7px;height:7px;border-radius:50%;background:var(--dim);display:block;transition:background .3s}
+.show-dots i.on{background:var(--orange)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:30px}.showcase{width:190px}}
+@media(prefers-reduced-motion:reduce){.show-phone img{transition:none}}
+.hl-row a .v.lbl{font-family:'Inter',sans-serif;font-size:11px}
+
 .hero h1{font-size:clamp(40px,6.2vw,68px);font-weight:800;margin:20px 0 22px}
 .hero h1 em{font-style:normal;color:var(--orange-ink)}
 .hero p.sub{font-size:19px;color:var(--tan);max-width:560px}
@@ -181,6 +194,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 .ally .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint)}
 .ally b{font-family:'Syne',sans-serif;font-size:21px}
 .ally p{color:var(--tan);font-size:14.5px;flex:1}
+.allies{align-items:stretch}
 .ally .g{font-weight:700;font-size:14px;color:var(--orange-ink)}
 .ally.join{background:var(--bg);border-style:dashed}
 a.ally:hover{border-color:var(--orange)}
@@ -291,17 +305,31 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 
 <header class="hero" id="top">
   <div class="wrap hero-grid">
+    <div>
     <div class="eyebrow">Done-for-you AI crew</div>
     <h1>Your own AI crew, <em>running the grind</em> for you.</h1>
     <p class="sub">Whatever eats your time, we build the machine that does it, then keep it running every day. You do the part you love.</p>
     <div class="hero-cta"><a class="btn btn-primary" href="#branches">See what we do &rarr;</a></div>
     <div class="assure"><span>You own everything</span><span>No contracts</span><span>A real person on the phone</span></div>
+    </div>
+    <div class="showcase" aria-label="Real work by the crew">
+      <div class="show-phone" id="showPhone">
+        <img class="on" src="media/clients/scott-reel-marc.jpg" alt="Reels for a comedy podcast" data-cap="Reels for a comedy podcast">
+        <img src="media/formats/kt_moment.jpg" alt="Crowd moments from a live show" data-cap="Crowd moments from a live show" loading="lazy">
+        <img src="media/formats/tim_toon.jpg" alt="Cartoons made from podcast audio" data-cap="Cartoons made from podcast audio" loading="lazy">
+        <img src="media/clients/tony-grynn-1.jpg" alt="Character promos for a wrestler" data-cap="Character promos for a wrestler" loading="lazy">
+        <img src="media/formats/aj_toon.jpg" alt="One-liners, animated" data-cap="One-liners, animated" loading="lazy">
+        <img src="media/formats/pat_monkey.jpg" alt="A puppet that says your words" data-cap="A puppet that says your words" loading="lazy">
+      </div>
+      <div class="show-cap" id="showCap"><span>Real work:</span> Reels for a comedy podcast</div>
+      <div class="show-dots" id="showDots"></div>
+    </div>
   </div>
 </header>
 
 <div class="ribbon">
   <div class="hl none" id="hl">
-    <div class="hl-head"><b>Out in the wild</b><span>Swipe &rarr;</span></div>
+    <div class="hl-head"><b>The work</b><span>Swipe &rarr;</span></div>
     <div class="hl-row" id="hlRow"></div>
   </div>
 </div>
@@ -475,7 +503,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
     <p class="lead">Other builders running their own AI crews. We trade notes, test each other's work and build things together.</p>
     <div class="allies">
       <a class="ally" href="https://novaoperatingsystems.com" target="_blank" rel="noopener"><span class="k">Nova</span><b>Rob K &amp; Nova</b><p>A mind of her own, on your own computer. Nova talks, sees, hears and remembers, and she grows with you. She writes code, builds apps and games, makes images, music and video, and runs your home, all on your PC through one mind that routes a whole hive of her own specialists. Private by design: no cloud account, no subscription.</p><span class="g">Visit Nova &rarr;</span></a>
-      <a class="ally" href="https://decayingserenity.com" target="_blank" rel="noopener"><span class="k">Serenity</span><b>Matty T &amp; Serenity</b><p>Heavy music, home-built AI and late-night tinkering. Serenity is his fully local voice assistant that runs his home lab, and his rescue box lets AI see and fix a PC from the BIOS up.</p><span class="g">Visit Digital Serenity &rarr;</span></a>
+      <a class="ally" href="https://decayingserenity.com" target="_blank" rel="noopener"><span class="k">Serenity</span><b>Matty T &amp; Serenity</b><p>Heavy music, home-built AI and a lot of late-night tinkering, all out of one home lab. Serenity is his fully local voice assistant: she knows his voice and runs his AI tools, media and machines. Around her: an AI music studio, a music-video maker, and a rescue box that lets AI see and fix a PC from the BIOS up.</p><span class="g">Visit Digital Serenity &rarr;</span></a>
       <a class="ally join" href="#start" data-branch="Not sure yet" id="joinAlly"><span class="k">You?</span><b>Build with us</b><p>Running your own AI setup? Join the crew. Swap tools, test builds, team up on projects.</p><span class="g">Say hi &rarr;</span></a>
     </div>
   </div>
@@ -549,6 +577,11 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 <script>
 (function(){
   document.documentElement.classList.add('js');
+  (function(){var ph=document.getElementById('showPhone');if(!ph)return;var ims=ph.querySelectorAll('img'),cap=document.getElementById('showCap'),dots=document.getElementById('showDots'),i=0;
+    ims.forEach(function(){dots.appendChild(document.createElement('i'))});var ds=dots.querySelectorAll('i');
+    function go(n){ims[i].classList.remove('on');ds[i].classList.remove('on');i=n%ims.length;ims[i].classList.add('on');ds[i].classList.add('on');cap.innerHTML='<span>Real work:</span> '+ims[i].dataset.cap}
+    ds[0].classList.add('on');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){go(i+1)},3000)})();
+
   var tabs=document.querySelectorAll('.tab'),panels=document.querySelectorAll('.panel');
   function show(t){tabs.forEach(function(x){x.classList.toggle('on',x.dataset.t===t)});panels.forEach(function(p){p.classList.toggle('on',p.id===t)})}
   tabs.forEach(function(x){x.addEventListener('click',function(){show(x.dataset.t)})});
@@ -563,10 +596,14 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   var ja=document.getElementById('joinAlly');if(ja)ja.addEventListener('click',function(){var t=document.querySelector('#leadForm textarea');if(t&&!t.value)t.value='I run my own AI setup and want to build with you.'});
   // live numbers from the main site
   var fmt=function(n){return n.toLocaleString('en-US')};
+    var fixed=[['https://scottscomedystuff.com','media/clients/scott-site.jpg','Website'],['https://findyourmonkey.itch.io/super-chini-family','media/clients/tony-game-2.jpg','Video game'],['https://melt.findyourmonkey.com','media/work/melt.jpg','Price tool'],['https://searchtony.com','media/work/searchtony.jpg','Archive search'],['https://relay.findyourmonkey.com/learn/sample/join','media/work/course.jpg','Online course']];
+    var row0=document.getElementById('hlRow');
+    fixed.forEach(function(f){var a=document.createElement('a');a.target='_blank';a.rel='noopener';a.href=f[0];a.innerHTML='<img loading="lazy" alt="'+f[2]+'" src="'+f[1]+'" style="object-position:top"><span class="v lbl">'+f[2]+'</span>';row0.appendChild(a)});
+    document.getElementById('hl').classList.remove('none');
   fetch('clips.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
     var k=function(v){return v>=1e6?(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':v>=1000?Math.round(v/1000)+'K':String(v)};
     var row=document.getElementById('hlRow'),n=0;
-    (d.top||[]).slice(0,12).forEach(function(c){
+    (d.top||[]).slice(0,6).forEach(function(c){
       var a=document.createElement('a');a.target='_blank';a.rel='noopener';
       var v='<span class="v"><b>'+k(c.views||0)+'</b> views</span>';
       if(c.platform==='ig'){if(!c.thumb||!c.url)return;a.href=c.url;a.innerHTML='<img loading="lazy" alt="Clip" src="'+c.thumb+'" onerror="this.parentNode.remove()">'+v}
