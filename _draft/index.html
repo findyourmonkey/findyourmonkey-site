@@ -3,15 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="https://findyourmonkey.com/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://findyourmonkey.com/brand/apple-touch-icon.png">
 <title>Find Your Monkey — your own AI crew, running the grind for you</title>
 <meta name="description" content="Whatever eats your time, we build the machine that does it, then keep it running. For shows, stores, local businesses and brands.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Find Your Monkey — your own AI crew, running the grind for you">
+<meta property="og:description" content="Whatever eats your time, we build the machine that does it, then keep it running. For shows, stores, local businesses and brands.">
+<meta property="og:image" content="https://findyourmonkey.com/brand/og-card.png">
+<meta property="og:url" content="https://findyourmonkey.com">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://findyourmonkey.com/brand/og-card.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6229862091497810" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
+.draftbar{background:#241d19;color:#f2c14e;font:700 12px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-align:center;padding:9px 12px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#faf6ef;--surface:#fff;--surface2:#f4efe6;--border:#e6ddd0;--ink:#241d19;--tan:#6b5a4a;--muted:#766652;--dim:#d8cebe;--orange:#e8834f;--orange2:#f2a35e;--orange-ink:#a8531f;--gold:#a8790c;--mint:#1a7a5e;--night:#161311;--cream:#f5ede1;--r:18px}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -35,7 +44,6 @@ section{scroll-margin-top:80px}
 .btn-ghost:hover{border-color:var(--tan)}
 .btn-sm{padding:10px 18px;font-size:14px}
 
-.draftbar{background:#241d19;color:#f2c14e;font:700 12px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-align:center;padding:9px 12px;position:relative;z-index:60}
 
 nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
 .nav-in{max-width:1120px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:28px}
@@ -149,6 +157,35 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 .pricebox p{color:#d9cbbb;font-size:14.5px;margin:10px 0 16px}
 @media(max-width:900px){.detail{grid-template-columns:1fr;gap:26px}}
 
+/* crew offer */
+.crew{background:var(--night);color:var(--cream);border-radius:28px;padding:52px 44px;position:relative;overflow:hidden}
+.crew:before{content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;background:radial-gradient(circle,rgba(232,131,79,.28),transparent 65%)}
+.crew>*{position:relative}
+.crew .kicker{color:#f2c14e}
+.crew h2{font-size:clamp(30px,4.4vw,48px);font-weight:800;color:var(--cream);max-width:760px}
+.crew h2 em{font-style:normal;color:var(--orange)}
+.crew .lead{color:#d9cbbb}
+.menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.menu span{background:#241d19;border:1px solid #3a302a;color:var(--cream);font-size:14.5px;font-weight:600;padding:9px 14px;border-radius:99px}
+.crew-deal{display:grid;grid-template-columns:auto 1fr;gap:28px 40px;align-items:center;margin-top:36px;padding-top:30px;border-top:1px solid #3a302a}
+.crew-deal .amt{font-family:'Syne',sans-serif;font-weight:800;font-size:64px;line-height:1}
+.crew-deal .amt small{font-family:'Inter',sans-serif;font-size:17px;font-weight:500;color:#c9a988}
+.crew-deal ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.crew-deal li{font-size:15px;color:var(--cream)}
+.crew-deal li:before{content:"✓ ";color:#5fd9b4;font-weight:800}
+.crew .cta{margin-top:30px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.crew .cta span{color:#a8957f;font-size:14px}
+@media(max-width:760px){.crew{padding:38px 22px;border-radius:22px}.crew-deal{grid-template-columns:1fr;gap:18px}.crew-deal ul{grid-template-columns:1fr}.crew-deal .amt{font-size:52px}}
+/* allies */
+.allies{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.ally{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.ally .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint)}
+.ally b{font-family:'Syne',sans-serif;font-size:21px}
+.ally p{color:var(--tan);font-size:14.5px;flex:1}
+.ally .g{font-weight:700;font-size:14px;color:var(--orange-ink)}
+.ally.join{background:var(--bg);border-style:dashed}
+a.ally:hover{border-color:var(--orange)}
+@media(max-width:860px){.allies{grid-template-columns:1fr}}
 /* how */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
 .step{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:30px 24px 26px}
@@ -237,8 +274,8 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 </style>
 </head>
 <body>
-
 <div class="draftbar">DRAFT · NOT LIVE · ONLY YOU HAVE THIS LINK</div>
+
 
 <nav id="nav">
   <div class="nav-in">
@@ -246,9 +283,9 @@ footer{border-top:1px solid var(--border);margin-top:60px}
     <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
     <div class="nav-links" id="navLinks">
       <a href="#branches">What we do</a>
-      <a href="#how">How it works</a>
+      <a href="#crew">$200/mo</a>
       <a href="#reviews">Reviews</a>
-      <a href="#try">Try it</a>
+      <a href="#allies">Allies</a>
       <a class="btn btn-primary btn-sm" href="#start">Tell us what eats your time</a>
     </div>
   </div>
@@ -356,7 +393,32 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   </div>
 </section>
 
-<section class="sec" id="how">
+<section class="sec" id="crew">
+  <div class="wrap">
+    <div class="crew">
+      <div class="kicker">The deal</div>
+      <h2>Your own AI crew, <em>$200 a month.</em></h2>
+      <p class="lead">Not one product. A crew that takes whatever is eating your time, builds the fix, and keeps it running. Mix and match, month to month.</p>
+      <div class="menu">
+        <span>Reels from every episode</span><span>Clips from any link you send</span><span>Your archive, searchable</span><span>A website</span><span>Email signups &amp; leads</span><span>An online course</span><span>An app for your inventory</span><span>Store listings &amp; cleanup</span><span>Your own video game</span><span>Characters &amp; voice promos</span><span>Hype promos &amp; trailers</span><span>Theme music</span><span>Merch designs</span><span>Honest numbers</span>
+      </div>
+      <div class="crew-deal">
+        <div class="amt">$200<small> / month</small></div>
+        <ul>
+          <li>Big builds one at a time, in your order</li>
+          <li>Small changes anytime, by text</li>
+          <li>Everything hosted and kept running</li>
+          <li>You own all of it</li>
+          <li>No setup fee, no contract</li>
+          <li>A real person on the phone</li>
+        </ul>
+      </div>
+      <div class="cta"><a class="btn btn-primary" href="#start">Get a free sample first &rarr;</a><span>See the work before you pay a cent.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="how">
   <div class="wrap">
     <div class="kicker">How it works</div>
     <h2 class="h2">Three steps. Then it just runs.</h2>
@@ -368,9 +430,9 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   </div>
 </section>
 
-<section class="sec alt" id="deal">
+<section class="sec" id="deal">
   <div class="wrap">
-    <div class="kicker">The deal</div>
+    <div class="kicker">The rules</div>
     <h2 class="h2">Same rules on <em>every branch.</em></h2>
     <div class="deal">
       <div class="rule"><h4>You own it</h4><p>Your site, your reels, your list, your app. Leave any time and we hand it all over.</p></div>
@@ -383,7 +445,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   </div>
 </section>
 
-<section class="sec" id="reviews">
+<section class="sec alt" id="reviews">
   <div class="wrap">
     <div class="kicker">Reviews</div>
     <h2 class="h2">Don't take our word for it.</h2>
@@ -404,6 +466,19 @@ footer{border-top:1px solid var(--border);margin-top:60px}
         <p class="full">&ldquo;Instrumental in helping me build my inventory system, develop my newest wrestling character, and bring my video game idea to life. Incredibly easy to work with, always receptive to ideas, and truly dedicated to delivering quality work.&rdquo;</p>
         <div class="who">Tony Chini<span>Wrestler &amp; creator, ChiniVlogs</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="allies">
+  <div class="wrap">
+    <div class="kicker">Allies</div>
+    <h2 class="h2">We build with <em>friends.</em></h2>
+    <p class="lead">Other builders running their own AI crews. We trade notes, test each other's work and build things together.</p>
+    <div class="allies">
+      <a class="ally" href="https://novaoperatingsystems.com" target="_blank" rel="noopener"><span class="k">Nova</span><b>Rob K &amp; Nova</b><p>A home-built AI operating system that runs on your own PC. No cloud, no subscription.</p><span class="g">Visit Nova &rarr;</span></a>
+      <a class="ally" href="https://decayingserenity.com" target="_blank" rel="noopener"><span class="k">Serenity</span><b>Matty T &amp; Serenity</b><p>A home AI you talk to that runs his machines, writes and records music, and fixes PCs. His rescue box lets AI see and repair a computer from the BIOS up, even when it won't start.</p><span class="g">Visit Decaying Serenity &rarr;</span></a>
+      <a class="ally join" href="#start" data-branch="Not sure yet" id="joinAlly"><span class="k">You?</span><b>Build with us</b><p>Running your own AI setup? Join the crew. Swap tools, test builds, team up on projects.</p><span class="g">Say hi &rarr;</span></a>
     </div>
   </div>
 </section>
@@ -487,6 +562,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   // branch buttons preselect the form
   var sel=document.getElementById('branchSel');
   document.querySelectorAll('[data-branch]').forEach(function(a){a.addEventListener('click',function(){sel.value=a.getAttribute('data-branch')})});
+  var ja=document.getElementById('joinAlly');if(ja)ja.addEventListener('click',function(){var t=document.querySelector('#leadForm textarea');if(t&&!t.value)t.value='I run my own AI setup and want to build with you.'});
   // live numbers from the main site
   var fmt=function(n){return n.toLocaleString('en-US')};
   fetch('https://findyourmonkey.com/clips.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
@@ -505,7 +581,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   var f=document.getElementById('leadForm'),btn=document.getElementById('leadBtn'),err=document.getElementById('leadErr');
   f.addEventListener('submit',function(e){
     e.preventDefault();err.style.display='none';
-    var data={};new FormData(f).forEach(function(v,k){data[k]=v});data.page='draft-crew';
+    var data={};new FormData(f).forEach(function(v,k){data[k]=v});data.page='draft-crew2';
     if(!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(data.email||'')){err.textContent='Please add an email so we can get back to you.';err.style.display='block';return}
     btn.disabled=true;btn.textContent='Sending…';
     fetch('https://relay.findyourmonkey.com/quote/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
