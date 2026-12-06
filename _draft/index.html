@@ -20,7 +20,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-.draftbar{background:#241d19;color:#f2c14e;font:700 12px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-align:center;padding:9px 12px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#faf6ef;--surface:#fff;--surface2:#f4efe6;--border:#e6ddd0;--ink:#241d19;--tan:#6b5a4a;--muted:#766652;--dim:#d8cebe;--orange:#e8834f;--orange2:#f2a35e;--orange-ink:#a8531f;--gold:#a8790c;--mint:#1a7a5e;--night:#161311;--cream:#f5ede1;--r:18px}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -178,7 +177,16 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 .crew h2{font-size:clamp(30px,4.4vw,48px);font-weight:800;color:var(--cream);max-width:760px}
 .crew h2 em{font-style:normal;color:var(--orange)}
 .crew .lead{color:#d9cbbb}
-.menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.crew-ex{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.crew-ex .ex{background:#241d19;border:1px solid #3a302a;border-radius:18px;padding:22px 22px 18px}
+.crew-ex .maybe{border-style:dashed}
+.crew-ex .who{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f2c14e;margin-bottom:12px}
+.crew-ex ul{list-style:none;display:grid;gap:8px}
+.crew-ex li{font-size:15px;color:var(--cream);padding-left:20px;position:relative}
+.crew-ex li:before{content:"→";position:absolute;left:0;color:var(--orange);font-weight:800}
+.crew .sub{margin-top:30px;color:#c9a988;font-weight:700;font-size:15px}
+@media(max-width:760px){.crew-ex{grid-template-columns:1fr}}
+.menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .menu span{background:#241d19;border:1px solid #3a302a;color:var(--cream);font-size:14.5px;font-weight:600;padding:9px 14px;border-radius:99px}
 .crew-deal{display:grid;grid-template-columns:auto 1fr;gap:28px 40px;align-items:center;margin-top:36px;padding-top:30px;border-top:1px solid #3a302a}
 .crew-deal .amt{font-family:'Syne',sans-serif;font-weight:800;font-size:64px;line-height:1}
@@ -285,12 +293,13 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 .foot a:hover{color:var(--ink)}
 .foot .tg{color:var(--muted);font-size:13px;margin-top:10px;max-width:280px}
 @media(max-width:760px){.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}.wrap,.ribbon{padding:0 20px}.sec{padding:68px 0}.hero{padding-top:44px}}
+.draftbar{background:#241d19;color:#f2c14e;font:700 12px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-align:center;padding:9px 12px}
 </style>
 </head>
 <body>
+
+
 <div class="draftbar">DRAFT · NOT LIVE · ONLY YOU HAVE THIS LINK</div>
-
-
 <nav id="nav">
   <div class="nav-in">
     <a class="logo" href="#top" aria-label="Find Your Monkey home"><img src="https://findyourmonkey.com/brand/mark-160.png" alt="" width="38" height="38"><span class="wm">findyour<span>monkey</span></span></a>
@@ -425,10 +434,55 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   <div class="wrap">
     <div class="crew">
       <div class="kicker">The deal</div>
-      <h2>Your own AI crew, <em>$200 a month.</em></h2>
-      <p class="lead">Not one product. A crew that takes whatever is eating your time, builds the fix, and keeps it running. Mix and match, month to month.</p>
+      <h2>One crew for everything on your plate. <em>$200 a month.</em></h2>
+      <p class="lead">Got a show? We keep it fed. Running a store, a business, a side hustle, or just buried in stuff you never get to? Same crew. Text us whatever is eating your time. We build it, run it and keep it running.</p>
+      <div class="sub" style="margin-top:28px">Two real crews running now, and what yours could look like:</div>
+      <div class="crew-ex" style="margin-top:12px">
+        <div class="ex"><div class="who">A comedy podcast host</div><ul>
+          <li>New reels from every episode, made automatically</li>
+          <li>His whole back catalog, searchable on his site</li>
+          <li>A new website on his own domain</li>
+          <li>A free-book signup that builds his fan list</li>
+          <li>An online course</li>
+          <li>Help running his shirt shop</li>
+        </ul></div>
+        <div class="ex"><div class="who">A wrestler who sells merch</div><ul>
+          <li>Clips from any link he sends, cut how he asks</li>
+          <li>His own video game</li>
+          <li>An app that tracks his merch</li>
+          <li>Character voice promos</li>
+          <li>Hype ads for his shows</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you run a trade or local shop</div><ul>
+          <li>A website that gets the phone ringing</li>
+          <li>Missed calls texted back for you</li>
+          <li>Reels made from your job photos</li>
+          <li>A review ask after every job</li>
+          <li>Quotes and leads tracked in one place</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you sell online</div><ul>
+          <li>Listings written from your photos</li>
+          <li>Price checks before anything goes up</li>
+          <li>A store checkup that finds what's not selling</li>
+          <li>A page for the cheap stuff not worth listing</li>
+          <li>Promo clips for your best items</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you coach, teach or wrote a book</div><ul>
+          <li>Your course, on your own site</li>
+          <li>A free download that builds your email list</li>
+          <li>Short clips from your talks and videos</li>
+          <li>Emails to your list, written and scheduled</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you're just buried</div><ul>
+          <li>The spreadsheet you keep meaning to make</li>
+          <li>Inbox sorted, replies drafted</li>
+          <li>The boring task you do every week, automated</li>
+          <li>That idea you never had time to build</li>
+        </ul></div>
+      </div>
+      <div class="sub">Or pick from the menu:</div>
       <div class="menu">
-        <span>Reels from every episode</span><span>Clips from any link you send</span><span>Your archive, searchable</span><span>A website</span><span>Email signups &amp; leads</span><span>An online course</span><span>An app for your inventory</span><span>Store listings &amp; cleanup</span><span>Your own video game</span><span>Characters &amp; voice promos</span><span>Hype promos &amp; trailers</span><span>Theme music</span><span>Merch designs</span><span>Honest numbers</span>
+        <span>Reels from every episode</span><span>Clips from any link you send</span><span>Your archive, searchable</span><span>A website</span><span>Email signups &amp; leads</span><span>An app for your inventory</span><span>Store listings &amp; cleanup</span><span>Your own video game</span><span>Characters &amp; voice promos</span><span>Hype promos &amp; trailers</span><span>Theme music</span><span>Merch designs</span><span>Honest numbers</span>
       </div>
       <div class="crew-deal">
         <div class="amt">$200<small> / month</small></div>
@@ -572,7 +626,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
     </div>
     <div><h5>Branches</h5><a href="#branches" data-go="show">Your Show</a><a href="#branches" data-go="store">Your Store</a><a href="#branches" data-go="business">Your Business</a><a href="#branches" data-go="brand">Your Brand</a></div>
     <div><h5>Fun stuff</h5><a href="https://www.etsy.com/shop/findyourmonkeyshop" target="_blank" rel="noopener">Monkey merch</a><a href="https://findyourmonkey.itch.io" target="_blank" rel="noopener">Games</a><a href="#try">Live demos</a></div>
-    <div><h5>Company</h5><a href="#start">Contact</a><a href="mailto:findyourmonkey@gmail.com">findyourmonkey@gmail.com</a><a href="https://findyourmonkey.com/terms.html">Terms</a><a href="https://findyourmonkey.com/privacy.html">Privacy</a></div>
+    <div><h5>Company</h5><a href="#start">Contact</a><a href="tel:+19083491818">(908) 349-1818</a><a href="mailto:findyourmonkey@gmail.com">findyourmonkey@gmail.com</a><a href="https://findyourmonkey.com/terms.html">Terms</a><a href="https://findyourmonkey.com/privacy.html">Privacy</a></div>
   </div>
 </footer>
 
@@ -618,7 +672,7 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   var f=document.getElementById('leadForm'),btn=document.getElementById('leadBtn'),err=document.getElementById('leadErr');
   f.addEventListener('submit',function(e){
     e.preventDefault();err.style.display='none';
-    var data={};new FormData(f).forEach(function(v,k){data[k]=v});data.page='draft3';
+    var data={};new FormData(f).forEach(function(v,k){data[k]=v});data.page='draft5';
     if(!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(data.email||'')){err.textContent='Please add an email so we can get back to you.';err.style.display='block';return}
     btn.disabled=true;btn.textContent='Sending…';
     fetch('https://relay.findyourmonkey.com/quote/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
