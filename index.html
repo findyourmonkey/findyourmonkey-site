@@ -177,7 +177,16 @@ nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-f
 .crew h2{font-size:clamp(30px,4.4vw,48px);font-weight:800;color:var(--cream);max-width:760px}
 .crew h2 em{font-style:normal;color:var(--orange)}
 .crew .lead{color:#d9cbbb}
-.menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.crew-ex{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.crew-ex .ex{background:#241d19;border:1px solid #3a302a;border-radius:18px;padding:22px 22px 18px}
+.crew-ex .maybe{border-style:dashed}
+.crew-ex .who{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f2c14e;margin-bottom:12px}
+.crew-ex ul{list-style:none;display:grid;gap:8px}
+.crew-ex li{font-size:15px;color:var(--cream);padding-left:20px;position:relative}
+.crew-ex li:before{content:"→";position:absolute;left:0;color:var(--orange);font-weight:800}
+.crew .sub{margin-top:30px;color:#c9a988;font-weight:700;font-size:15px}
+@media(max-width:760px){.crew-ex{grid-template-columns:1fr}}
+.menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .menu span{background:#241d19;border:1px solid #3a302a;color:var(--cream);font-size:14.5px;font-weight:600;padding:9px 14px;border-radius:99px}
 .crew-deal{display:grid;grid-template-columns:auto 1fr;gap:28px 40px;align-items:center;margin-top:36px;padding-top:30px;border-top:1px solid #3a302a}
 .crew-deal .amt{font-family:'Syne',sans-serif;font-weight:800;font-size:64px;line-height:1}
@@ -423,8 +432,53 @@ footer{border-top:1px solid var(--border);margin-top:60px}
   <div class="wrap">
     <div class="crew">
       <div class="kicker">The deal</div>
-      <h2>Your own AI crew, <em>$200 a month.</em></h2>
-      <p class="lead">Not one product. A crew that takes whatever is eating your time, builds the fix, and keeps it running. Mix and match, month to month.</p>
+      <h2>One crew for everything on your plate. <em>$200 a month.</em></h2>
+      <p class="lead">Got a show? We keep it fed. Running a store, a business, a side hustle, or just buried in stuff you never get to? Same crew. Text us whatever is eating your time. We build it, run it and keep it running.</p>
+      <div class="sub" style="margin-top:28px">Two real crews running now, and what yours could look like:</div>
+      <div class="crew-ex" style="margin-top:12px">
+        <div class="ex"><div class="who">A comedy podcast host</div><ul>
+          <li>New reels from every episode, made automatically</li>
+          <li>His whole back catalog, searchable on his site</li>
+          <li>A new website on his own domain</li>
+          <li>A free-book signup that builds his fan list</li>
+          <li>An online course</li>
+          <li>Help running his shirt shop</li>
+        </ul></div>
+        <div class="ex"><div class="who">A wrestler who sells merch</div><ul>
+          <li>Clips from any link he sends, cut how he asks</li>
+          <li>His own video game</li>
+          <li>An app that tracks his merch</li>
+          <li>Character voice promos</li>
+          <li>Hype ads for his shows</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you run a trade or local shop</div><ul>
+          <li>A website that gets the phone ringing</li>
+          <li>Missed calls texted back for you</li>
+          <li>Reels made from your job photos</li>
+          <li>A review ask after every job</li>
+          <li>Quotes and leads tracked in one place</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you sell online</div><ul>
+          <li>Listings written from your photos</li>
+          <li>Price checks before anything goes up</li>
+          <li>A store checkup that finds what's not selling</li>
+          <li>A page for the cheap stuff not worth listing</li>
+          <li>Promo clips for your best items</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you coach, teach or wrote a book</div><ul>
+          <li>Your course, on your own site</li>
+          <li>A free download that builds your email list</li>
+          <li>Short clips from your talks and videos</li>
+          <li>Emails to your list, written and scheduled</li>
+        </ul></div>
+        <div class="ex maybe"><div class="who">If you're just buried</div><ul>
+          <li>The spreadsheet you keep meaning to make</li>
+          <li>Inbox sorted, replies drafted</li>
+          <li>The boring task you do every week, automated</li>
+          <li>That idea you never had time to build</li>
+        </ul></div>
+      </div>
+      <div class="sub">Or pick from the menu:</div>
       <div class="menu">
         <span>Reels from every episode</span><span>Clips from any link you send</span><span>Your archive, searchable</span><span>A website</span><span>Email signups &amp; leads</span><span>An app for your inventory</span><span>Store listings &amp; cleanup</span><span>Your own video game</span><span>Characters &amp; voice promos</span><span>Hype promos &amp; trailers</span><span>Theme music</span><span>Merch designs</span><span>Honest numbers</span>
       </div>
