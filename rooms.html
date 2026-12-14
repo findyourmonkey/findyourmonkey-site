@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rooms near Barnegat | Find Your Monkey</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#161311;--surface:#1f1a17;--cream:#f5ede1;--tan:#c9a988;--orange:#e8834f;--gold:#f2c14e;--mint:#5fd9b4;--line:#33291f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+.w{max-width:1000px;margin:0 auto;padding:0 18px}
+.top{padding:22px 0 28px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Syne,sans-serif;font-weight:700;color:var(--tan);font-size:15px}
+.logo img{width:34px;height:34px}
+.top h1{font-size:clamp(34px,7vw,52px);font-weight:800;margin-top:22px}
+.top h1 span{color:var(--orange)}
+.top p{margin:10px 0 0;max-width:60ch;color:var(--tan)}
+.when{display:inline-block;margin-top:14px;font-size:14px;color:var(--mint)}
+section{padding:28px 0 6px}
+section h2{font-size:26px;margin-bottom:6px}
+.sub{margin:0 0 14px;color:var(--tan)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.card{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card:hover,.card:focus-visible{border-color:var(--orange);outline:none}
+.tag{display:inline-block;background:var(--orange);color:#1a0f08;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.price{font-family:Syne,sans-serif;font-size:32px;font-weight:800;color:var(--gold)}
+.price small{font-size:15px;font-weight:600;color:var(--tan)}
+.card h3{font-size:19px;margin:4px 0 8px}
+.card ul{margin:0;padding-left:18px;color:#d9cbb8;font-size:15px}
+.go{display:inline-block;margin-top:12px;font-weight:600;color:var(--orange)}
+.links{display:grid;gap:10px}
+.lk{display:flex;gap:14px;align-items:center;text-decoration:none;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;min-height:56px}
+.lk:hover,.lk:focus-visible{border-color:var(--orange);outline:none}
+.lk b{display:block}
+.lk span{color:var(--tan);font-size:14px}
+.lk .ar{margin-left:auto;font-size:22px;color:var(--orange)}
+ol{margin:0;padding-left:22px}
+li{margin-bottom:10px}
+.warn{margin-top:18px;background:var(--surface);border-left:5px solid var(--orange);padding:14px 16px;border-radius:8px}
+footer{padding:34px 0 40px;color:var(--tan);font-size:14px}
+footer a{color:var(--orange)}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="logo" href="https://findyourmonkey.com"><img src="/brand/mark-160.png" alt="">Find Your Monkey</a>
+<h1>Rooms near <span>Barnegat</span></h1>
+<p>Open rooms a short drive from Barnegat, plus quick ways to keep searching. Tap any card to open the ad.</p>
+<div class="when">Checked Sun, Dec 13, 2026, 9 PM</div>
+</div></header>
+
+<section><div class="w">
+<h2>Best picks right now</h2>
+<p class="sub">Cheapest first. Call or text the same day, good ones go fast.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section><div class="w">
+<h2>Keep searching</h2>
+<p class="sub">New rooms post every day. These open the search already set up.</p>
+<div class="links" id="links"></div>
+</div></section>
+
+<section><div class="w">
+<h2>How to land one fast</h2>
+<ol>
+<li><b>Text or call the same day.</b> Mention you work locally and have steady pay. Landlords like that most.</li>
+<li><b>Have the move-in money ready.</b> Most want the first payment plus a security deposit, usually about one month.</li>
+<li><b>Post your own "room wanted" ad</b> on Craigslist and in local Facebook groups. Say where you work, that you're quiet, and your budget.</li>
+<li><b>Ask around at work.</b> Coworkers often know someone renting a room or basement.</li>
+<li><b>Turn on alerts.</b> On the Craigslist search, tap the bell to get new rooms sent to you.</li>
+</ol>
+<div class="warn"><b>Avoid scams:</b> never wire money or pay for a room you haven't seen in person. If the "owner" is out of the country, walk away.</div>
+</div></section>
+
+<footer><div class="w">Put together by <a href="https://findyourmonkey.com">Find Your Monkey</a>.</div></footer>
+
+<script>
+{
+const picks=[
+{p:'$225',u:'/week',t:'Bayville (Ocean Gate area)',tag:'Available now',d:['Furnished room, shared bath','Utilities included, big kitchen','3 blocks to beach, 1 mile to Rt 9','Street parking, no laundry, no smoking'],h:'https://www.craigslist.org/view/d/ocean-gate-room-for-rent-per-week-and-up/2uJeyVAhsMSWQbdU3EvaWo'},
+{p:'$750',u:'/mo',t:'Manchester',tag:'Posted Dec 13',d:['Furnished room, own private bathroom','All utilities included, kitchen use','Washer/dryer, off-street parking','No smoking, no pets'],h:'https://www.craigslist.org/view/d/toms-river-room-with-private-bath/42Er3tvyNVzkAfWoNjFmBx'},
+{p:'$1,000',u:'/mo',t:'Manchester',tag:'Open Dec 15',d:['Large furnished room, own bathroom','WiFi and electric included','Laundry, yard, on-site parking','Pets OK, no smoking, deposit needed'],h:'https://www.craigslist.org/view/d/manchester-township-furnished-room-for/8qrsSC5rhWYCzyYRZJus5T'},
+{p:'$1,150',u:'/mo',t:'Manahawkin',tag:'Closest to Barnegat',d:['Semi-furnished room, shared baths','Every utility and internet included','Quiet house of mature adults, has cats','Needs proof of income and a deposit, no smoking'],h:'https://www.craigslist.org/view/d/manahawkin-homeshare-bedrm-avail/xwXccSWcfQnQkpCXwVMvNC'}
+];
+document.getElementById('cards').innerHTML=picks.map(x=>`<a class="card" href="${x.h}"><span class="tag">${x.tag}</span><div class="price">${x.p}<small>${x.u}</small></div><h3>${x.t}</h3><ul>${x.d.map(i=>`<li>${i}</li>`).join('')}</ul><span class="go">Open the ad ›</span></a>`).join('');
+const links=[
+{b:'Craigslist rooms, 15 miles',s:'Every room and share near Barnegat, newest first',h:'https://www.craigslist.org/search/city/barnegat-nj?cat=roo&postal=08005&radius=15'},
+{b:'Craigslist rooms, 25 miles',s:'Wider net: Toms River, Little Egg, Bayville',h:'https://www.craigslist.org/search/city/barnegat-nj?cat=roo&postal=08005&radius=25'},
+{b:'Post a "room wanted" ad',s:'Free on Craigslist Jersey Shore',h:'https://www.craigslist.org/post/jys'},
+{b:'Facebook Marketplace rentals',s:'Set location to Barnegat, then filter to rooms',h:'https://www.facebook.com/marketplace/category/propertyrentals'},
+{b:'Facebook local rental groups',s:'Join a few, check daily, post a wanted ad',h:'https://www.facebook.com/search/groups/?q=Barnegat%20rentals'},
+{b:'Cheaper Barnegat apartments',s:'Includes Laurel Oaks, 465 N Main St, income-based rents, (609) 756-2347',h:'https://www.homes.com/barnegat-nj/homes-for-rent/under-2200/'},
+{b:'1-bedroom apartments, Barnegat',s:'If a whole place makes more sense later',h:'https://www.redfin.com/city/21288/NJ/Barnegat/1-bedroom-apartments-for-rent'}
+];
+document.getElementById('links').innerHTML=links.map(x=>`<a class="lk" href="${x.h}"><div><b>${x.b}</b><span>${x.s}</span></div><span class="ar">›</span></a>`).join('');
+}
+</script>
+</body>
+</html>
