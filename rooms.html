@@ -43,6 +43,16 @@ section h2{font-size:26px;margin-bottom:6px}
 ol{margin:0;padding-left:22px}
 li{margin-bottom:10px}
 .warn{margin-top:18px;background:var(--surface);border-left:5px solid var(--orange);padding:14px 16px;border-radius:8px}
+.list{display:grid;gap:8px}
+.row{display:flex;gap:12px;align-items:center;text-decoration:none;padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;min-height:56px}
+.row:hover,.row:focus-visible{border-color:var(--orange);outline:none}
+.row .rp{font-family:Syne,sans-serif;font-weight:800;color:var(--gold);font-size:20px;min-width:84px;flex:none;line-height:1.1}
+.row .rp small{display:block;font-size:12px;color:var(--tan);font-weight:600;line-height:1}
+.row b{display:block;font-weight:600}
+.row span.wh{color:var(--tan);font-size:14px}
+.new{display:inline-block;background:var(--mint);color:#08231b;font-size:12px;font-weight:700;border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.caution{display:block;margin-top:10px;font-size:14px;color:var(--gold)}
+[hidden]{display:none!important}
 footer{padding:34px 0 40px;color:var(--tan);font-size:14px}
 footer a{color:var(--orange)}
 </style>
@@ -52,13 +62,31 @@ footer a{color:var(--orange)}
 <a class="logo" href="https://findyourmonkey.com"><img src="/brand/mark-160.png" alt="">Find Your Monkey</a>
 <h1>Rooms near <span>Barnegat</span></h1>
 <p>Open rooms a short drive from Barnegat, plus quick ways to keep searching. Tap any card to open the ad.</p>
-<div class="when">Checked Sun, Dec 13, 2026, 9 PM</div>
+<div class="when" id="when">Checked Sun, Dec 13, 2026, 9 PM</div>
 </div></header>
 
 <section><div class="w">
 <h2>Best picks right now</h2>
 <p class="sub">Cheapest first. Call or text the same day, good ones go fast.</p>
 <div class="cards" id="cards"></div>
+</div></section>
+
+<section id="fbsec" hidden><div class="w">
+<h2>Found on Facebook</h2>
+<p class="sub">Marketplace and local groups. Checked by the Monkey every morning.</p>
+<div class="list" id="fb"></div>
+</div></section>
+
+<section><div class="w">
+<h2>Every cheap room on Craigslist</h2>
+<p class="sub">All rooms within 25 miles under about $1,300 a month, cheapest first. Updated by the Monkey every morning. <b style="color:var(--mint)">NEW</b> = showed up in the last 2 days.</p>
+<div class="list" id="auto"><p class="sub">Loading...</p></div>
+</div></section>
+
+<section id="splitsec" hidden><div class="w">
+<h2>Or split a whole place</h2>
+<p class="sub">Bigger than one person needs, but cheap per person with a roommate.</p>
+<div class="cards" id="split"></div>
 </div></section>
 
 <section><div class="w">
@@ -101,6 +129,17 @@ const links=[
 ];
 document.getElementById('links').innerHTML=links.map(x=>`<a class="lk" href="${x.h}"><div><b>${x.b}</b><span>${x.s}</span></div><span class="ar">›</span></a>`).join('');
 }
+</script>
+<script>
+fetch('/rooms.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const fresh=f=>f&&(Date.now()-new Date(f+'T12:00:00'))<2.5*864e5;
+ const row=x=>`<a class="row" href="${esc(x.h)}"><div class="rp">${x.p?'$'+Number(x.p).toLocaleString():'Ask'}<small>${x.p?esc(x.per):''}</small></div><div><b>${esc(x.t)}${fresh(x.first)?'<span class="new">NEW</span>':''}</b><span class="wh">${esc(x.where)}</span></div><span class="ar" style="margin-left:auto;font-size:22px;color:var(--orange)">›</span></a>`;
+ if(d.checked)document.getElementById('when').textContent='Checked '+d.checked;
+ document.getElementById('auto').innerHTML=(d.cl||[]).map(row).join('')||'<p class="sub">Nothing under budget today. Check back tomorrow.</p>';
+ if((d.fb||[]).length){document.getElementById('fb').innerHTML=d.fb.map(row).join('');document.getElementById('fbsec').hidden=false}
+ if((d.split||[]).length){document.getElementById('split').innerHTML=d.split.map(x=>`<a class="card" href="${esc(x.h)}"><span class="tag">${esc(x.tag)}</span><div class="price">${esc(x.p)}<small>${esc(x.u)}</small></div><h3>${esc(x.t)}</h3><ul>${(x.d||[]).map(i=>`<li>${esc(i)}</li>`).join('')}</ul>${x.c?`<span class="caution">${esc(x.c)}</span>`:''}<span class="go">Open the ad ›</span></a>`).join('');document.getElementById('splitsec').hidden=false}
+}).catch(()=>{document.getElementById('auto').innerHTML='<p class="sub">Could not load today\'s list. Use the Craigslist links below.</p>'});
 </script>
 </body>
 </html>
