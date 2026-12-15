@@ -1,6 +1,15 @@
 {
- "checked": "Mon, Dec 14, 2026, 7 AM",
+ "checked": "Tue, Dec 15, 2026, 7 AM",
  "cl": [
+  {
+   "t": "Bright And Comfortable Private Bedroom",
+   "p": 532,
+   "per": "/mo",
+   "m": 532,
+   "where": "Toms River",
+   "h": "https://www.craigslist.org/view/d/toms-river-bright-and-comfortable/3pA9CiJLz4LtDCJziXak6J",
+   "first": "2026-12-15"
+  },
   {
    "t": "Room With Private Bath",
    "p": 750,
@@ -143,15 +152,6 @@
    "m": null,
    "where": "Brick",
    "h": "https://www.craigslist.org/view/d/brick-room-available/iQtoeeuWnd9QhbM1nZXCX3",
-   "first": "2026-12-13"
-  },
-  {
-   "t": "Free Room and Board",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Absecon",
-   "h": "https://www.craigslist.org/view/d/absecon-free-room-and-board/m4UfZJ6iEq6MMYv2RDPZUf",
    "first": "2026-12-13"
   }
  ],
