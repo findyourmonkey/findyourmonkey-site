@@ -1,14 +1,14 @@
 {
- "checked": "Tue, Dec 15, 2026, 7 AM",
+ "checked": "Wed, Dec 16, 2026, 7 AM",
  "cl": [
   {
-   "t": "Bright And Comfortable Private Bedroom",
-   "p": 532,
+   "t": "$650 monthly / 1br - Furnished Room  w/bath Includes all utilities",
+   "p": 650,
    "per": "/mo",
-   "m": 532,
-   "where": "Toms River",
-   "h": "https://www.craigslist.org/view/d/toms-river-bright-and-comfortable/3pA9CiJLz4LtDCJziXak6J",
-   "first": "2026-12-15"
+   "m": 650,
+   "where": "Little Egg Harbor",
+   "h": "https://www.craigslist.org/view/d/tuckerton-650-monthly-1br-furnished/auGQNP1PjFxFPGzuSvjWz5",
+   "first": "2026-12-16"
   },
   {
    "t": "Room With Private Bath",
@@ -38,12 +38,12 @@
    "first": "2026-12-13"
   },
   {
-   "t": "House to share for a male $220. per week",
-   "p": 220,
+   "t": "ROOM FOR RENT $225.00per week and up",
+   "p": 225,
    "per": "/week",
-   "m": 953,
-   "where": "Jackson twp. NJ",
-   "h": "https://www.craigslist.org/view/d/jackson-house-to-share-for-male-220-per/fqC8tzP8KyfpPoHppLtoKg",
+   "m": 974,
+   "where": "Bayville",
+   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-22500per-week/1ThoLCwVzsKRqBpH2NuvvV",
    "first": "2026-12-13"
   },
   {
@@ -56,15 +56,6 @@
    "first": "2026-12-13"
   },
   {
-   "t": "ROOM FOR RENT $225.00per week and up",
-   "p": 225,
-   "per": "/week",
-   "m": 974,
-   "where": "Bayville",
-   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-22500per-week/1ThoLCwVzsKRqBpH2NuvvV",
-   "first": "2026-12-13"
-  },
-  {
    "t": "Furnished Room For Rent-",
    "p": 1000,
    "per": "/mo",
@@ -72,6 +63,15 @@
    "where": "",
    "h": "https://www.craigslist.org/view/d/manchester-township-furnished-room-for/8qrsSC5rhWYCzyYRZJus5T",
    "first": "2026-12-13"
+  },
+  {
+   "t": "beatiful private room with bathroom",
+   "p": 1000,
+   "per": "/mo",
+   "m": 1000,
+   "where": "toms river",
+   "h": "https://www.craigslist.org/view/d/jackson-beatiful-private-room-with/cB8HXxSdRucpFqE8GRzmvJ",
+   "first": "2026-12-16"
   },
   {
    "t": "Private room in shared home available now.",
@@ -89,15 +89,6 @@
    "m": 1000,
    "where": "Indian hills",
    "h": "https://www.craigslist.org/view/d/toms-river-nice-clean-home-furnished/tzSNxBrCHEmoCwQYjJW55E",
-   "first": "2026-12-13"
-  },
-  {
-   "t": "House to share for a Male.",
-   "p": 265,
-   "per": "/week",
-   "m": 1147,
-   "where": "Jackson twp. NJ",
-   "h": "https://www.craigslist.org/view/d/jackson-house-to-share-for-male/3H3PD959Px3uaw2VYqMMLh",
    "first": "2026-12-13"
   },
   {
@@ -133,17 +124,8 @@
    "per": "/mo",
    "m": null,
    "where": "Toms River",
-   "h": "https://www.craigslist.org/view/d/toms-river-female-seeking-roommate/u5mmh7hfxEB6Cdej4yWQZg",
-   "first": "2026-12-13"
-  },
-  {
-   "t": "***Let\u2019s SHARE an Apt/Small House!!!***",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Toms River, Brick. the Island area\u2026",
-   "h": "https://www.craigslist.org/view/d/toms-river-lets-share-an-apt-small-house/8bbwn69N238CP2knaVsL89",
-   "first": "2026-12-13"
+   "h": "https://www.craigslist.org/view/d/toms-river-female-seeking-roommate/9VLkmjTcd42875LbopBdwM",
+   "first": "2026-12-16"
   },
   {
    "t": "Room available",
