@@ -1,5 +1,5 @@
 {
- "checked": "Wed, Dec 16, 2026, 7 AM",
+ "checked": "Thu, Dec 17, 2026, 7 AM",
  "cl": [
   {
    "t": "$650 monthly / 1br - Furnished Room  w/bath Includes all utilities",
@@ -56,6 +56,15 @@
    "first": "2026-12-13"
   },
   {
+   "t": "Nice Clean home (furnished bedroom) Tom\u2019s River",
+   "p": 1000,
+   "per": "/mo",
+   "m": 1000,
+   "where": "Indian hills",
+   "h": "https://www.craigslist.org/view/d/toms-river-nice-clean-home-furnished/tzSNxBrCHEmoCwQYjJW55E",
+   "first": "2026-12-13"
+  },
+  {
    "t": "Furnished Room For Rent-",
    "p": 1000,
    "per": "/mo",
@@ -83,13 +92,22 @@
    "first": "2026-12-13"
   },
   {
-   "t": "Nice Clean home (furnished bedroom) Tom\u2019s River",
-   "p": 1000,
-   "per": "/mo",
-   "m": 1000,
-   "where": "Indian hills",
-   "h": "https://www.craigslist.org/view/d/toms-river-nice-clean-home-furnished/tzSNxBrCHEmoCwQYjJW55E",
-   "first": "2026-12-13"
+   "t": "Place to crash  week to week",
+   "p": 240,
+   "per": "/week",
+   "m": 1039,
+   "where": "Ocean Gate /Bayville",
+   "h": "https://www.craigslist.org/view/d/beachwood-place-to-crash-week-to-week/dvftVmUprxtmC17UmfiHku",
+   "first": "2026-12-17"
+  },
+  {
+   "t": "Apartment In Bayville/Ocean gate Beachwood",
+   "p": 240,
+   "per": "/week",
+   "m": 1039,
+   "where": "Ocean Gate /Bayville",
+   "h": "https://www.craigslist.org/view/d/ocean-gate-apartment-in-bayville-ocean/3FuZSG21Gasx5PzeBkDQ8K",
+   "first": "2026-12-17"
   },
   {
    "t": "HomeShare-bedrm avail",
