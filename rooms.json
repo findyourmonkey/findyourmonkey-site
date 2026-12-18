@@ -1,14 +1,14 @@
 {
- "checked": "Thu, Dec 17, 2026, 7 AM",
+ "checked": "Fri, Dec 18, 2026, 7 AM",
  "cl": [
   {
-   "t": "$650 monthly / 1br - Furnished Room  w/bath Includes all utilities",
+   "t": "Furnished Room  w/bath Includes all utilities",
    "p": 650,
    "per": "/mo",
    "m": 650,
    "where": "Little Egg Harbor",
-   "h": "https://www.craigslist.org/view/d/tuckerton-650-monthly-1br-furnished/auGQNP1PjFxFPGzuSvjWz5",
-   "first": "2026-12-16"
+   "h": "https://www.craigslist.org/view/d/tuckerton-furnished-room-bath-includes/auGQNP1PjFxFPGzuSvjWz5",
+   "first": "2026-12-18"
   },
   {
    "t": "Room With Private Bath",
@@ -56,6 +56,15 @@
    "first": "2026-12-13"
   },
   {
+   "t": "Rent a Room",
+   "p": 1000,
+   "per": "/mo",
+   "m": 1000,
+   "where": "North Brick",
+   "h": "https://www.craigslist.org/view/d/brick-rent-room/9ofg95VHs5c85pqfHh4eq7",
+   "first": "2026-12-18"
+  },
+  {
    "t": "Nice Clean home (furnished bedroom) Tom\u2019s River",
    "p": 1000,
    "per": "/mo",
@@ -90,6 +99,15 @@
    "where": "Galloway",
    "h": "https://www.craigslist.org/view/d/oceanville-private-room-in-shared-home/1UNQ2umgn5V9ySAxVjxpq2",
    "first": "2026-12-13"
+  },
+  {
+   "t": "House to share for a Male. $235weekly",
+   "p": 235,
+   "per": "/week",
+   "m": 1018,
+   "where": "Jackson twp. NJ",
+   "h": "https://www.craigslist.org/view/d/jackson-house-to-share-for-male/gP22KWVmAhrychjsBbwrrw",
+   "first": "2026-12-18"
   },
   {
    "t": "Place to crash  week to week",
@@ -135,15 +153,6 @@
    "where": "Toms river",
    "h": "https://www.craigslist.org/view/d/toms-river-room-share/cpBEfuvq5EAMoLLZaPc3bA",
    "first": "2026-12-13"
-  },
-  {
-   "t": "Female seeking a roommate",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Toms River",
-   "h": "https://www.craigslist.org/view/d/toms-river-female-seeking-roommate/9VLkmjTcd42875LbopBdwM",
-   "first": "2026-12-16"
   },
   {
    "t": "Room available",
