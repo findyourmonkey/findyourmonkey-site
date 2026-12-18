@@ -65,11 +65,27 @@ h2{font-weight:800;font-size:40px;letter-spacing:-.8px;margin-bottom:12px}
 .faq details{background:var(--card);border-radius:12px;padding:16px 18px;margin-bottom:10px}
 .faq summary{cursor:pointer;font-weight:600;font-size:17px}
 .faq details p{margin:10px 0 0;color:var(--soft)}
+.formwrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;align-items:start}
+.formcard{background:var(--card);border-radius:18px;padding:26px}
+.formcard form{display:flex;flex-direction:column;gap:14px}
+.formcard label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.formcard .opt{font-weight:400;color:var(--dim)}
+.formcard input,.formcard select,.formcard textarea{font:16px Inter,sans-serif;color:var(--text);background:#0B1530;border:1.5px solid var(--line);border-radius:10px;padding:12px 13px;width:100%}
+.formcard textarea{min-height:90px;resize:vertical}
+.formcard input:focus,.formcard select:focus,.formcard textarea:focus{outline:none;border-color:var(--gold)}
+.formcard .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.formcard button{border:0;cursor:pointer;align-self:flex-start}
+.formcard button:disabled{opacity:.6;cursor:wait}
+[hidden]{display:none!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.err{display:none;color:#FF9A9A;font-size:15px}
+.fine{margin:0;color:var(--dim);font-size:13px}
+.ok h3{font-size:24px;margin-bottom:8px}.ok p{margin:0;color:var(--soft)}
 footer{padding:30px 0 40px;color:var(--dim);font-size:13px}
 footer .w{display:flex;flex-direction:column;gap:8px}
 footer a{color:var(--soft)}
 @media (max-width:820px){
- .hero,.who,.season{grid-template-columns:minmax(0,1fr)}
+ .hero,.who,.season,.formwrap,.formcard .row2{grid-template-columns:minmax(0,1fr)}
  .three{grid-template-columns:minmax(0,1fr)}
  .hero h1{font-size:42px}
  h2{font-size:32px}
@@ -159,9 +175,41 @@ footer a{color:var(--soft)}
 <details><summary>Where do the house photos come from?</summary><p>Your own job photos, pictures your customers send, openly licensed street imagery, or our own photography. Never Google Street View.</p></details>
 <details><summary>How fast?</summary><p>A few hundred homes in about a day once the photos are in. A full route of 686 took one week, start to finish.</p></details>
 <details><summary>What do I get?</summary><p>A 4x6 print file for every house, numbered in your route order, plus a contact sheet to check them all at a glance.</p></details>
-<details id="sample" open><summary>Can I see my house first?</summary><p>Yes. Email one address and the season you want, and we'll send back that house, decked out, free.</p></details>
-<p style="margin-top:18px"><a class="btn" href="mailto:findyourmonkey@gmail.com?subject=Deck%20my%20house&amp;body=Address%3A%20%0ASeason%3A%20%0AHow%20many%20houses%20on%20my%20route%3A%20">Send us an address</a></p>
-<p style="color:var(--dim);font-size:14px;margin:10px 0 0">Or email findyourmonkey@gmail.com</p>
+<details><summary>Can I see my house first?</summary><p>Yes. Fill in the form below with one address and the season you want, and we'll send back that house, decked out, free.</p></details>
+</div></section>
+
+<section id="sample" class="band"><div class="w formwrap">
+<div>
+<p class="kick">Free sample</p>
+<h2 style="margin-top:12px">See your house decked out. Free.</h2>
+<p class="sub">One address, one season. We'll reply within a day. If we need a photo of the front of the house, we'll ask you for a quick snap.</p>
+</div>
+<div class="formcard">
+<form id="deckForm" novalidate>
+<div class="row2">
+<label>Your name<input name="name" autocomplete="name" placeholder="First name is fine"></label>
+<label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+</div>
+<label>House address for the sample<input name="address" autocomplete="street-address" required placeholder="123 Main St, Barnegat NJ"></label>
+<div class="row2">
+<label>Season
+<select name="season">
+<option>Christmas</option><option>Halloween</option><option>Fourth of July</option><option>Spring &amp; Easter</option><option>Fall &amp; Thanksgiving</option><option>Something else</option>
+</select></label>
+<label>What do you do?
+<select name="work">
+<option>Mail carrier</option><option>Delivery driver</option><option>Landscaping / lawn</option><option>Pool / pest control</option><option>HVAC / plumbing / oil</option><option>Cleaning / pet care</option><option>Real estate</option><option>Just my own house</option><option>Other</option>
+</select></label>
+</div>
+<label>About how many houses on your route? <span class="opt">(optional)</span><input name="houses" inputmode="numeric" placeholder="e.g. 450"></label>
+<label>Anything else? <span class="opt">(optional)</span><textarea name="note" placeholder="Phone number, a deadline, your town's big weekend..."></textarea></label>
+<div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit" id="deckBtn">Get my free sample</button>
+<div class="err" id="deckErr" role="alert"></div>
+<p class="fine">We only use your email to send your sample and answer you.</p>
+</form>
+<div class="ok" id="deckOk" hidden><h3>Got it. Your house is in line.</h3><p>Chris will email you, usually within a day. Check your spam folder just in case.</p></div>
+</div>
 </div></section>
 </main>
 
@@ -183,6 +231,22 @@ footer a{color:var(--soft)}
    b.setAttribute('aria-selected','true');img.src='img/raised_ranch_'+s[0]+'.jpg';img.alt='The house decorated for '+s[1];cap.textContent=s[1];
   };
   tabs.appendChild(b);
+ });
+ // free-sample form -> the same lead inbox as the main site (saved on the server + a phone ping to Chris)
+ var f=document.getElementById('deckForm'),btn=document.getElementById('deckBtn'),err=document.getElementById('deckErr');
+ var fail=function(m){err.innerHTML=m;err.style.display='block'};
+ f.addEventListener('submit',function(e){
+  e.preventDefault();err.style.display='none';
+  var d={};new FormData(f).forEach(function(v,k){d[k]=String(v).trim()});
+  if(!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(d.email||'')){fail('Please add your email so we can send you the sample.');return}
+  if((d.address||'').length<6){fail('Please add the house address for your sample.');return}
+  var body={name:d.name,email:d.email,want:'Deck My House sample',show:d.address,website:d.website,page:'deckmyhouse',
+   note:'Season: '+d.season+' | Work: '+d.work+' | Houses on route: '+(d.houses||'?')+(d.note?' | '+d.note:'')};
+  btn.disabled=true;btn.textContent='Sending...';
+  fetch('https://relay.findyourmonkey.com/quote/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+   .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+   .then(function(res){if(res.ok&&res.j.ok){f.hidden=true;document.getElementById('deckOk').hidden=false}else{throw new Error(res.j.error||'failed')}})
+   .catch(function(){btn.disabled=false;btn.textContent='Get my free sample';fail('That didn\'t go through. Try again in a minute, or email <a href="mailto:findyourmonkey@gmail.com?subject=Deck%20my%20house">findyourmonkey@gmail.com</a>.')});
  });
 })();
 </script>
