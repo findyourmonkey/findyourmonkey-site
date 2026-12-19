@@ -1,5 +1,5 @@
 {
- "checked": "Fri, Dec 18, 2026, 7 AM",
+ "checked": "Sat, Dec 19, 2026, 7 AM",
  "cl": [
   {
    "t": "Furnished Room  w/bath Includes all utilities",
@@ -18,6 +18,15 @@
    "where": "Manchester",
    "h": "https://www.craigslist.org/view/d/toms-river-room-with-private-bath/42Er3tvyNVzkAfWoNjFmBx",
    "first": "2026-12-13"
+  },
+  {
+   "t": "Furnished Room in Beautiful Point Pleasant Apartment",
+   "p": 800,
+   "per": "/mo",
+   "m": 800,
+   "where": "Point Pleasant,",
+   "h": "https://www.craigslist.org/view/d/point-pleasant-beach-furnished-room-in/o51c2xoAYvXymdexcBFDQB",
+   "first": "2026-12-19"
   },
   {
    "t": "Room for rent galloway township",
@@ -153,6 +162,15 @@
    "where": "Toms river",
    "h": "https://www.craigslist.org/view/d/toms-river-room-share/cpBEfuvq5EAMoLLZaPc3bA",
    "first": "2026-12-13"
+  },
+  {
+   "t": "Female seeking a roommate",
+   "p": null,
+   "per": "/mo",
+   "m": null,
+   "where": "Toms River",
+   "h": "https://www.craigslist.org/view/d/toms-river-female-seeking-roommate/wX31odZQBAy1TGX9wSXfZk",
+   "first": "2026-12-19"
   },
   {
    "t": "Room available",
