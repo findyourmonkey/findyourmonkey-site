@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monkey Rescue | The AI that fixes your PC when your PC can't</title>
+<meta name="description" content="A small box that lives with your PC. It sees the screen, types, clicks and presses the power button, so an AI can repair a PC that won't boot. Coming to Kickstarter. Join the waitlist.">
+<meta property="og:title" content="Monkey Rescue: the AI that fixes your PC when your PC can't">
+<meta property="og:description" content="A small box that sees your PC's screen and drives its keyboard, mouse and power button, so an AI can repair a PC that won't boot. Join the Kickstarter waitlist.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: a repair bench. Dark console hero with a live-looking rescue log, then plain sections on a light bench. */
+:root{--bg:#F3F1EA;--paper:#FFFFFF;--ink:#1B211E;--soft:#4F5852;--line:#D8D4C9;
+ --console:#0F1714;--console2:#16211C;--term:#7DDBB0;--termdim:#5E8B77;--amber:#F2A93B;--amber-ink:#1C1205;--alert:#F07B6E;
+ --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.12;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.top{background:var(--console);color:#E6EEE9}
+.top header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding-block:18px}
+.brand{font:600 18px var(--mono);letter-spacing:.3px;text-decoration:none;color:#E6EEE9}
+.brand span{color:var(--amber)}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.top nav a{color:#B9C7BF;text-decoration:none}.top nav a:hover{color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center;padding-block:36px 64px}
+.kick{font:500 13px var(--mono);letter-spacing:1.6px;text-transform:uppercase;color:var(--amber)}
+.hero h1{font-size:clamp(36px,5.4vw,56px);font-weight:700;letter-spacing:-.8px;margin:14px 0 18px}
+.lead{font-size:19px;color:#C6D2CB;max-width:520px}
+.btn{display:inline-block;background:var(--amber);color:var(--amber-ink);font:600 16px var(--sans);text-decoration:none;padding:14px 22px;border-radius:8px;border:0;cursor:pointer}
+.btn:hover{background:#FFC060}
+.btn:focus-visible,.btn2:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.btn2{display:inline-block;color:#E6EEE9;border:1.5px solid #3C4F46;font:600 16px var(--sans);text-decoration:none;padding:13px 22px;border-radius:8px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.small{font-size:14px;color:#93A69C;margin-top:16px}
+.log{background:var(--console2);border:1px solid #2A3A32;border-radius:12px;padding:18px 18px 20px;font:14px/1.7 var(--mono);color:var(--term);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.log .bar{display:flex;gap:6px;margin-bottom:12px}.log .bar i{width:10px;height:10px;border-radius:50%;background:#2E3F37;display:block}
+.log .d{color:var(--termdim)}.log .a{color:var(--amber)}.log .r{color:var(--alert)}
+.log p{white-space:pre-wrap;word-break:break-word}
+section{padding-block:64px}
+h2{font-size:clamp(28px,3.6vw,38px);font-weight:700;letter-spacing:-.4px;margin-bottom:14px}
+.sub{color:var(--soft);font-size:18px;max-width:640px;margin-bottom:28px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+.step .n{font:600 14px var(--mono);color:#B06A12}
+.step h3{font-size:20px;margin:8px 0 8px}
+.step p{color:var(--soft)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.feat{border-top:2px solid var(--ink);padding-top:14px}
+.feat h3{font-size:19px;margin-bottom:6px}
+.feat p{color:var(--soft)}
+.band{background:var(--paper);border-block:1px solid var(--line)}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.proof div{display:flex;flex-direction:column;gap:6px}
+.proof b{font:600 15px var(--mono);color:#B06A12}
+.proof p{color:var(--soft)}
+.honest{background:var(--console);color:#C6D2CB;border-radius:12px;padding:20px 22px;font-size:16px}
+.honest b{color:#E6EEE9}
+.formwrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px}
+form{display:flex;flex-direction:column;gap:14px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.opt{font-weight:400;color:var(--soft)}
+input,select,textarea{font:16px var(--sans);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:12px;width:100%}
+textarea{min-height:84px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .btn{align-self:flex-start}
+form .btn:disabled{opacity:.6;cursor:wait}
+[hidden]{display:none!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.err{display:none;color:#A7372B;font-size:15px}
+.fine{color:var(--soft);font-size:13px}
+.ok h3{font-size:24px;margin-bottom:8px}.ok p{color:var(--soft)}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{color:var(--soft);margin-top:10px}
+footer{padding-block:30px 44px;font-size:14px;color:var(--soft)}
+@media (max-width:860px){.hero,.formwrap,.grid2{grid-template-columns:minmax(0,1fr)}.steps,.proof{grid-template-columns:minmax(0,1fr)}.row2{grid-template-columns:minmax(0,1fr)}section{padding-block:48px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="top">
+<div class="w">
+<header>
+<a class="brand" href="/monkeyrescue/">monkey<span>_</span>rescue</a>
+<nav><a href="#how">How it works</a><a href="#safe">Safety</a><a href="#faq">FAQ</a><a href="#waitlist">Waitlist</a></nav>
+</header>
+<div class="hero">
+<div>
+<p class="kick">Coming to Kickstarter</p>
+<h1>The AI that fixes your PC when your PC can't.</h1>
+<p class="lead">Monkey Rescue is a small box that lives with your PC. It sees the screen, types, clicks, and presses the power button, so an AI can work through a repair on a PC that won't even boot. You talk to it from your phone.</p>
+<div class="cta"><a class="btn" href="#waitlist">Join the waitlist</a><a class="btn2" href="#how">How it works</a></div>
+<p class="small">Running in a real PC since October 2026. Field-tested on a friend's broken Alienware.</p>
+</div>
+<div class="log" aria-label="An example of what a rescue looks like in the log">
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<p><span class="d">07:41</span> <span class="r">PC hung</span> · screen frozen for 6 min</p>
+<p><span class="d">07:41</span> saved 3 screenshots of where it stopped</p>
+<p><span class="d">07:42</span> phone: "Your PC froze. Restart it?"</p>
+<p><span class="d">07:42</span> <span class="a">you tapped Approve</span></p>
+<p><span class="d">07:43</span> boot menu → previous working version</p>
+<p><span class="d">07:46</span> desktop back · repair log sent</p>
+<p class="d">example of a rescue log</p>
+</div>
+</div>
+</div>
+</div>
+
+<section id="how"><div class="w">
+<h2>How it works</h2>
+<p class="sub">Remote-help apps need a working PC to run on. Monkey Rescue doesn't, because it sits outside the PC and connects like a monitor, a keyboard and a mouse.</p>
+<div class="steps">
+<div class="step"><span class="n">step 1</span><h3>Plug it in</h3><p>Three cables: the PC's video into the box, the box's USB into the PC, and a small cable to the PC's power and reset buttons.</p></div>
+<div class="step"><span class="n">step 2</span><h3>Sign in once</h3><p>The box runs an AI agent on your own Claude account. A 2-minute tour shows you what it can do, with nothing changed on your PC.</p></div>
+<div class="step"><span class="n">step 3</span><h3>Ask it for help</h3><p>From your phone: "My PC won't start." It looks at the screen, explains what it sees, and works through the fix with you.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="w">
+<h2>What it can do</h2>
+<div class="grid2">
+<div class="feat"><h3>Watch</h3><p>Notices when your PC hangs or crashes, saves screenshots of where it stopped, and tells you on your phone.</p></div>
+<div class="feat"><h3>See</h3><p>The startup screens, the boot menu, crash screens and Windows recovery, not only a working desktop.</p></div>
+<div class="feat"><h3>Fix</h3><p>The gentlest tool first: look, then keyboard, then remote commands. Rollbacks, Startup Repair and rescue-USB repairs come from a library on the box.</p></div>
+<div class="feat"><h3>Keep a log</h3><p>Every step written down in plain words, so you know exactly what was changed and why.</p></div>
+</div>
+</div></section>
+
+<section id="safe"><div class="w">
+<h2>It asks first</h2>
+<p class="sub">Power off, reset, and booting from the rescue drive all wait for your OK, in the chat or with one tap on your phone. Nothing on your disks is wiped or reinstalled without your go-ahead for that exact step.</p>
+<div class="proof">
+<div><b>since Oct 2026</b><p>Running in Chris's own PC: catching hangs, and rolling it back in 20 minutes when a system update broke the graphics driver.</p></div>
+<div><b>field test 1</b><p>Built from scratch on a fresh box, it found why a friend's 2013 Alienware X51 had slowed to a crawl in about 10 minutes, and fixed it.</p></div>
+<div><b>360 tests</b><p>Automated tests run on every change to the software.</p></div>
+</div>
+<div class="honest" style="margin-top:26px"><b>Being upfront:</b> on some motherboards the BIOS setup screen runs in a video mode the capture card can't read yet. Startup screens and the boot menu work. We're testing a fix now and will list which boards work before anything ships.</div>
+</div></section>
+
+<section id="waitlist" class="band"><div class="w formwrap">
+<div>
+<p class="kick" style="color:#B06A12">Waitlist</p>
+<h2 style="margin-top:10px">Be first when it launches.</h2>
+<p class="sub">Two ways to get it: a ready-to-plug-in box, or a software kit if you already own a Pi-based KVM. Waitlist backers hear about launch day and the early-bird price first.</p>
+</div>
+<div class="card">
+<form id="wlForm" novalidate>
+<div class="row2">
+<label for="wl-name">Your name<input id="wl-name" name="name" autocomplete="name" placeholder="First name is fine"></label>
+<label for="wl-email">Email<input id="wl-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+</div>
+<div class="row2">
+<label for="wl-want">I'm interested in
+<select id="wl-want" name="tier"><option>The box</option><option>The software kit</option><option>Not sure yet</option></select></label>
+<label for="wl-os">My PC runs
+<select id="wl-os" name="os"><option>Windows</option><option>Linux</option><option>Both / several PCs</option><option>Mac</option></select></label>
+</div>
+<label for="wl-kvm">Do you already own a PiKVM or similar? <span class="opt">(optional)</span>
+<select id="wl-kvm" name="kvm"><option value="">Choose one</option><option>No</option><option>Yes, a PiKVM</option><option>Yes, a different KVM</option></select></label>
+<label for="wl-note">What would you want it to fix? <span class="opt">(optional)</span><textarea id="wl-note" name="note" placeholder="My PC randomly won't boot, I look after my parents' computers, I run a small shop..."></textarea></label>
+<div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit" id="wlBtn">Join the waitlist</button>
+<div class="err" id="wlErr" role="alert"></div>
+<p class="fine">We'll only email you about Monkey Rescue. One message on launch day, no spam.</p>
+</form>
+<div class="ok" id="wlOk" hidden><h3>You're on the list.</h3><p>We'll email you when the Kickstarter goes live, with the early-bird price. Check your spam folder just in case.</p></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="w faq">
+<h2>Questions</h2>
+<details><summary>Does it need a subscription?</summary><p>Yes. The AI agent runs on your own Claude plan, signed in on the box by you. We never see your login, and your plan's usage pays for the repairs it does.</p></details>
+<details><summary>Windows, Linux or both?</summary><p>Both. It works at the screen-and-keyboard level, so it can help whatever the PC runs. Our field test fixed a Windows 10 PC. The Linux repair guides are done, and the full Windows guides are being finished for launch.</p></details>
+<details><summary>Can it break my PC?</summary><p>Anything risky waits for your approval, and nothing on your disks is wiped without your go-ahead for that exact step. You can see every action in the log.</p></details>
+<details><summary>What hardware is it?</summary><p>A Raspberry Pi with a KVM card: the parts that capture your PC's video and act as its keyboard and mouse, plus a cable to its power button. The software kit runs on Pi-based KVMs you may already own.</p></details>
+<details><summary>When does it ship, and how much?</summary><p>Prices and dates are announced on launch day. Waitlist backers hear first and get the early-bird price.</p></details>
+</div></section>
+
+<footer><div class="w">Monkey Rescue is made by Chris and Matt. A <a href="/">Find Your Monkey</a> project. Not affiliated with Anthropic or PiKVM.</div></footer>
+
+<script>
+(function(){
+ var f=document.getElementById('wlForm'),btn=document.getElementById('wlBtn'),err=document.getElementById('wlErr');
+ var fail=function(m){err.innerHTML=m;err.style.display='block'};
+ f.addEventListener('submit',function(e){
+  e.preventDefault();err.style.display='none';
+  var d={};new FormData(f).forEach(function(v,k){d[k]=String(v).trim()});
+  if(!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(d.email||'')){fail('Please add your email so we can tell you when it launches.');return}
+  var body={name:d.name,email:d.email,want:'Monkey Rescue waitlist',show:d.tier,website:d.website,page:'monkeyrescue',
+   note:'Wants: '+d.tier+' | PC: '+d.os+' | Owns a KVM: '+(d.kvm||'?')+(d.note?' | '+d.note:'')};
+  btn.disabled=true;btn.textContent='Adding you...';
+  fetch('https://relay.findyourmonkey.com/quote/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+   .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+   .then(function(res){if(res.ok&&res.j.ok){f.hidden=true;document.getElementById('wlOk').hidden=false}else{throw new Error(res.j.error||'failed')}})
+   .catch(function(){btn.disabled=false;btn.textContent='Join the waitlist';fail('That didn\'t go through. Try again in a minute, or email <a href="mailto:findyourmonkey@gmail.com?subject=Monkey%20Rescue%20waitlist">findyourmonkey@gmail.com</a>.')});
+ });
+})();
+</script>
+</body>
+</html>
