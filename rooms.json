@@ -1,6 +1,15 @@
 {
- "checked": "Sat, Dec 19, 2026, 7 AM",
+ "checked": "Sun, Dec 20, 2026, 7 AM",
  "cl": [
+  {
+   "t": "Room for rent in Beautiful Colonial Home",
+   "p": 500,
+   "per": "/mo",
+   "m": 500,
+   "where": "Toms River",
+   "h": "https://www.craigslist.org/view/d/toms-river-room-for-rent-in-beautiful/cpLxhkF2eaurSv2FhLc8ky",
+   "first": "2026-12-20"
+  },
   {
    "t": "Furnished Room  w/bath Includes all utilities",
    "p": 650,
@@ -47,6 +56,15 @@
    "first": "2026-12-13"
   },
   {
+   "t": "ROOM FOR RENT $225.00 per week and up",
+   "p": 225,
+   "per": "/week",
+   "m": 974,
+   "where": "BAYVILLE",
+   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-per-week-and-up/2uJeyVAhsMSWQbdU3EvaWo",
+   "first": "2026-12-13"
+  },
+  {
    "t": "ROOM FOR RENT $225.00per week and up",
    "p": 225,
    "per": "/week",
@@ -56,12 +74,12 @@
    "first": "2026-12-13"
   },
   {
-   "t": "ROOM FOR RENT $225.00 per week and up",
-   "p": 225,
-   "per": "/week",
-   "m": 974,
-   "where": "BAYVILLE",
-   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-per-week-and-up/2uJeyVAhsMSWQbdU3EvaWo",
+   "t": "Furnished Room For Rent-",
+   "p": 1000,
+   "per": "/mo",
+   "m": 1000,
+   "where": "",
+   "h": "https://www.craigslist.org/view/d/manchester-township-furnished-room-for/8qrsSC5rhWYCzyYRZJus5T",
    "first": "2026-12-13"
   },
   {
@@ -80,15 +98,6 @@
    "m": 1000,
    "where": "Indian hills",
    "h": "https://www.craigslist.org/view/d/toms-river-nice-clean-home-furnished/tzSNxBrCHEmoCwQYjJW55E",
-   "first": "2026-12-13"
-  },
-  {
-   "t": "Furnished Room For Rent-",
-   "p": 1000,
-   "per": "/mo",
-   "m": 1000,
-   "where": "",
-   "h": "https://www.craigslist.org/view/d/manchester-township-furnished-room-for/8qrsSC5rhWYCzyYRZJus5T",
    "first": "2026-12-13"
   },
   {
@@ -164,13 +173,13 @@
    "first": "2026-12-13"
   },
   {
-   "t": "Female seeking a roommate",
+   "t": "B E W A R E..............",
    "p": null,
    "per": "/mo",
    "m": null,
    "where": "Toms River",
-   "h": "https://www.craigslist.org/view/d/toms-river-female-seeking-roommate/wX31odZQBAy1TGX9wSXfZk",
-   "first": "2026-12-19"
+   "h": "https://www.craigslist.org/view/d/toms-river-e-a-e/aokQCuk8KEsqKFPJu7wfPP",
+   "first": "2026-12-20"
   },
   {
    "t": "Room available",
