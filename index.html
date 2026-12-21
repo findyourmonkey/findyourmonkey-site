@@ -293,6 +293,43 @@ footer{border-top:1px solid var(--border);margin-top:60px}
 .foot a:hover{color:var(--ink)}
 .foot .tg{color:var(--muted);font-size:13px;margin-top:10px;max-width:280px}
 @media(max-width:760px){.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}.wrap,.ribbon{padding:0 20px}.sec{padding:68px 0}.hero{padding-top:44px}}
+
+/* ===== micro-interactions (see projects/shared/MICRO_INTERACTIONS.md) ===== */
+.mi-arr{display:inline-block;position:relative;overflow:hidden;width:1.05em;height:1.25em;vertical-align:-.2em}
+.mi-arr i{position:absolute;inset:0;font-style:normal;display:flex;align-items:center;justify-content:center}
+.mi-arr i+i{transform:translateX(-130%)}
+.mi-roll{display:inline-block;overflow:hidden;height:1.25em;line-height:1.25em;vertical-align:bottom}
+.mi-roll>span{display:block}
+.mi-roll b{display:inline-block;font-weight:inherit;white-space:pre}
+.mi-tilt{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+ .mi-arr i{transition:transform .32s cubic-bezier(.65,0,.25,1)}
+ .btn:hover .mi-arr i:first-child{transform:translateX(130%)}
+ .btn:hover .mi-arr i+i{transform:translateX(0)}
+ .mi-roll b{transition:transform .34s cubic-bezier(.65,0,.25,1)}
+ .btn:hover .mi-roll b{transform:translateY(-100%)}
+ .nav-links a:not(.btn),.foot a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .3s cubic-bezier(.65,0,.25,1),color .15s}
+ .nav-links a:not(.btn):hover,.foot a:hover{background-size:100% 1.5px}
+ .foot a{display:block;width:max-content;max-width:100%}
+ .tab{transition:transform .25s cubic-bezier(.3,1.6,.5,1),background .2s,color .2s,border-color .2s}
+ .tab:hover{transform:translateY(-2px)}
+ .tab.on{transform:translateY(-4px);box-shadow:0 8px 18px -10px rgba(0,0,0,.6)}
+ .tab.on i{animation:mi-hop .45s cubic-bezier(.3,1.6,.5,1)}
+ @keyframes mi-hop{0%{transform:translateY(0)}45%{transform:translateY(-7px) rotate(-8deg)}100%{transform:none}}
+ .try a,.ally{position:relative}
+ .try a::before{content:"";position:absolute;inset:-9px;pointer-events:none;opacity:0;border-radius:4px;transition:inset .28s cubic-bezier(.65,0,.25,1),opacity .2s;
+  background:linear-gradient(var(--orange),var(--orange)) 0 0/16px 2px,linear-gradient(var(--orange),var(--orange)) 0 0/2px 16px,
+   linear-gradient(var(--orange),var(--orange)) 100% 0/16px 2px,linear-gradient(var(--orange),var(--orange)) 100% 0/2px 16px,
+   linear-gradient(var(--orange),var(--orange)) 0 100%/16px 2px,linear-gradient(var(--orange),var(--orange)) 0 100%/2px 16px,
+   linear-gradient(var(--orange),var(--orange)) 100% 100%/16px 2px,linear-gradient(var(--orange),var(--orange)) 100% 100%/2px 16px;background-repeat:no-repeat}
+ .try a:hover::before{inset:-4px;opacity:1}
+ .ally{transition:transform .2s cubic-bezier(.3,1.4,.5,1),border-color .15s}
+ .ally:hover{transform:translateY(-3px);border-color:var(--orange)}
+ .mi-tilt{transition:transform .28s cubic-bezier(.3,1.6,.5,1)}
+ .try a:hover .mi-tilt,.ally:hover .mi-tilt{transform:translate(2px,-2px) rotate(-45deg)}
+ .btn.mi-sent{transition:width .35s cubic-bezier(.65,0,.25,1),background .25s}
+}
+.btn.mi-sent{background:var(--mint)!important;color:#0f1f19!important}
 </style>
 </head>
 <body>
@@ -675,8 +712,37 @@ footer{border-top:1px solid var(--border);margin-top:60px}
     btn.disabled=true;btn.textContent='Sending…';
     fetch('https://relay.findyourmonkey.com/quote/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
-      .then(function(res){if(res.ok&&res.j.ok){f.style.display='none';document.getElementById('leadOk').style.display='block'}else{throw new Error(res.j.error||'failed')}})
+      .then(function(res){if(res.ok&&res.j.ok){btn.classList.add('mi-sent');btn.textContent='✓ Sent';setTimeout(function(){f.style.display='none';document.getElementById('leadOk').style.display='block'},1100)}else{throw new Error(res.j.error||'failed')}})
       .catch(function(){btn.disabled=false;btn.textContent='Send it →';err.innerHTML='That didn\'t go through. <a style="color:inherit;text-decoration:underline" href="mailto:findyourmonkey@gmail.com">Email us instead</a>.';err.style.display='block'});
+  });
+})();
+</script>
+
+<script>
+/* micro-interactions: arrow relay, letter roll, tilt */
+(function(){
+  document.querySelectorAll('.btn').forEach(function(b){
+    var t=b.textContent;
+    if(/→\s*$/.test(t)){
+      var last=b.lastChild;
+      if(last&&last.nodeType===3&&/→\s*$/.test(last.nodeValue)){
+        last.nodeValue=last.nodeValue.replace(/\s*→\s*$/,'');
+        var s=document.createElement('span');s.className='mi-arr';s.setAttribute('aria-hidden','true');s.innerHTML='<i>→</i><i>→</i>';b.appendChild(s);
+      }
+    } else if(b.children.length===0 && t.trim().length && t.trim().length<40){
+      var txt=t.trim();b.setAttribute('aria-label',txt);
+      var w=document.createElement('span');w.className='mi-roll';w.setAttribute('aria-hidden','true');
+      var top='',bot='';
+      txt.split('').forEach(function(c,i){var d='style="transition-delay:'+(i*14)+'ms"';top+='<b '+d+'>'+c+'</b>';bot+='<b '+d+'>'+c+'</b>'});
+      w.innerHTML='<span>'+top+'</span><span>'+bot+'</span>';b.textContent='';b.appendChild(w);
+    }
+  });
+  document.querySelectorAll('.try .g,.ally .g').forEach(function(g){
+    var n=g.lastChild;
+    if(n&&n.nodeType===3&&/→\s*$/.test(n.nodeValue)){
+      n.nodeValue=n.nodeValue.replace(/→\s*$/,'');
+      var s=document.createElement('span');s.className='mi-tilt';s.textContent='→';g.appendChild(s);
+    }
   });
 })();
 </script>
