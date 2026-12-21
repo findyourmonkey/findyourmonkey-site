@@ -1,5 +1,5 @@
 {
- "checked": "Sun, Dec 20, 2026, 7 AM",
+ "checked": "Mon, Dec 21, 2026, 7 AM",
  "cl": [
   {
    "t": "Room for rent in Beautiful Colonial Home",
@@ -74,6 +74,15 @@
    "first": "2026-12-13"
   },
   {
+   "t": "Room for a Male----Quiet house---share common area.",
+   "p": 230,
+   "per": "/week",
+   "m": 996,
+   "where": "Jackson twp. NJ",
+   "h": "https://www.craigslist.org/view/d/jackson-room-for-male-quiet-house-share/vQEu9mdKfaGzi28MRyVxkB",
+   "first": "2026-12-21"
+  },
+  {
    "t": "Furnished Room For Rent-",
    "p": 1000,
    "per": "/mo",
@@ -119,31 +128,13 @@
    "first": "2026-12-13"
   },
   {
-   "t": "House to share for a Male. $235weekly",
-   "p": 235,
+   "t": "House to share for a Male. $265weekly",
+   "p": 265,
    "per": "/week",
-   "m": 1018,
+   "m": 1147,
    "where": "Jackson twp. NJ",
    "h": "https://www.craigslist.org/view/d/jackson-house-to-share-for-male/gP22KWVmAhrychjsBbwrrw",
    "first": "2026-12-18"
-  },
-  {
-   "t": "Place to crash  week to week",
-   "p": 240,
-   "per": "/week",
-   "m": 1039,
-   "where": "Ocean Gate /Bayville",
-   "h": "https://www.craigslist.org/view/d/beachwood-place-to-crash-week-to-week/dvftVmUprxtmC17UmfiHku",
-   "first": "2026-12-17"
-  },
-  {
-   "t": "Apartment In Bayville/Ocean gate Beachwood",
-   "p": 240,
-   "per": "/week",
-   "m": 1039,
-   "where": "Ocean Gate /Bayville",
-   "h": "https://www.craigslist.org/view/d/ocean-gate-apartment-in-bayville-ocean/3FuZSG21Gasx5PzeBkDQ8K",
-   "first": "2026-12-17"
   },
   {
    "t": "HomeShare-bedrm avail",
