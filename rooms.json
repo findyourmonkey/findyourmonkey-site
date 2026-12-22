@@ -1,5 +1,5 @@
 {
- "checked": "Mon, Dec 21, 2026, 7 AM",
+ "checked": "Tue, Dec 22, 2026, 7 AM",
  "cl": [
   {
    "t": "Room for rent in Beautiful Colonial Home",
@@ -9,6 +9,15 @@
    "where": "Toms River",
    "h": "https://www.craigslist.org/view/d/toms-river-room-for-rent-in-beautiful/cpLxhkF2eaurSv2FhLc8ky",
    "first": "2026-12-20"
+  },
+  {
+   "t": "Clean bedroom ready today for someone looking to move soon",
+   "p": 650,
+   "per": "/mo",
+   "m": 650,
+   "where": "South Lake Drive, Brick, NJ",
+   "h": "https://www.craigslist.org/view/d/brick-clean-bedroom-ready-today-for/s521gFZFGa5FmQtJDznfMp",
+   "first": "2026-12-22"
   },
   {
    "t": "Furnished Room  w/bath Includes all utilities",
@@ -56,21 +65,21 @@
    "first": "2026-12-13"
   },
   {
-   "t": "ROOM FOR RENT $225.00 per week and up",
-   "p": 225,
-   "per": "/week",
-   "m": 974,
-   "where": "BAYVILLE",
-   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-per-week-and-up/2uJeyVAhsMSWQbdU3EvaWo",
-   "first": "2026-12-13"
-  },
-  {
    "t": "ROOM FOR RENT $225.00per week and up",
    "p": 225,
    "per": "/week",
    "m": 974,
    "where": "Bayville",
    "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-22500per-week/1ThoLCwVzsKRqBpH2NuvvV",
+   "first": "2026-12-13"
+  },
+  {
+   "t": "ROOM FOR RENT $225.00 per week and up",
+   "p": 225,
+   "per": "/week",
+   "m": 974,
+   "where": "BAYVILLE",
+   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-per-week-and-up/2uJeyVAhsMSWQbdU3EvaWo",
    "first": "2026-12-13"
   },
   {
@@ -164,13 +173,13 @@
    "first": "2026-12-13"
   },
   {
-   "t": "B E W A R E..............",
-   "p": null,
+   "t": "Room for rent in Beautiful Colonial Home",
+   "p": 1300,
    "per": "/mo",
-   "m": null,
+   "m": 1300,
    "where": "Toms River",
-   "h": "https://www.craigslist.org/view/d/toms-river-e-a-e/aokQCuk8KEsqKFPJu7wfPP",
-   "first": "2026-12-20"
+   "h": "https://www.craigslist.org/view/d/toms-river-room-for-rent-in-beautiful/beTBqeu4A7oUCmEpfzKtXK",
+   "first": "2026-12-22"
   },
   {
    "t": "Room available",
