@@ -1,5 +1,5 @@
 {
- "checked": "Tue, Dec 22, 2026, 7 AM",
+ "checked": "Wed, Dec 23, 2026, 7 AM",
  "cl": [
   {
    "t": "Room for rent in Beautiful Colonial Home",
@@ -9,15 +9,6 @@
    "where": "Toms River",
    "h": "https://www.craigslist.org/view/d/toms-river-room-for-rent-in-beautiful/cpLxhkF2eaurSv2FhLc8ky",
    "first": "2026-12-20"
-  },
-  {
-   "t": "Clean bedroom ready today for someone looking to move soon",
-   "p": 650,
-   "per": "/mo",
-   "m": 650,
-   "where": "South Lake Drive, Brick, NJ",
-   "h": "https://www.craigslist.org/view/d/brick-clean-bedroom-ready-today-for/s521gFZFGa5FmQtJDznfMp",
-   "first": "2026-12-22"
   },
   {
    "t": "Furnished Room  w/bath Includes all utilities",
@@ -180,6 +171,15 @@
    "where": "Toms River",
    "h": "https://www.craigslist.org/view/d/toms-river-room-for-rent-in-beautiful/beTBqeu4A7oUCmEpfzKtXK",
    "first": "2026-12-22"
+  },
+  {
+   "t": "Looking for live in",
+   "p": null,
+   "per": "/mo",
+   "m": null,
+   "where": "jersey shore",
+   "h": "https://www.craigslist.org/view/d/toms-river-looking-for-live-in/fATQ1N3XekWLoQVxB9NHGK",
+   "first": "2026-12-23"
   },
   {
    "t": "Room available",
