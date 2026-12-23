@@ -53,13 +53,18 @@ def muse_finds(old):
     if time.time() - d.get("at", 0) > 3 * 86400:
         return []
     out = []
+    tf = REPO / "rooms_fb_titles.json"      # hand-made English titles by ad link
+    titles = json.loads(tf.read_text()) if tf.exists() else {}
     for i in d.get("items", []):
         price, weekly = i.get("price"), i.get("period") == "week"
         monthly = price * 4.33 if (price and weekly) else price
         if monthly and monthly > MAX_ROOM:
             continue
-        out.append({"t": i["title"], "p": price, "per": "/week" if weekly else "/mo", "m": round(monthly) if monthly else None,
-                    "where": i.get("location", ""), "h": i["url"]})
+        where = i.get("location", "")
+        if monthly and monthly < 700 and re.search(r"studio|apartment|condo", i["title"], re.I):
+            where += " · Price looks too low. Could be per night or a scam. See it before paying."
+        out.append({"t": titles.get(i["url"], i["title"]), "p": price, "per": "/week" if weekly else "/mo", "m": round(monthly) if monthly else None,
+                    "where": where, "h": i["url"]})
     return out
 
 
@@ -88,7 +93,7 @@ def main():
     if "--no-push" in sys.argv:
         return 0
     g = ["git", "-C", str(REPO)]
-    subprocess.run(g + ["add", "rooms.json", "rooms_seen.json"], check=True)
+    subprocess.run(g + ["add", "rooms.json", "rooms_seen.json", "rooms_fb_titles.json"], check=True)
     if subprocess.run(g + ["diff", "--cached", "--quiet"]).returncode:
         subprocess.run(g + ["commit", "-m", f"rooms {today}: {len(rooms)} rooms, {len(new)} new"], check=True)
         subprocess.run(g + ["push", "origin", "main"], check=True)
