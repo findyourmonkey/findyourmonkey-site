@@ -1,5 +1,5 @@
 {
- "checked": "Wed, Dec 23, 2026, 6 PM",
+ "checked": "Thu, Dec 24, 2026, 7 AM",
  "cl": [
   {
    "t": "Room for rent in Beautiful Colonial Home",
@@ -92,15 +92,6 @@
    "first": "2026-12-13"
   },
   {
-   "t": "Rent a Room",
-   "p": 1000,
-   "per": "/mo",
-   "m": 1000,
-   "where": "North Brick",
-   "h": "https://www.craigslist.org/view/d/brick-rent-room/9ofg95VHs5c85pqfHh4eq7",
-   "first": "2026-12-18"
-  },
-  {
    "t": "Nice Clean home (furnished bedroom) Tom\u2019s River",
    "p": 1000,
    "per": "/mo",
@@ -108,6 +99,15 @@
    "where": "Indian hills",
    "h": "https://www.craigslist.org/view/d/toms-river-nice-clean-home-furnished/tzSNxBrCHEmoCwQYjJW55E",
    "first": "2026-12-13"
+  },
+  {
+   "t": "Rent a Room",
+   "p": 1000,
+   "per": "/mo",
+   "m": 1000,
+   "where": "North Brick",
+   "h": "https://www.craigslist.org/view/d/brick-rent-room/9ofg95VHs5c85pqfHh4eq7",
+   "first": "2026-12-18"
   },
   {
    "t": "beatiful private room with bathroom",
@@ -209,22 +209,22 @@
  ],
  "fb": [
   {
-   "t": "Studio 1 Bath Apartment/condo",
-   "p": 500,
+   "t": "Crazy Comfortable Private Room For Rent",
+   "p": 405,
    "per": "/mo",
-   "m": 500,
-   "where": "Bay Head, NJ \u00b7 Price looks too low. Could be per night or a scam. See it before paying.",
-   "h": "https://www.facebook.com/marketplace/item/1732357495193582/",
-   "first": "2026-12-23"
+   "m": 405,
+   "where": "Toms River, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1713092096881123/",
+   "first": "2026-12-24"
   },
   {
-   "t": "Studio 1 Bath Apartment/condo",
-   "p": 500,
+   "t": "Crazy Comfortable Private Room For Rent",
+   "p": 438,
    "per": "/mo",
-   "m": 500,
-   "where": "Surf City, NJ \u00b7 Price looks too low. Could be per night or a scam. See it before paying.",
-   "h": "https://www.facebook.com/marketplace/item/1517321306994252/",
-   "first": "2026-12-23"
+   "m": 438,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1170261605993249/",
+   "first": "2026-12-24"
   },
   {
    "t": "Private room for rent (ad in Spanish)",
@@ -299,6 +299,51 @@
    "first": "2026-12-23"
   },
   {
+   "t": "Room / 1 person (ad in Spanish)",
+   "p": 750,
+   "per": "/mo",
+   "m": 750,
+   "where": "Toms River, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1541504357874638/",
+   "first": "2026-12-24"
+  },
+  {
+   "t": "Room for rent",
+   "p": 799,
+   "per": "/mo",
+   "m": 799,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1170467225691238/",
+   "first": "2026-12-24"
+  },
+  {
+   "t": "Room (ad in Spanish)",
+   "p": 800,
+   "per": "/mo",
+   "m": 800,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/30247741264832736/",
+   "first": "2026-12-24"
+  },
+  {
+   "t": "Room available (ad in Spanish)",
+   "p": 800,
+   "per": "/mo",
+   "m": 800,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1718099226534830/",
+   "first": "2026-12-24"
+  },
+  {
+   "t": "Room (ad in Spanish)",
+   "p": 800,
+   "per": "/mo",
+   "m": 800,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1682948563384109/",
+   "first": "2026-12-24"
+  },
+  {
    "t": "2 rooms for rent, one in Lakewood (Squankum) and one in Howell (Lanes Mill Rd) (ad in Spanish)",
    "p": 800,
    "per": "/mo",
@@ -326,6 +371,24 @@
    "first": "2026-12-23"
   },
   {
+   "t": "Bedroom (ad in Spanish)",
+   "p": 900,
+   "per": "/mo",
+   "m": 900,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1196385212833020/",
+   "first": "2026-12-24"
+  },
+  {
+   "t": "Bedroom (ad in Spanish)",
+   "p": 900,
+   "per": "/mo",
+   "m": 900,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1222384930729849/",
+   "first": "2026-12-24"
+  },
+  {
    "t": "Private Room For Rent",
    "p": 950,
    "per": "/mo",
@@ -344,15 +407,6 @@
    "first": "2026-12-23"
   },
   {
-   "t": "For rent in Howell (ad in Spanish)",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Howell, NJ",
-   "h": "https://www.facebook.com/marketplace/item/30129895209981769/",
-   "first": "2026-12-23"
-  },
-  {
    "t": "Room for rent, one person only (ad in Spanish)",
    "p": null,
    "per": "/mo",
@@ -368,33 +422,6 @@
    "m": null,
    "where": "Howell, NJ",
    "h": "https://www.facebook.com/marketplace/item/1141435875429976/",
-   "first": "2026-12-23"
-  },
-  {
-   "t": "Room for rent in Howell (ad in Spanish)",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Howell, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1152167784287662/",
-   "first": "2026-12-23"
-  },
-  {
-   "t": "1 bedroom, 2 bath apartment (ad in Spanish)",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Lakewood, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1194083673075679/",
-   "first": "2026-12-23"
-  },
-  {
-   "t": "For rent in Howell (ad in Spanish)",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Howell, NJ",
-   "h": "https://www.facebook.com/marketplace/item/2406527049887290/",
    "first": "2026-12-23"
   }
  ]
