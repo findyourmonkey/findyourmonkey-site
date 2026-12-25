@@ -61,7 +61,7 @@ def muse_finds(old):
         if monthly and monthly > MAX_ROOM:
             continue
         where = i.get("location", "")
-        if monthly and monthly < 700 and re.search(r"studio|apartment|condo", i["title"], re.I):
+        if monthly and (monthly < 500 or (monthly < 700 and re.search(r"studio|apartment|condo", i["title"], re.I))):
             where += " · Price looks too low. Could be per night or a scam. See it before paying."
         out.append({"t": titles.get(i["url"], i["title"]), "p": price, "per": "/week" if weekly else "/mo", "m": round(monthly) if monthly else None,
                     "where": where, "h": i["url"]})
