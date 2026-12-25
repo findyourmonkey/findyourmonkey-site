@@ -1,5 +1,5 @@
 {
- "checked": "Thu, Dec 24, 2026, 7 AM",
+ "checked": "Fri, Dec 25, 2026, 7 AM",
  "cl": [
   {
    "t": "Room for rent in Beautiful Colonial Home",
@@ -56,21 +56,21 @@
    "first": "2026-12-13"
   },
   {
-   "t": "ROOM FOR RENT $225.00per week and up",
-   "p": 225,
-   "per": "/week",
-   "m": 974,
-   "where": "Bayville",
-   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-22500per-week/1ThoLCwVzsKRqBpH2NuvvV",
-   "first": "2026-12-13"
-  },
-  {
    "t": "ROOM FOR RENT $225.00 per week and up",
    "p": 225,
    "per": "/week",
    "m": 974,
    "where": "BAYVILLE",
    "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-per-week-and-up/2uJeyVAhsMSWQbdU3EvaWo",
+   "first": "2026-12-13"
+  },
+  {
+   "t": "ROOM FOR RENT $225.00per week and up",
+   "p": 225,
+   "per": "/week",
+   "m": 974,
+   "where": "Bayville",
+   "h": "https://www.craigslist.org/view/d/ocean-gate-room-for-rent-22500per-week/1ThoLCwVzsKRqBpH2NuvvV",
    "first": "2026-12-13"
   },
   {
@@ -209,22 +209,22 @@
  ],
  "fb": [
   {
-   "t": "Crazy Comfortable Private Room For Rent",
-   "p": 405,
+   "t": "Private Bedroom and Bathroom for Rent",
+   "p": 200,
    "per": "/mo",
-   "m": 405,
+   "m": 200,
    "where": "Toms River, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1713092096881123/",
-   "first": "2026-12-24"
+   "h": "https://www.facebook.com/marketplace/item/1862963894914852/",
+   "first": "2026-12-25"
   },
   {
    "t": "Crazy Comfortable Private Room For Rent",
-   "p": 438,
+   "p": 348,
    "per": "/mo",
-   "m": 438,
-   "where": "Jackson, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1170261605993249/",
-   "first": "2026-12-24"
+   "m": 348,
+   "where": "Toms River, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1125903087162200/",
+   "first": "2026-12-25"
   },
   {
    "t": "Private room for rent (ad in Spanish)",
@@ -251,15 +251,6 @@
    "m": 600,
    "where": "Howell, NJ",
    "h": "https://www.facebook.com/marketplace/item/929828380158011/",
-   "first": "2026-12-23"
-  },
-  {
-   "t": "Private room for rent",
-   "p": 600,
-   "per": "/mo",
-   "m": 600,
-   "where": "Jackson, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1194462520151475/",
    "first": "2026-12-23"
   },
   {
@@ -290,24 +281,6 @@
    "first": "2026-12-23"
   },
   {
-   "t": "1 bedroom, 2.5 baths in a house (ad in Spanish)",
-   "p": 750,
-   "per": "/mo",
-   "m": 750,
-   "where": "Howell, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1697640701759546/",
-   "first": "2026-12-23"
-  },
-  {
-   "t": "Room / 1 person (ad in Spanish)",
-   "p": 750,
-   "per": "/mo",
-   "m": 750,
-   "where": "Toms River, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1541504357874638/",
-   "first": "2026-12-24"
-  },
-  {
    "t": "Room for rent",
    "p": 799,
    "per": "/mo",
@@ -323,6 +296,15 @@
    "m": 800,
    "where": "Jackson, NJ",
    "h": "https://www.facebook.com/marketplace/item/30247741264832736/",
+   "first": "2026-12-24"
+  },
+  {
+   "t": "Bedroom (ad in Spanish)",
+   "p": 800,
+   "per": "/mo",
+   "m": 800,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1196385212833020/",
    "first": "2026-12-24"
   },
   {
@@ -369,15 +351,6 @@
    "where": "Toms River, NJ",
    "h": "https://www.facebook.com/marketplace/item/1372122381687300/",
    "first": "2026-12-23"
-  },
-  {
-   "t": "Bedroom (ad in Spanish)",
-   "p": 900,
-   "per": "/mo",
-   "m": 900,
-   "where": "Jackson, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1196385212833020/",
-   "first": "2026-12-24"
   },
   {
    "t": "Bedroom (ad in Spanish)",
