@@ -101,8 +101,9 @@ def main():
         lines = [f"{r['p'] and '$' + format(r['p'], ',') or '?'}{r['per']} {r['where']}: {r['t']}" for r in new[:6]]
         msg = f"🏠 {len(new)} new room(s) for Tony near Barnegat:\n" + "\n".join(lines) + "\nhttps://findyourmonkey.com/rooms.html"
         import shlex
-        subprocess.run(["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "monkey-rescue",
-                        "/root/MONKEY-RESCUE/bin/tg send " + shlex.quote(msg)], capture_output=True, timeout=60)
+        p = subprocess.run(["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "monkey-rescue",
+                        "sudo -n /root/MONKEY-RESCUE/bin/tg send " + shlex.quote(msg)], capture_output=True, timeout=60)
+        print("telegram sent" if p.returncode == 0 else f"TELEGRAM FAILED: {p.stderr[-200:]}")
     return 0
 
 
