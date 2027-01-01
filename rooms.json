@@ -1,5 +1,5 @@
 {
- "checked": "Thu, Dec 31, 2026, 7 AM",
+ "checked": "Fri, Jan 1, 2027, 7 AM",
  "cl": [
   {
    "t": "Room for rent in Beautiful Colonial Home",
@@ -9,15 +9,6 @@
    "where": "Toms River",
    "h": "https://www.craigslist.org/view/d/toms-river-room-for-rent-in-beautiful/cpLxhkF2eaurSv2FhLc8ky",
    "first": "2026-12-20"
-  },
-  {
-   "t": "Room for Rent: Gentle Giant Dog, 2 Rumored Cats, 2 Tired Humans",
-   "p": 550,
-   "per": "/mo",
-   "m": 550,
-   "where": "Galloway",
-   "h": "https://www.craigslist.org/view/d/oceanville-room-for-rent-gentle-giant/uLo16P7mYWUKhigdD7PGfT",
-   "first": "2026-12-30"
   },
   {
    "t": "Furnished Room  w/bath Includes all utilities",
@@ -35,15 +26,6 @@
    "m": 750,
    "where": "Manchester",
    "h": "https://www.craigslist.org/view/d/toms-river-room-with-private-bath/42Er3tvyNVzkAfWoNjFmBx",
-   "first": "2026-12-13"
-  },
-  {
-   "t": "Room for rent galloway township",
-   "p": 800,
-   "per": "/mo",
-   "m": 800,
-   "where": "Galloway township",
-   "h": "https://www.craigslist.org/view/d/oceanville-room-for-rent-galloway/2nvPtJZzt3HLD4JY6mMo8X",
    "first": "2026-12-13"
   },
   {
@@ -132,8 +114,8 @@
    "p": 275,
    "per": "/week",
    "m": 1191,
-   "where": "Toms river",
-   "h": "https://www.craigslist.org/view/d/toms-river-room-share/cpBEfuvq5EAMoLLZaPc3bA",
+   "where": "Lakewood",
+   "h": "https://www.craigslist.org/view/d/lakewood-room-share/hzQwif3jpUsqJijX1pxqeY",
    "first": "2026-12-13"
   },
   {
@@ -141,8 +123,8 @@
    "p": 275,
    "per": "/week",
    "m": 1191,
-   "where": "Lakewood",
-   "h": "https://www.craigslist.org/view/d/lakewood-room-share/hzQwif3jpUsqJijX1pxqeY",
+   "where": "Toms river",
+   "h": "https://www.craigslist.org/view/d/toms-river-room-share/cpBEfuvq5EAMoLLZaPc3bA",
    "first": "2026-12-13"
   },
   {
@@ -173,15 +155,6 @@
    "first": "2026-12-23"
   },
   {
-   "t": "Female seeking a roommate",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Toms River",
-   "h": "https://www.craigslist.org/view/d/toms-river-female-seeking-roommate/h3FwnzzAGKBSTuec1FLcMn",
-   "first": "2026-12-31"
-  },
-  {
    "t": "Room available",
    "p": null,
    "per": "/mo",
@@ -209,24 +182,6 @@
  ],
  "fb": [
   {
-   "t": "1 bedroom 1 bathroom - House (ad in Spanish)",
-   "p": 500,
-   "per": "/mo",
-   "m": 500,
-   "where": "Howell, NJ",
-   "h": "https://www.facebook.com/marketplace/item/3166348246905408/",
-   "first": "2026-12-30"
-  },
-  {
-   "t": "2 bedrooms 1 bathroom - House",
-   "p": 550,
-   "per": "/mo",
-   "m": 550,
-   "where": "Toms River, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1085981144532085/",
-   "first": "2026-12-28"
-  },
-  {
    "t": "4 bedrooms 1 bathroom - House (ad in Spanish)",
    "p": 600,
    "per": "/mo",
@@ -234,33 +189,6 @@
    "where": "Barnegat, NJ",
    "h": "https://www.facebook.com/marketplace/item/1120250434413293/",
    "first": "2026-12-31"
-  },
-  {
-   "t": "Private room for rent (ad in Spanish)",
-   "p": 600,
-   "per": "/mo",
-   "m": 600,
-   "where": "Toms River, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1183547634606653/",
-   "first": "2026-12-28"
-  },
-  {
-   "t": "Room in Lakewood (ad in Spanish)",
-   "p": 650,
-   "per": "/mo",
-   "m": 650,
-   "where": "Lakewood, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1748102053611491/",
-   "first": "2026-12-30"
-  },
-  {
-   "t": "Room for rent (ad in Spanish)",
-   "p": 750,
-   "per": "/mo",
-   "m": 750,
-   "where": "Jackson, NJ",
-   "h": "https://www.facebook.com/marketplace/item/2395124847954114/",
-   "first": "2026-12-29"
   },
   {
    "t": "1 bedroom 1 bathroom - Apartment (ad in Spanish)",
@@ -272,22 +200,76 @@
    "first": "2026-12-31"
   },
   {
-   "t": "Private room for rent",
-   "p": 950,
+   "t": "Private room for rent (ad in Spanish)",
+   "p": 800,
    "per": "/mo",
-   "m": 950,
-   "where": "Little Egg Harbor Twp, NJ",
-   "h": "https://www.facebook.com/marketplace/item/2268892607027590/",
-   "first": "2026-12-30"
+   "m": 800,
+   "where": "Brick, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1966598458036440/",
+   "first": "2027-01-01"
   },
   {
-   "t": "2 bedrooms 1 bathroom - House (ad in Spanish)",
+   "t": "2 Beds 1 Bath - House",
+   "p": 800,
+   "per": "/mo",
+   "m": 800,
+   "where": "Brick, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1916059322917768/",
+   "first": "2027-01-01"
+  },
+  {
+   "t": "Private room for rent",
+   "p": 975,
+   "per": "/mo",
+   "m": 975,
+   "where": "Forked River, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1848832259754863/",
+   "first": "2027-01-01"
+  },
+  {
+   "t": "1 Bed 1 Bath - Apartment",
    "p": 1000,
    "per": "/mo",
    "m": 1000,
+   "where": "Little Egg Harbor Twp, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1943721656620478/",
+   "first": "2027-01-01"
+  },
+  {
+   "t": "Private room for rent (ad in Spanish)",
+   "p": 1050,
+   "per": "/mo",
+   "m": 1050,
+   "where": "Browns Mills, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1567795992067910/",
+   "first": "2027-01-01"
+  },
+  {
+   "t": "Crazy Comfortable Private Room For Rent",
+   "p": 1120,
+   "per": "/mo",
+   "m": 1120,
+   "where": "Brick, NJ",
+   "h": "https://www.facebook.com/marketplace/item/1952504236113475/",
+   "first": "2027-01-01"
+  },
+  {
+   "t": "Room for rent in Jackson, move in now, for one person (ad in Spanish)",
+   "p": null,
+   "per": "/mo",
+   "m": null,
+   "where": "Jackson, NJ",
+   "h": "https://www.facebook.com/marketplace/item/2089819325056310/",
+   "first": "2027-01-01"
+  },
+  {
+   "t": "Private room for rent (ad in Spanish)",
+   "p": null,
+   "per": "/mo",
+   "m": null,
    "where": "Toms River, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1045203881994642/",
-   "first": "2026-12-30"
+   "h": "https://www.facebook.com/marketplace/item/2650508562136397/",
+   "first": "2027-01-01"
   },
   {
    "t": "1 bedroom 1 bathroom - House (ad in Spanish)",
@@ -315,33 +297,6 @@
    "where": "Jackson, NJ",
    "h": "https://www.facebook.com/marketplace/item/2224003388201692/",
    "first": "2026-12-30"
-  },
-  {
-   "t": "Private room for rent (ad in Spanish)",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Toms River, NJ",
-   "h": "https://www.facebook.com/marketplace/item/1488363453444437/",
-   "first": "2026-12-30"
-  },
-  {
-   "t": "1 bedroom 1 bathroom - House (ad in Spanish)",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Howell, NJ",
-   "h": "https://www.facebook.com/marketplace/item/4595389790777733/",
-   "first": "2026-12-30"
-  },
-  {
-   "t": "Room for rent in Jackson, move in now, for one person (ad in Spanish)",
-   "p": null,
-   "per": "/mo",
-   "m": null,
-   "where": "Jackson, NJ",
-   "h": "https://www.facebook.com/marketplace/item/30357748293822162/",
-   "first": "2026-12-29"
   }
  ]
 }
